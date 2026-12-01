@@ -1,0 +1,2084 @@
+{
+  "meta": {
+    "siteTitle": "Azhara Rahma Effendi — Portfolio",
+    "siteDescription": "The portfolio of Azhara Rahma Effendi — Information Systems graduate focused on IT governance, business analysis, BI, software engineering and digital experiences.",
+    "role": "Information Systems Graduate"
+  },
+  "nav": {
+    "skipToContent": "Skip to content",
+    "brand": "AR",
+    "brandAria": "Go to home",
+    "menuToggleAria": "Toggle navigation",
+    "moreMenuAria": "More navigation links",
+    "langMenuAria": "Available languages",
+    "home": "Home",
+    "about": "About",
+    "education": "Education",
+    "experience": "Experience",
+    "projects": "Projects",
+    "organizations": "Organizations",
+    "capabilities": "Professional Capabilities",
+    "skills": "Skills & Toolkit",
+    "research": "Research & Publication",
+    "languages": "Languages & Communication",
+    "contact": "Contact",
+    "downloadCv": "Download CV",
+    "viewCv": "View CV",
+    "viewCvAria": "View CV — Azhara Rahma Effendi PDF in a new tab",
+    "mainNavAria": "Main navigation",
+    "more": "More"
+  },
+  "hero": {
+    "yearLabel": "Portfolio 2026",
+    "roleLabel": "Information Systems Graduate",
+    "scriptTitle": "Portfolio",
+    "portraitAlt": "Azhara Rahma Effendi — Information Systems Graduate, Telkom University",
+    "silhouetteLabel": "PORTRAIT PLACEHOLDER",
+    "name": "Azhara Rahma Effendi",
+    "email": "azhararhm.e13@gmail.com",
+    "contactButton": "Contact Me",
+    "contactAria": "Scroll to Contact section",
+    "exploreButton": "Explore",
+    "exploreAria": "Scroll to About section",
+    "ariaLabel": "Portfolio home"
+  },
+  "about": {
+    "ariaLabel": "About Azhara Rahma Effendi",
+    "eyebrow": "01 / INTRODUCTION",
+    "title": "ABOUT <em>ME</em>",
+    "visualCaption": "A MULTIDISCIPLINARY PERSPECTIVE",
+    "portraitAlt": "Azhara Rahma Effendi holding academic achievement award at Telkom University",
+    "typingAria": "Professional focus areas",
+    "lead": "Connecting <span>business thinking</span>, technology, and thoughtful design.",
+    "bioParagraph1": "I'm Azhara Rahma Effendi, an Information Systems graduate from Telkom University with a strong interest in IT Business Analysis, business process improvement, and IT Governance, Risk & Compliance (IT GRC). I enjoy connecting business needs with technology through requirements analysis, process modeling, and structured problem-solving.",
+    "bioParagraph2": "During my internship at PT Pertamina Hulu Rokan, I contributed to Power BI dashboard development and E-Tax user documentation. Through academic and organizational projects, I have also explored IT governance assessments, risk and compliance concepts, business intelligence, software development, and user-centered design.",
+    "quickFacts": {
+      "gpaValue": "3.51 / 4.00",
+      "gpaLabel": "GPA",
+      "gpaAria": "GPA: 3.51 out of 4.00",
+      "projectsValue": "05",
+      "projectsLabel": "ACADEMIC PROJECTS",
+      "projectsAria": "Academic Projects: 05 Completed",
+      "gradValue": "Class of 2026",
+      "gradLabel": "GRADUATION",
+      "gradAria": "Graduation: Class of 2026",
+      "careerValue": "IT Business Analyst",
+      "careerLabel": "CAREER INTEREST",
+      "careerAria": "Career Interest: IT Business Analyst"
+    },
+    "exploreLink": "Explore selected work",
+    "greeting": "Hi! I'm Azhara 👋🏻",
+    "typingPhrases": [
+      "I'm an Aspiring IT Business Analyst",
+      "I'm an Information Systems Graduate",
+      "I'm an IT Governance Enthusiast",
+      "I'm Interested in IT Risk & Compliance",
+      "I'm Passionate About Digital Transformation"
+    ]
+  },
+  "education": {
+    "ariaLabel": "Education and credentials",
+    "ruleNo": "02 / LEARNING JOURNEY",
+    "ruleCategory": "EDUCATION & CREDENTIALS",
+    "title": "EDUCATION",
+    "scriptTitle": "Education",
+    "academicTag": "LEARN · BUILD · IMPROVE",
+    "logosAria": "Official University and Faculty Logos",
+    "degree": {
+      "period": "AUG 2022 — AUG 2026",
+      "institution": "Telkom University",
+      "major": "Bachelor of Information Systems",
+      "location": "Bandung, Indonesia",
+      "gpa": "GPA 3.51 / 4.00 (Cumlaude)"
+    },
+    "academicDesc": "My studies in Information Systems provided a foundation in bridging technology and business, where I learned to develop enterprise software, analyze big data for strategic decision-making, and design efficient business processes to optimize organizational performance, with a specialization in System Architecture and Governance (SAG).",
+    "locationLabel": "LOCATION",
+    "gpaLabel": "GPA",
+    "campusTitle": "Telkom University Landmark Tower (TULT)",
+    "campusSub": "Bandung, West Java, Indonesia",
+    "campusCaption": "Telkom University Landmark Tower (TULT) — Bandung, West Java, Indonesia",
+    "campusAria": "View Telkom University Campus photograph in full size",
+    "viewCampusPill": "View Campus ↗",
+    "viewPhotoPill": "View Photo ↗",
+    "viewCertPill": "View Cert ↗",
+    "certFocusAria": "Core focus areas",
+    "milestonesKicker": "ACADEMIC MILESTONES",
+    "milestonesTitle": "Campus Journey & Milestones",
+    "milestonesHint": "CLICK TO ENLARGE ↗",
+    "milestoneLabel1": "MILESTONE 01",
+    "milestoneLabel2": "MILESTONE 02",
+    "milestoneLabel3": "MILESTONE 03",
+    "milestoneDate1": "January 14, 2026",
+    "milestoneDate2": "August 6, 2026",
+    "milestoneDate3": "November 24, 2026",
+    "milestone1": "Thesis Proposal Seminar",
+    "milestone2": "Final Thesis Defense",
+    "milestone3": "Graduation Day",
+    "milestoneDesc1": "Presenting my undergraduate thesis proposal.",
+    "milestoneDesc2": "Completing my undergraduate thesis defense.",
+    "milestoneDesc3": "Celebrating my graduation from Telkom University.",
+    "milestoneCaption1": "Thesis Proposal Seminar — Presenting my undergraduate thesis proposal, Telkom University",
+    "milestoneCaption2": "Final Thesis Defense — Completing my undergraduate thesis defense, Telkom University",
+    "milestoneCaption3": "Graduation Day — Celebrating my graduation from Telkom University",
+    "milestoneAria1": "View Thesis Proposal Seminar photograph in full size",
+    "milestoneAria2": "View Final Thesis Defense photograph in full size",
+    "milestoneAria3": "View Graduation Day photograph in full size",
+    "milestoneSub": "Telkom University · Academic Journey",
+    "gallery": {
+      "ariaLabel": "Academic milestones photo gallery",
+      "controlsAria": "Academic milestones gallery navigation",
+      "prevAria": "Previous milestone photograph",
+      "nextAria": "Next milestone photograph",
+      "dotsAria": "Select academic milestone",
+      "dotAriaTemplate": "Go to milestone {index}: {title}",
+      "altTemplate": "Azhara Rahma Effendi — {title}",
+      "comingSoon": "Photo Coming Soon"
+    },
+    "certificationsHeading": "CERTIFICATIONS & CREDENTIALS",
+    "certificationsSub": "Verified Professional Credentials",
+    "certificationsHint": "CLICK TO PREVIEW ↗",
+    "certGallery": {
+      "ariaLabel": "Certifications and credentials gallery",
+      "controlsAria": "Certifications gallery navigation",
+      "prevAria": "Previous certification",
+      "nextAria": "Next certification",
+      "dotsAria": "Select certification",
+      "dotAriaTemplate": "Go to certification {index}: {title}",
+      "altTemplate": "{title} Preview"
+    },
+    "certifications": [
+      {
+        "badge": "ARCHITECTURE & GOVERNANCE",
+        "date": "MAY 2025",
+        "title": "Enterprise Architecture Foundation with TOGAF 10 Standard",
+        "issuer": "Udemy · Instructors: Dr. Christopher Schulz, Tobias Smuda",
+        "desc": "Enterprise architecture principles, TOGAF 10 framework, architecture governance, and strategy.",
+        "caption": "Enterprise Architecture Foundation with TOGAF 10 Standard — Verified Certificate issued by Udemy (Completed May 2025)",
+        "aria": "View TOGAF 10 Certificate in full size",
+        "focusAreas": [
+          "Enterprise Architecture",
+          "TOGAF 10",
+          "Architecture Governance",
+          "IT Strategy"
+        ]
+      },
+      {
+        "badge": "SYSTEMS & IT SUPPORT",
+        "date": "NOV 2022",
+        "title": "Google IT Support Professional Certificate",
+        "issuer": "Google via Coursera",
+        "desc": "Troubleshooting, system administration, networking, security fundamentals, and IT infrastructure.",
+        "caption": "Google IT Support Professional Certificate — Verified Certificate issued by Google via Coursera (Completed November 2022)",
+        "aria": "View Google IT Support Certificate in full size",
+        "focusAreas": [
+          "Technical Troubleshooting",
+          "Networking",
+          "System Administration",
+          "Cybersecurity Fundamentals"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "ariaLabel": "Work experience",
+    "ruleNo": "03 / PROFESSIONAL JOURNEY",
+    "ruleCategory": "ENTERPRISE SOLUTIONS & BI",
+    "heading": "WORK <em>EXPERIENCE</em>",
+    "period": "JUNE 2025 — AUGUST 2025",
+    "role": "IT Business Solutions Intern",
+    "company": "PT Pertamina Hulu Rokan",
+    "location": "Enterprise Systems · Data Operations & Governance",
+    "lead": "Contributed to enterprise business solutions through operational Power BI dashboard development, enterprise reporting support, and technical documentation for internal applications.",
+    "tabsAria": "Work experience details",
+    "tabs": {
+      "responsibilities": "RESPONSIBILITIES",
+      "tools": "TOOLS & TECH",
+      "learnings": "KEY LEARNINGS"
+    },
+    "bullets": [
+      "<strong>Power BI Dashboard Development:</strong> Developed operational Power BI dashboards to visualize material availability and monitor employee attendance data, supporting leadership decision-making.",
+      "<strong>Interactive Attendance Views:</strong> Designed interactive attendance dashboards with daily, weekly, and monthly reporting views.",
+      "<strong>Targeted Data Filtering:</strong> Implemented multi-dimensional filters by function, team, and date to streamline operational reporting and trend evaluation.",
+      "<strong>Technical Documentation (TKPA):</strong> Prepared standardized technical documentation including <em>Tata Kerja Penggunaan Alat (TKPA)</em> for operational procedures.",
+      "<strong>E-Tax Application User Manual:</strong> Developed an end-user manual for the E-Tax web application to guide users in accessing and monitoring processed invoice data.",
+      "<strong>Operational Reporting Workflows:</strong> Supported recurring operational reporting using relational database extractions and enterprise system data."
+    ],
+    "tools": {
+      "activelyApplied": "ACTIVELY APPLIED",
+      "activelyAppliedAria": "Tools and technologies actively applied",
+      "exposure": "PROFESSIONAL EXPOSURE",
+      "exposureAria": "Systems encountered through professional exposure",
+      "activeTags": [
+        "Microsoft Power BI",
+        "Databases & SQL",
+        "Technical Documentation (TKPA & Manuals)",
+        "Enterprise Information Systems"
+      ],
+      "exposureTags": [
+        "MySAP ERP <em>(Exposure)</em>",
+        "IT Governance & ISO Standards <em>(Exposure)</em>"
+      ]
+    },
+    "learnings": [
+      "<strong>Operational Data Visualization:</strong> Translating operational records into intuitive, decision-ready Power BI reporting interfaces.",
+      "<strong>Enterprise Reporting Workflows:</strong> Structuring data collection and recurring review routines across corporate functions.",
+      "<strong>Technical Documentation:</strong> Authoring comprehensive TKPA procedures and user manuals bridging system logic with end users.",
+      "<strong>Business &amp; Technology Alignment:</strong> Aligning IT business solutions with enterprise operating requirements and team workflows.",
+      "<strong>IT Governance &amp; Compliance Awareness:</strong> Understanding regulatory baselines, corporate operating standards, and data governance."
+    ],
+    "hostCompany": "HOST COMPANY",
+    "logoCaption": "PT Pertamina Hulu Rokan — Official Corporate Logo",
+    "logoAria": "View PT Pertamina Hulu Rokan logo in full size",
+    "gallery": {
+      "ariaLabel": "Interactive internship documentation gallery",
+      "enlargePreview": "Enlarge Preview ↗",
+      "controlsAria": "Gallery controls",
+      "prevAria": "Previous photograph",
+      "nextAria": "Next photograph",
+      "thumbGroupAria": "Select photograph to view",
+      "viewFullTemplate": "View {title} in full size",
+      "thumbPills": [
+        "01 · Featured",
+        "02 · Workplace",
+        "03 · Milestone"
+      ],
+      "thumbArias": [
+        "Select photo 1: On-Site Internship Documentation",
+        "Select photo 2: Professional Collaboration",
+        "Select photo 3: Milestone Documentation"
+      ],
+      "photos": [
+        {
+          "alt": "Azhara Rahma Effendi during IT Business Solutions Internship at PT Pertamina Hulu Rokan",
+          "title": "On-Site Internship Documentation",
+          "sub": "IT Business Solutions · PT Pertamina Hulu Rokan (June – August 2025)",
+          "caption": "Azhara Rahma Effendi — IT Business Solutions Internship Documentation at PT Pertamina Hulu Rokan (June – August 2025)"
+        },
+        {
+          "alt": "Internship collaboration and workplace engagement at PT Pertamina Hulu Rokan",
+          "title": "Professional Collaboration",
+          "sub": "Enterprise Workplace Engagement · PT Pertamina Hulu Rokan",
+          "caption": "Internship Documentation & Professional Engagement — PT Pertamina Hulu Rokan"
+        },
+        {
+          "alt": "On-site internship milestone documentation at PT Pertamina Hulu Rokan",
+          "title": "Milestone Documentation",
+          "sub": "On-Site Experience Milestone · PT Pertamina Hulu Rokan",
+          "caption": "Internship Field & Office Milestone Documentation — PT Pertamina Hulu Rokan"
+        }
+      ]
+    },
+    "dashboard": {
+      "kicker": "POWER BI",
+      "title": "CONCEPTUAL DASHBOARD SCHEMATIC",
+      "badge": "CONCEPT ONLY",
+      "badgeAria": "Status: Concept only",
+      "desc": "An illustrative employee attendance dashboard concept demonstrating the proposed reporting layout, filtering structure, and visualization approach.",
+      "viewBtn": "View Dashboard Schematic",
+      "hideBtn": "Hide Dashboard Schematic",
+      "previewCaption": "Power BI Conceptual Attendance Dashboard Schematic — Illustrative employee attendance reporting concept demonstrating layout, multi-dimensional filtering, and visualization approach (Conceptual only — Not actual corporate data)",
+      "previewAlt": "Power BI Conceptual Attendance Dashboard Schematic",
+      "previewAria": "Enlarge Power BI Conceptual Dashboard Schematic in full screen",
+      "zoomPill": "Click to Enlarge Fullscreen ↗",
+      "disclosure": "<strong>Conceptual illustration only.</strong> Not actual PT Pertamina Hulu Rokan data. All figures and charts are illustrative."
+    },
+    "projectsCta": "See applied academic projects",
+    "disclaimer": "CONCEPTUAL UI SCHEMATIC · NO ACTUAL CORPORATE DATA"
+  },
+  "projects": {
+    "ariaLabel": "Selected work projects",
+    "ruleNo": "04 / SELECTED PROJECTS",
+    "ruleCategory": "DISCIPLINES · CASE SUMMARIES",
+    "title": "WORK <em>PROJECTS</em>",
+    "scriptTitle": "WORK <em>PROJECTS</em>",
+    "lead": "Five academic and applied projects spanning IT governance, data analytics & BI, software engineering, and business process engineering with UI/UX design.",
+    "filterRowAria": "Filter projects by discipline",
+    "carouselNavAria": "Projects carousel navigation",
+    "prevAria": "Previous project",
+    "nextAria": "Next project",
+    "viewportAria": "Selected projects showcase",
+    "liveAll": "Showing all 5 projects.",
+    "liveCountSingle": "Showing {count} project.",
+    "liveCountPlural": "Showing {count} projects.",
+    "filters": {
+      "all": "All Work",
+      "governance": "IT Governance",
+      "analytics": "Data & BI",
+      "engineering": "Software Engineering",
+      "systemsUx": "Business Analysis & UX"
+    },
+    "transparencyNote": "Project cards summarize academic work and collaborative course achievements described in my CV. Artwork visuals are conceptual representations; internal enterprise data is not published.",
+    "transparencyNoteHtml": "<strong>Transparency Note:</strong> Project cards summarize academic work and collaborative course achievements described in my CV. Artwork visuals are conceptual representations; internal enterprise data is not published.",
+    "viewCaseLink": "View Case Details",
+    "artProjectPrefix": "PROJECT",
+    "cardAriaTemplate": "Read details about project: {title}",
+    "closeModalAria": "Close project details",
+    "closeModal": "Close Project Case Study",
+    "standardModal": {
+      "scopeHeading": "Scope & contributions",
+      "academicNoteLabel": "Academic Note:"
+    },
+    "modalTabs": {
+      "tab0": "Overview & Scope",
+      "tab1": "Architecture & Methodology",
+      "tab2": "Implementation & Systems",
+      "tab3": "Assessment & Outcomes",
+      "tab4": "Technical Specifications"
+    },
+    "items": {
+      "adigov": {
+        "type": "IT GOVERNANCE & COMPLIANCE",
+        "title": "ADIGOV — Strategic Governance Assessment Tool",
+        "period": "NOV 2025 — JUL 2026",
+        "short": "An integrated IT governance assessment tool based on the Adaptive Digital IT Governance framework.",
+        "intro": "Final-year project: an integrated IT governance assessment approach designed under the Adaptive Digital IT Governance (ADIGOV) framework, focusing on the GOVERN domain to bridge business strategy and IT oversight.",
+        "artSubtitle": "Strategic Assessment Tool",
+        "tags": [
+          "IT Governance",
+          "COBIT 2019",
+          "ITIL 4",
+          "TOGAF",
+          "ISO/IEC 38500",
+          "Compliance"
+        ],
+        "bullets": [
+          "Designed structured assessment indicators across three strategic pillars: Strategic Alignment, Digital Value Realization, and Risk & Compliance Oversight.",
+          "Mapped governance criteria directly to leading global standards and frameworks: COBIT 2019, ITIL 4, TOGAF 10, and ISO/IEC 38500.",
+          "Established an assessment method to evaluate baseline IT governance conditions and generate actionable improvement recommendations aligned with organizational goals."
+        ]
+      },
+      "bi": {
+        "type": "DATA ANALYTICS & BUSINESS INTELLIGENCE",
+        "title": "Business Intelligence & Process Optimization",
+        "period": "MAY 2025",
+        "short": "Interactive sales intelligence dashboard connected to a cloud-based MySQL data warehouse for KPI analysis.",
+        "intro": "Data Warehousing and Business Intelligence course project integrating cloud-hosted MySQL data storage with Looker Studio for multidimensional sales performance analysis.",
+        "artSubtitle": "Looker Studio + MySQL",
+        "tags": [
+          "Looker Studio",
+          "MySQL",
+          "Aiven Cloud",
+          "Data Warehousing",
+          "BI Analytics"
+        ],
+        "bullets": [
+          "Configured a cloud-based MySQL database hosted on Aiven Cloud and established live connectivity with Looker Studio.",
+          "Visualized critical business performance KPIs, including annual sales growth, average discount per customer, and sales quantity by product sub-category.",
+          "Built interactive dashboard views with dynamic filtering to analyze operational bottlenecks and support data-driven decision-making."
+        ]
+      },
+      "skillhub": {
+        "type": "SOFTWARE ENGINEERING",
+        "title": "SkillHub — Web-Based Coding Learning Platform",
+        "period": "MAR — MAY 2025",
+        "short": "Web-based coding learning platform built with Laravel and MySQL, featuring dashboards, quizzes, and automated testing.",
+        "intro": "Collaborative final project for a Software Engineering course: a comprehensive web application delivering coding education with student workspaces and course management.",
+        "artSubtitle": "Laravel & MySQL Platform",
+        "linkLabel": "View GitHub Repository ↗",
+        "tags": [
+          "Laravel",
+          "MySQL",
+          "Laravel Dusk",
+          "Automated Testing",
+          "PHP"
+        ],
+        "bullets": [
+          "Contributed directly to the Student Dashboard and Quiz modules using Laravel and MySQL.",
+          "Collaborated on wider platform modules featuring live classes, student subscriptions, article publishing, and automated certificate generation.",
+          "Conducted automated UI and functional test suites using Laravel Dusk to validate critical workflows and interface reliability."
+        ]
+      },
+      "transtrack": {
+        "type": "IT GOVERNANCE & AUDIT",
+        "title": "Transtrack — IT Governance Capability Analysis",
+        "period": "MAR — JUN 2024",
+        "short": "Capability and governance gap analysis for the BAI11 Manage Project process using COBIT 2019 and PAM.",
+        "intro": "IT Governance & Management coursework evaluating enterprise project governance for the Transtrack case study using COBIT 2019 and the Process Assessment Model (PAM).",
+        "artSubtitle": "COBIT 2019 Capability Analysis",
+        "tags": [
+          "COBIT 2019",
+          "PAM",
+          "BAI11 Manage Project",
+          "Gap Analysis",
+          "Roadmap"
+        ],
+        "bullets": [
+          "Assessed Transtrack's BAI11 (Manage Project) process capability using COBIT 2019 guidelines and the Process Assessment Model (PAM).",
+          "Conducted gap analysis on process documentation, work products, and governance controls to determine current capability levels.",
+          "Formulated strategic recommendations and created an improvement roadmap to strengthen enterprise project management and IT governance maturity."
+        ]
+      },
+      "istock": {
+        "type": "BUSINESS ANALYSIS & UI/UX DESIGN",
+        "title": "iStock — Procurement & Inventory Information System",
+        "period": "JAN — SEP 2024",
+        "short": "Proposed MR.DIY information system backed by BPMN process redesign, simulation analysis, and high-fidelity Figma prototypes.",
+        "intro": "Integrated final project spanning Business Process Engineering, Information Systems Analysis & Design, and User Experience Design for MR.DIY operations.",
+        "artSubtitle": "BPMN & Figma Prototype",
+        "note": "Academic simulation outcomes (33% lead time, 20% cost reduction); not verified production results.",
+        "tags": [
+          "BPMN",
+          "Process Simulation",
+          "Requirements Analysis",
+          "UI/UX Design",
+          "Figma"
+        ],
+        "bullets": [
+          "Analyzed and redesigned core operational workflows across procurement, inventory, recruitment, and marketing using BPMN process modeling.",
+          "Translated enterprise business needs into functional and non-functional requirements, system architecture diagrams, and high-fidelity interactive UI prototypes in Figma.",
+          "Conducted process simulation evaluating time, cost, quality, and flexibility improvements.",
+          "Academic Simulation Note: Simulation results indicated a 33% reduction in procurement lead time and a 20% reduction in procurement cost (these are academic simulation outcomes, not verified production results)."
+        ]
+      }
+    },
+    "caseStudies": {
+      "adigov": {
+        "scopeNotice": "<strong>Collaborative Capstone Project:</strong> ADIGOV was developed as a final-year academic group project at Telkom University covering three core domains: <strong>GOVERN</strong>, <strong>MANAGE</strong>, and <strong>ADAPT</strong>. My individual contribution focused exclusively on the <strong>GOVERN</strong> domain (bridging enterprise business strategy with IT oversight), while MANAGE and ADAPT were developed by fellow team members.",
+        "highlightsKicker": "PERSONAL SCOPE",
+        "highlightsTitle": "MY CORE CONTRIBUTIONS",
+        "highlights": [
+          {
+            "title": "GOVERN Domain Architecture",
+            "sub": "Strategic Alignment, Value & Risk indicators"
+          },
+          {
+            "title": "Assessment Worksheet Instrument",
+            "sub": "Spreadsheet scoring & gap analysis modeling"
+          },
+          {
+            "title": "Methodological Validation",
+            "sub": "Usability evaluation & field testing"
+          }
+        ],
+        "tabsAria": "ADIGOV Case Study Sections",
+        "tabs": [
+          "PROJECT OVERVIEW",
+          "MY CONTRIBUTIONS",
+          "EVALUATION & TOOLS",
+          "KEY LEARNINGS"
+        ],
+        "overview": {
+          "bgTitle": "Project Background",
+          "bgText": "A spreadsheet-based IT governance assessment tool developed as part of the Adaptive Digital IT Governance (ADIGOV) final-year capstone project at Telkom University. The tool operationalizes complex enterprise governance standards into structured, measurable evaluation indicators.",
+          "ctxTitle": "Academic Research Context",
+          "ctxText": "Conducted as final-year research bridging academic governance theory with public-sector organizational assessment. The framework aims to establish consistent baseline governance maturity while maintaining strategic alignment with enterprise goals.",
+          "objTitle": "Verified Project Objectives",
+          "objectives": [
+            "<strong>Formulate Assessment Pillars:</strong> Develop structured evaluation criteria across three core strategic dimensions: <em>Strategic Alignment</em>, <em>Digital Value Realization</em>, and <em>Risk &amp; Compliance Oversight</em>.",
+            "<strong>Operationalize Global Frameworks:</strong> Map and integrate industry governance standards (COBIT 2019, ITIL 4, TOGAF 10, ISO/IEC 38500) into actionable assessment worksheets.",
+            "<strong>Bridge Strategy with Technical Controls:</strong> Enable decision-makers to evaluate baseline maturity, recognize governance deficits, and prioritize evidence-based remediation roadmaps."
+          ],
+          "fwTitle": "Governance Frameworks & Global Standards",
+          "frameworks": [
+            {
+              "name": "COBIT 2019",
+              "desc": "Governance objectives, enterprise goals alignment, and process evaluation principles."
+            },
+            {
+              "name": "ITIL 4",
+              "desc": "Service Value System, continual improvement, and stakeholder value co-creation."
+            },
+            {
+              "name": "TOGAF 10",
+              "desc": "Enterprise architecture governance and business-IT strategic alignment principles."
+            },
+            {
+              "name": "ISO/IEC 38500",
+              "desc": "Corporate governance of IT: Evaluate, Direct, and Monitor model."
+            }
+          ]
+        },
+        "contributions": {
+          "intro": "Direct individual contributions focused strictly on the <strong>GOVERN</strong> domain (MANAGE and ADAPT domains were developed by other team members):",
+          "cards": [
+            {
+              "badge": "DOMAIN LEADERSHIP",
+              "title": "GOVERN Domain Instrument Design",
+              "desc": "Architected and developed the spreadsheet-based assessment instrument focusing specifically on the GOVERN domain to evaluate how organizations govern IT strategy, realize digital value, and enforce compliance oversight."
+            },
+            {
+              "badge": "CRITERIA FORMULATION",
+              "title": "Strategic Indicator Development",
+              "desc": "Formulated measurable assessment indicators for Strategic Alignment, Digital Value Realization, and Risk & Compliance Oversight, establishing clear evaluation metrics and scoring rules."
+            },
+            {
+              "badge": "FRAMEWORK SYNTHESIS",
+              "title": "International Standards Mapping",
+              "desc": "Mapped governance evaluation criteria directly to COBIT 2019, ITIL 4, TOGAF 10, and ISO/IEC 38500, ensuring theoretical validity and international benchmark alignment."
+            },
+            {
+              "badge": "EVIDENCE MODELING",
+              "title": "Assessment & Validation Worksheet Engineering",
+              "desc": "Created the spreadsheet evaluation templates and validation models supporting consistent evidence logging, gap analysis, and instrument feedback aggregation."
+            }
+          ]
+        },
+        "eval": {
+          "delivKicker": "DELIVERABLES",
+          "delivTitle": "PROJECT DELIVERABLES",
+          "delivSubtitle": "Assessment Tools & Validation Documentation",
+          "doc1Badge": "ASSESSMENT TEMPLATE",
+          "doc1Title": "Governance Assessment Template",
+          "doc1Desc": "Spreadsheet-based governance assessment worksheet developed for the ADIGOV project.",
+          "doc1Btn": "View Assessment Template",
+          "doc1Aria": "View Governance Assessment Template in Google Sheets (opens in new tab)",
+          "doc2Badge": "VALIDATION TEMPLATE",
+          "doc2Title": "Assessment Validation Template",
+          "doc2Desc": "Spreadsheet template associated with the validation of ADIGOV governance assessment results.",
+          "doc2Note": "Academic research validation worksheet. References Diskominfo Jawa Barat study context; not an officially endorsed enterprise assessment.",
+          "doc2Btn": "View Validation Template",
+          "doc2Aria": "View Assessment Validation Template in Google Sheets (opens in new tab)",
+          "metricsKicker": "EVALUATION METRICS",
+          "metricsDomainTag": "GOVERN DOMAIN ONLY",
+          "metricsTitle": "ADIGOV — GOVERN Domain Evaluation",
+          "metricsSubtitle": "Assessment Instrument Usability Feedback",
+          "kpi1Label": "RESPONDENTS",
+          "kpi1Sub": "Anonymized evaluators",
+          "kpi2Label": "EVALUATION CRITERIA",
+          "kpi2Sub": "Usability dimensions",
+          "kpi3Label": "AVERAGE RATING",
+          "kpi3Sub": "Overall GOVERN feedback",
+          "chartAria": "GOVERN domain assessment usability feedback chart",
+          "chartMaxLabel": "4.0 (Max)",
+          "feedback": [
+            {
+              "criterion": "Clarity & Understandability",
+              "note": "Feedback breakdown: 1× rating of 3, 1× rating of 4 (Scale 1–4)",
+              "aria": "Clarity & Understandability: 3.50 out of 4.00. Rating distribution: one 3, one 4."
+            },
+            {
+              "criterion": "Practicality & Ease of Use",
+              "note": "Feedback breakdown: 1× rating of 3, 1× rating of 4 (Scale 1–4)",
+              "aria": "Practicality & Ease of Use: 3.50 out of 4.00. Rating distribution: one 3, one 4."
+            },
+            {
+              "criterion": "Perceived Usefulness",
+              "note": "Feedback breakdown: 1× rating of 3, 1× rating of 4 (Scale 1–4)",
+              "aria": "Perceived Usefulness: 3.50 out of 4.00. Rating distribution: one 3, one 4."
+            }
+          ],
+          "explanatoryNote": "<strong>Explanatory Note:</strong> Results represent anonymized descriptive feedback from two respondents evaluating the clarity, practicality, and perceived usefulness of the GOVERN assessment instrument.",
+          "disclaimer": "<strong>Methodological Disclaimer:</strong> These results describe instrument evaluation feedback and do not represent organizational IT governance maturity or performance.",
+          "photoKicker": "ON-SITE DOCUMENTATION",
+          "photoTitle": "On-Site Assessment Documentation",
+          "photoSubtitle": "ADIGOV GOVERN Domain Assessment — Diskominfo Jawa Barat",
+          "photoCaption": "ADIGOV GOVERN Domain Assessment — Diskominfo Jawa Barat",
+          "photoAlt": "ADIGOV GOVERN domain assessment session and documentation review at Diskominfo Jawa Barat",
+          "photoAria": "Enlarge On-Site Assessment Documentation photograph in full screen",
+          "photoZoomPill": "Click to Enlarge Fullscreen ↗",
+          "photoDesc": "Field assessment and indicator review session for the ADIGOV GOVERN domain conducted at Diskominfo Jawa Barat.",
+          "photoDisclaimer": "(Academic study context; does not imply official endorsement by the host organization)."
+        },
+        "learnings": {
+          "heading": "Key Project Learnings",
+          "items": [
+            {
+              "title": "Deconstructing Complex Governance Standards",
+              "desc": "Learned to deconstruct theoretical governance frameworks (COBIT, ITIL, TOGAF, ISO/IEC 38500) into practical, measurable assessment indicators tailored for real-world enterprise evaluation."
+            },
+            {
+              "title": "Strategic Alignment & Value Realization",
+              "desc": "Deepened practical understanding of aligning operational IT capabilities with executive governance priorities, digital investment oversight, and regulatory compliance."
+            },
+            {
+              "title": "Methodological Validation & Practical Rigor",
+              "desc": "Gained hands-on experience in assessment instrument validation, evaluating indicator clarity and usability with field evaluators while maintaining strict distinction between academic study instruments and official organizational endorsements."
+            }
+          ]
+        }
+      },
+      "bi": {
+        "scopeNotice": "<strong>Academic Group Project:</strong> Collaborative coursework developed for <strong>Data Warehousing &amp; Business Intelligence</strong> at Telkom University, focused on relational data modeling, cloud MySQL database hosting on Aiven Cloud, and executive sales KPI dashboard visualization in <strong>Google Looker Studio</strong>.",
+        "highlightsKicker": "PERSONAL SCOPE",
+        "highlightsTitle": "MY CORE CONTRIBUTIONS",
+        "highlights": [
+          {
+            "title": "Cloud Database Architecture",
+            "sub": "MySQL on Aiven Cloud & live connectivity"
+          },
+          {
+            "title": "Executive KPI Modeling",
+            "sub": "Sales growth, discount & sub-category metrics"
+          },
+          {
+            "title": "Looker Studio Dashboard",
+            "sub": "Interactive filtering & multi-dimensional views"
+          }
+        ],
+        "tabsAria": "Business Intelligence Case Study Sections",
+        "tabs": [
+          "PROJECT OVERVIEW",
+          "MY CONTRIBUTIONS",
+          "DASHBOARD & TECH",
+          "DEVELOPMENT & LEARNINGS"
+        ],
+        "overview": {
+          "ctxTitle": "Academic Project Context",
+          "ctxText": "Final project coursework developed for the <strong>Data Warehousing &amp; Business Intelligence</strong> course (May 2025) in Information Systems at Telkom University, demonstrating end-to-end cloud data pipeline engineering and executive reporting.",
+          "probTitle": "Business Problem & Scope",
+          "probText": "Multi-regional commercial operations face challenges monitoring disaggregated sales trends, product profitability, and customer discounting patterns. The project addressed the need for consolidated operational metrics to identify sales bottlenecks and support data-driven decision-making.",
+          "objTitle": "Verified Project Objectives",
+          "objectives": [
+            "<strong>Cloud Database Infrastructure:</strong> Structure a normalized relational sales schema and host it on an Aiven Cloud MySQL managed instance.",
+            "<strong>Live Reporting Pipeline:</strong> Establish secure, real-time connectivity between the cloud MySQL database and Google Looker Studio.",
+            "<strong>Executive Performance Metrics:</strong> Design and visualize critical commercial KPIs, including annual sales velocity, discount rates, and category distribution.",
+            "<strong>Multi-Dimensional Filtering:</strong> Implement dynamic dimension filters (date ranges, geographic location, product lines) to empower rapid drill-down analysis."
+          ]
+        },
+        "contributions": {
+          "intro": "Direct personal responsibilities within the collaborative business intelligence team:",
+          "cards": [
+            {
+              "badge": "DATA ENGINEERING",
+              "title": "Cloud MySQL Database Configuration",
+              "desc": "Configured the managed MySQL database instance hosted on Aiven Cloud, managing relational tables and establishing secure live database connectivity with Google Looker Studio."
+            },
+            {
+              "badge": "KPI MODELING",
+              "title": "Executive Performance Metric Design",
+              "desc": "Formulated SQL aggregation queries and calculated metrics to visualize annual sales growth, average customer discount rates, and sales quantity by product sub-category."
+            },
+            {
+              "badge": "VISUALIZATION & UX",
+              "title": "Interactive Dashboard Development",
+              "desc": "Authored interactive dashboard layouts in Google Looker Studio with dynamic dimension filters (date, region, product category) to analyze operational bottlenecks and support data-driven decision-making."
+            }
+          ]
+        },
+        "dashboard": {
+          "kicker": "DASHBOARD SHOWCASE",
+          "title": "SALES PERFORMANCE DASHBOARD",
+          "subtitle": "Business Intelligence & Data Visualization",
+          "caption": "Sales Performance Dashboard — Academic Business Intelligence project originally developed with Google Looker Studio and cloud MySQL",
+          "alt": "Sales Performance Dashboard developed with Google Looker Studio showing sales KPIs, product filters, and sub-category performance visualizations",
+          "aria": "Enlarge Sales Performance Dashboard in full screen",
+          "zoomPill": "Click to Enlarge Fullscreen ↗",
+          "pills": [
+            "Google Looker Studio",
+            "MySQL",
+            "Cloud Data Warehouse",
+            "Executive KPI Reporting"
+          ],
+          "desc": "A visual reconstruction of an academic Sales Performance Dashboard originally developed using Google Looker Studio. The dashboard design includes date, location, and product filters, sales performance indicators, and sub-category sales visualizations.",
+          "disclosure": "<strong>Reconstruction Disclosure:</strong> Portfolio illustration reconstructed from an academic project demonstration. The original live dashboard and database are no longer available.",
+          "enlargeBtn": "Enlarge Fullscreen Preview",
+          "enlargeAria": "Enlarge Sales Performance Dashboard in full screen preview",
+          "toolsTitle": "Tools & Technologies Employed",
+          "tools": [
+            {
+              "name": "Google Looker Studio",
+              "role": "Dashboard authoring, interactive filtering, scorecard formatting & visualization design."
+            },
+            {
+              "name": "MySQL (Aiven Cloud)",
+              "role": "Cloud-hosted relational database instance, schema management & live reporting connection."
+            },
+            {
+              "name": "SQL Data Aggregation",
+              "role": "Query formulation, transactional aggregation, and dimensional data preparation."
+            },
+            {
+              "name": "Executive KPI Design",
+              "role": "KPI scorecards, time-series growth tracking, and sub-category sales distribution charts."
+            }
+          ]
+        },
+        "learnings": [
+          {
+            "title": "Cloud BI Connectivity & Infrastructure",
+            "desc": "Gained hands-on competency establishing reliable live reporting pipelines between cloud database engines (Aiven MySQL) and business intelligence visualization platforms."
+          },
+          {
+            "title": "Executive KPI Operationalization",
+            "desc": "Learned to translate raw relational records into structured, high-level business indicators that highlight commercial performance patterns and operational bottlenecks."
+          },
+          {
+            "title": "Visual Hierarchy & Ergonomics",
+            "desc": "Developed an appreciation for executive dashboard layout, intuitive filter placement, and maintaining visual clarity to support rapid decision-making."
+          },
+          {
+            "title": "Collaborative Analytical Workflows",
+            "desc": "Collaborated effectively across team members to coordinate database schema definitions with dashboard requirements, ensuring cohesive analytical deliverables."
+          }
+        ]
+      },
+      "istock": {
+        "modalTitle": "iStock — Procurement & Inventory Information System for MR.DIY",
+        "leadIntro": "Integrated academic project spanning Business Process Engineering, Information Systems Analysis & Design, and User Experience Design, focused on operational workflow redesign and high-fidelity prototype modeling for MR.DIY.",
+        "scopeNotice": "<strong>Integrated Academic Project:</strong> Coursework bridging Business Process Engineering, IS Analysis &amp; Design, and UX Design at Telkom University. Evaluated operational workflows and structured a proposed procurement and inventory management system for <strong>MR.DIY</strong>.",
+        "highlightsKicker": "PERSONAL SCOPE",
+        "highlightsTitle": "MY CORE CONTRIBUTIONS",
+        "highlights": [
+          {
+            "title": "BPMN Process Modeling",
+            "sub": "As-is & to-be workflow redesign in Bizagi"
+          },
+          {
+            "title": "Process Simulation & CQTF",
+            "sub": "-33% lead time & -20% cost in simulation"
+          },
+          {
+            "title": "Requirements & UI/UX Prototyping",
+            "sub": "System specs & interactive Figma prototypes"
+          }
+        ],
+        "tabsAria": "iStock Case Study Sections",
+        "tabs": [
+          "PROJECT OVERVIEW",
+          "MY CONTRIBUTIONS",
+          "PROCESS & DESIGN",
+          "KEY LEARNINGS"
+        ],
+        "overview": {
+          "ctxTitle": "Academic Project Context",
+          "ctxText": "Integrated final coursework uniting three core disciplines—<strong>Business Process Engineering</strong>, <strong>Information Systems Analysis &amp; Design</strong>, and <strong>User Experience Design</strong> (January – September 2024) at Telkom University.",
+          "entTitle": "Enterprise Context: MR.DIY",
+          "entText": "Analyzed retail operational processes at MR.DIY, investigating existing procedural handovers between retail branch stores, regional warehouses, and procurement teams to define a unified management system named <strong>iStock</strong>.",
+          "objTitle": "Verified Project Objectives",
+          "objectives": [
+            "<strong>Identify Operational Bottlenecks:</strong> Examine procedural delays and inventory visibility gaps across procurement, inventory, recruitment, and marketing workflows.",
+            "<strong>Model &amp; Optimize Workflows:</strong> Redesign as-is business processes into standardized to-be workflows using BPMN 2.0 notation in Bizagi Modeler.",
+            "<strong>Validate via Simulation:</strong> Quantify prospective improvements using discrete-event simulation under Cost, Quality, Time, and Flexibility (CQTF) criteria.",
+            "<strong>Engineer System Specifications:</strong> Translate optimized business flows into functional &amp; non-functional requirements, use cases, and system architecture diagrams.",
+            "<strong>Design Interactive UI Prototypes:</strong> Create user-centered wireframes in Miro and high-fidelity interactive prototypes in Figma for store and warehouse personnel."
+          ]
+        },
+        "contributions": {
+          "intro": "Direct personal responsibilities within the Business Analysis and UI/UX pipeline:",
+          "cards": [
+            {
+              "badge": "PROCESS MODELING & REDESIGN",
+              "title": "BPMN Workflow Analysis & Optimization",
+              "desc": "Analyzed and redesigned core operational workflows across procurement, inventory, recruitment, and marketing using standard BPMN notation in Bizagi Modeler to eliminate procedural handoff delays and operational bottlenecks."
+            },
+            {
+              "badge": "PROCESS SIMULATION",
+              "title": "CQTF Simulation & Performance Modeling",
+              "desc": "Conducted discrete-event process simulations in Bizagi Modeler using Cost, Quality, Time, and Flexibility (CQTF) parameters, validating modeled reductions of 33% in procurement lead time and 20% in process operating cost."
+            },
+            {
+              "badge": "REQUIREMENTS & SYSTEMS ANALYSIS",
+              "title": "Requirements Engineering & System Diagrams",
+              "desc": "Translated operational business needs into formal functional and non-functional specifications, structured use case models, and system workflow diagrams for the proposed iStock information system."
+            },
+            {
+              "badge": "USER EXPERIENCE DESIGN",
+              "title": "UI/UX Prototyping & User Journey Mapping",
+              "desc": "Applied user journey mapping, information architecture, and user-centered design principles to build wireframes in Miro and interactive, high-fidelity UI prototypes in Figma for store and warehouse staff."
+            }
+          ]
+        },
+        "process": {
+          "cards": [
+            {
+              "title": "Process Modeling",
+              "lead": "BPMN 2.0 & Bizagi Modeler",
+              "desc": "Mapped as-is and to-be swimlane processes across store branches, central warehouses, and procurement departments, establishing standardized handoff points and approval gateways."
+            },
+            {
+              "title": "Process Simulation",
+              "lead": "CQTF Simulation Analysis",
+              "desc": "Modeled operational throughput, queue delays, and activity expenses in Bizagi Modeler under Cost, Quality, Time, and Flexibility criteria to objectively validate redesigned processes."
+            },
+            {
+              "title": "Requirements Engineering",
+              "lead": "System Specifications & Use Cases",
+              "desc": "Authored functional & non-functional requirements, use case specifications, and data flow models linking operational retail processes to system software capabilities."
+            },
+            {
+              "title": "UI/UX Prototyping",
+              "lead": "Figma & Miro Prototypes",
+              "desc": "Created user journey maps, low-fidelity wireframes in Miro, and high-fidelity component-driven interactive prototypes in Figma optimized for rapid warehouse and retail store data entry."
+            }
+          ],
+          "simHeading": "Process Simulation Outcomes (Bizagi Modeler)",
+          "metrics": [
+            {
+              "label": "PROCUREMENT LEAD TIME",
+              "val": "-33%",
+              "sub": "Simulation model reduction"
+            },
+            {
+              "label": "PROCUREMENT PROCESS COST",
+              "val": "-20%",
+              "sub": "Simulation model reduction"
+            },
+            {
+              "label": "PROCESS SCOPE",
+              "val": "4 Flows",
+              "sub": "Procurement, inventory, recruitment, marketing"
+            }
+          ],
+          "disclosure": "<strong>Academic Simulation Note:</strong> These figures (-33% lead time and -20% cost) represent theoretical academic simulation outcomes modeled in Bizagi Modeler, not commercial production telemetry at MR.DIY."
+        },
+        "learnings": [
+          {
+            "title": "Bridging Business Analysis with UX Design",
+            "desc": "Mastered the connection between business process modeling (BPMN) and user interface design (Figma), ensuring that every screen and input field maps directly to an underlying operational process task."
+          },
+          {
+            "title": "Objective Process Simulation & Validation",
+            "desc": "Learned to leverage discrete-event simulation in Bizagi Modeler and CQTF frameworks to provide quantitative, data-driven justification for workflow redesigns prior to software engineering investment."
+          },
+          {
+            "title": "Requirements Precision & Traceability",
+            "desc": "Developed the capability to translate unstructured retail operational challenges into clear, verifiable functional and non-functional requirements bridging business stakeholders with technical development teams."
+          },
+          {
+            "title": "User-Centered Design in High-Velocity Environments",
+            "desc": "Deepened user journey mapping and usability concepts through the UI/UX Design study group and coursework, optimizing interface ergonomics for rapid data entry and inventory management accuracy."
+          }
+        ]
+      },
+      "skillhub": {
+        "scopeNotice": "<strong>Collaborative Academic Project:</strong> Developed as a software engineering group project at Telkom University. My direct contributions focused on the <strong>Student Dashboard</strong>, <strong>Quiz Module</strong>, and <strong>Automated Testing with Laravel Dusk</strong>, alongside wider team features including live classes, subscriptions, articles, and certificate generation.",
+        "highlightsKicker": "PERSONAL SCOPE",
+        "highlightsTitle": "MY CORE CONTRIBUTIONS",
+        "highlights": [
+          {
+            "title": "Student Dashboard",
+            "sub": "Workspace interface & progress views"
+          },
+          {
+            "title": "Quiz Module",
+            "sub": "Interactive knowledge check assessments"
+          },
+          {
+            "title": "Automated Testing",
+            "sub": "Laravel Dusk UI & functional suites"
+          }
+        ],
+        "tabsAria": "SkillHub Case Study Sections",
+        "tabs": [
+          "PROJECT OVERVIEW",
+          "MY CONTRIBUTIONS",
+          "TECHNOLOGY STACK",
+          "DEVELOPMENT & TESTING"
+        ],
+        "overview": {
+          "ctxTitle": "Academic Project Context",
+          "ctxText": "Developed as a collaborative final project for the Software Engineering course (March – May 2025) at Telkom University. The project tasked student teams with designing, building, and testing a multi-featured educational web application.",
+          "purposeTitle": "Platform Purpose & Objectives",
+          "purposeText": "SkillHub was engineered to deliver coding education through structured learning workspaces, interactive knowledge assessments, and centralized course management. The platform unites student learning journeys with administrative course oversight.",
+          "scopeTitle": "Full Platform Scope",
+          "scopeText": "The complete team platform incorporates student workspace dashboards, interactive quizzes, live class sessions, subscription management, article publishing, and automated certificate generation upon course completion."
+        },
+        "contributions": {
+          "intro": "Direct personal responsibilities within the collaborative engineering team:",
+          "cards": [
+            {
+              "badge": "CORE FEATURE",
+              "title": "Student Dashboard Module",
+              "desc": "Contributed directly to the architecture and implementation of the Student Dashboard using Laravel and MySQL, providing learners with a clear workspace to access registered courses, track educational milestones, and navigate platform modules."
+            },
+            {
+              "badge": "CORE FEATURE",
+              "title": "Quiz & Assessment Module",
+              "desc": "Developed the interactive Quiz module using Laravel and MySQL, enabling students to participate in modular coding assessments, evaluate comprehension, and record evaluation outcomes."
+            },
+            {
+              "badge": "QUALITY ASSURANCE",
+              "title": "Automated UI & Functional Testing",
+              "desc": "Authored and executed automated UI and functional test suites using Laravel Dusk to systematically validate critical user workflows, form inputs, and interface reliability across the application."
+            }
+          ],
+          "distinction": "<strong>Scope Distinction:</strong> Broader platform modules—including live streaming integration, subscription payment processing, article CMS, and certificate PDF generation—were developed by fellow team members."
+        },
+        "tech": {
+          "intro": "Core technologies organized strictly by architectural purpose as verified in the project repository and CV:",
+          "backendTitle": "Backend Development",
+          "laravelDesc": "PHP Web Framework",
+          "phpDesc": "Server-Side Language",
+          "dbTitle": "Database",
+          "mysqlDesc": "Relational Database Management",
+          "testingTitle": "Testing",
+          "duskDesc": "Browser Automation & UI Testing"
+        },
+        "dev": [
+          {
+            "title": "Engineering & Implementation Workflow",
+            "desc": "Implemented using Laravel's Model-View-Controller (MVC) pattern and MySQL relational database tables. Developed back-end controller logic, data models, and view templates supporting student dashboard navigation and quiz execution."
+          },
+          {
+            "title": "Automated UI & Functional Testing",
+            "desc": "Conducted end-to-end automated testing with Laravel Dusk. Browser-level test scripts validated critical user paths—including user authentication, dashboard data loading, quiz navigation, and response submission—ensuring interface stability and preventing functional regressions."
+          },
+          {
+            "title": "Collaborative Version Control",
+            "desc": "Collaborated within a team Git workflow hosted on GitHub, participating in branch management, code review, and continuous testing to coordinate module development across team members."
+          }
+        ],
+        "repoBtn": "View GitHub Repository",
+        "repoAria": "View SkillHub GitHub Repository (opens in new tab)"
+      },
+      "transtrack": {
+        "scopeNotice": "<strong>Academic IT Governance Case Study:</strong> Final coursework project for the <strong>IT Governance &amp; Management</strong> course at Telkom University. Evaluated enterprise project governance capability for the <strong>Transtrack</strong> case study using the <strong>COBIT 2019</strong> framework and the <strong>Process Assessment Model (PAM)</strong> for process <strong>BAI11 (Manage Project)</strong>.",
+        "highlightsKicker": "ASSESSMENT SCOPE",
+        "highlightsTitle": "CORE GOVERNANCE EVALUATION",
+        "highlights": [
+          {
+            "title": "COBIT 2019 & PAM",
+            "sub": "BAI11 Manage Project capability assessment"
+          },
+          {
+            "title": "Documentation & Gap Analysis",
+            "sub": "Evidence review & governance practice gaps"
+          },
+          {
+            "title": "Improvement Roadmap",
+            "sub": "Strategic recommendations for IT maturity"
+          }
+        ],
+        "tabsAria": "Transtrack Case Study Sections",
+        "tabs": [
+          "PROJECT OVERVIEW",
+          "MY CONTRIBUTIONS",
+          "FRAMEWORK & METHODOLOGY",
+          "KEY LEARNINGS"
+        ],
+        "overview": {
+          "ctxTitle": "Academic Project Context",
+          "ctxText": "Conducted as final coursework for the <strong>IT Governance &amp; Management</strong> curriculum (March – June 2024) in the Information Systems department at Telkom University. The project tasked student analysts with conducting a rigorous IT capability assessment on enterprise case studies.",
+          "focusTitle": "Case Study Focus: Transtrack",
+          "focusText": "Transtrack provided the empirical context for assessing enterprise IT project management practices. The evaluation centered on how project initiatives are governed, authorized, monitored, and documented against recognized international standards.",
+          "objTitle": "Verified Project Objectives",
+          "objectives": [
+            "<strong>Assess Process Capability:</strong> Benchmark Transtrack's project management capability using the COBIT 2019 framework and the Process Assessment Model (PAM).",
+            "<strong>Target BAI11 Governance Domain:</strong> Specifically evaluate process <em>BAI11 (Manage Programs and Projects / Manage Project)</em> across practice execution and work products.",
+            "<strong>Conduct Evidence Gap Analysis:</strong> Analyze process documentation to identify discrepancies between operational practices and target governance criteria.",
+            "<strong>Formulate Improvement Roadmap:</strong> Develop prioritized recommendations and an actionable roadmap to elevate IT governance and project management practices."
+          ]
+        },
+        "contributions": {
+          "intro": "Direct personal responsibilities within the IT governance assessment project:",
+          "cards": [
+            {
+              "badge": "CORE EVALUATION",
+              "title": "BAI11 Process Capability Assessment",
+              "desc": "Assessed Transtrack's <strong>BAI11 (Manage Project)</strong> process capability using COBIT 2019 guidelines and the Process Assessment Model (PAM), evaluating process execution, management practices, and work product completeness."
+            },
+            {
+              "badge": "ANALYSIS & EVIDENCE",
+              "title": "Process Documentation & Artifact Review",
+              "desc": "Examined operational records, project documentation, and management artifacts to assess procedural compliance and identify concrete gaps between existing practices and standard governance criteria."
+            },
+            {
+              "badge": "STRATEGIC PLANNING",
+              "title": "Improvement Roadmap & Recommendations",
+              "desc": "Synthesized findings into an actionable improvement roadmap, formulating phased recommendations to strengthen governance controls, process standardization, and enterprise project management maturity."
+            }
+          ]
+        },
+        "framework": [
+          {
+            "title": "IT Governance Framework",
+            "lead": "COBIT 2019 (ISACA)",
+            "desc": "Utilized the globally recognized COBIT 2019 framework for information and technology governance. Specifically focused on the <strong>Build, Acquire, and Implement (BAI)</strong> domain, analyzing process <strong>BAI11 — Manage Programs and Projects (Manage Project)</strong>."
+          },
+          {
+            "title": "Assessment Approach",
+            "lead": "Process Assessment Model (PAM)",
+            "desc": "Applied Process Assessment Model (PAM) guidelines based on ISO/IEC standards to systematically examine process activities, work product evidence, and capability level indicators."
+          },
+          {
+            "title": "Analysis Methodology",
+            "lead": "Documentation & Gap Analysis",
+            "desc": "Compared documented operational workflows and management artifacts against COBIT 2019 baseline requirements to identify capability deficits and risk areas."
+          },
+          {
+            "title": "Tools & References",
+            "lead": "Evaluation Tooling",
+            "desc": "COBIT 2019 Governance and Management Objectives publications, Process Assessment Model worksheets, and structured gap analysis matrix templates."
+          }
+        ],
+        "learnings": [
+          {
+            "title": "Operationalizing Governance Frameworks",
+            "desc": "Gained hands-on experience translating COBIT 2019 guidance into structured, measurable evaluation criteria for enterprise project management environments."
+          },
+          {
+            "title": "Evidence-Based Assessment Rigor",
+            "desc": "Developed competency in assessing organizational documentation, distinguishing between informal project practices and auditable, governed work products."
+          },
+          {
+            "title": "Translating Gaps into Strategic Roadmaps",
+            "desc": "Learned to formulate phased, practical improvement roadmaps that align technical project governance recommendations with organizational capabilities."
+          },
+          {
+            "title": "Foundation for Advanced IT Governance Work",
+            "desc": "Established core capability assessment methodologies that directly informed subsequent research and development in the <strong>ADIGOV</strong> strategic governance assessment framework."
+          }
+        ]
+      }
+    }
+  },
+  "organizations": {
+    "ariaLabel": "Organizational experience and leadership",
+    "ruleNo": "06 / LEADERSHIP & ENGAGEMENT",
+    "ruleCategory": "ORGANIZATIONAL EXPERIENCE",
+    "heading": "ORGANIZATIONAL <em>EXPERIENCE</em>",
+    "lead": "Leadership, Collaboration & Academic Engagement",
+    "filterBarAria": "Filter organizational experience by category",
+    "filterRowAria": "Organizational experience categories",
+    "carouselNavAria": "Organizational experience carousel navigation",
+    "prevAria": "Previous experience",
+    "nextAria": "Next experience",
+    "viewportAria": "Organizational experience showcase",
+    "liveAll": "Showing all 6 organizational experiences.",
+    "liveCountSingle": "Showing {count} organizational experience.",
+    "liveCountPlural": "Showing {count} organizational experiences.",
+    "closeModalAria": "Close organization details",
+    "filters": {
+      "all": "All Experiences",
+      "leadership": "Leadership",
+      "academicResearch": "Academic & Research",
+      "eventsCommittees": "Events & Committees"
+    },
+    "exploreBtn": "Explore Experience",
+    "photos": "Photos",
+    "certificate": "Certificate",
+    "photosAndCert": "Photos + Certificate",
+    "competencies": {
+      "ariaLabel": "Professional competencies developed",
+      "label": "COMPETENCIES DEVELOPED",
+      "items": [
+        "Leadership & Ownership",
+        "Cross-functional Collaboration",
+        "Communication",
+        "Analytical Thinking"
+      ]
+    },
+    "modalTabs": {
+      "overview": "Overview & Scope",
+      "contributions": "Contributions & Skills",
+      "documentation": "Documentation",
+      "documentationCert": "Documentation & Certificate"
+    },
+    "modalHeadings": {
+      "verifiedCv": "Verified CV Record",
+      "myContributions": "MY CORE CONTRIBUTIONS",
+      "focus": "Focus",
+      "focusRoles": {
+        "Leadership": "Leadership Focus",
+        "Study Group": "Study Group Focus",
+        "Study Club": "Study Club Focus",
+        "Committee": "Committee Focus",
+        "Design": "Design Focus",
+        "Research": "Research Focus"
+      },
+      "contextMandate": "Organizational Context & Mandate:",
+      "coreResponsibilities": "Core Responsibilities",
+      "appliedCompetencies": "Applied Competencies",
+      "keyIndividualContributions": "Key Individual Contributions",
+      "detailedContributions": "Detailed Contributions & Initiatives",
+      "outcomesImpact": "Verified Outcomes & Impact",
+      "toolsPlatforms": "Methodologies & Tools Utilized",
+      "activityDocTitle": "Activity Photographic Documentation",
+      "labDocTitle": "Laboratory Activity Documentation",
+      "eventDocTitle": "Event Photographic Documentation",
+      "photoCounterTemplate": "Photo {current} of {total}",
+      "clickExpand": "Click to expand ↗",
+      "clickExpandCert": "Click to expand certificate ↗",
+      "clickPhotoTitle": "Click to view high-resolution photo in lightbox",
+      "clickCertTitle": "Click to open official certificate in lightbox",
+      "prevPhotoAria": "Previous photo",
+      "nextPhotoAria": "Next photo",
+      "thumbStripAria": "Photo thumbnails",
+      "viewPhotoAriaTemplate": "View photo {index}: {title}",
+      "verifiedCertHeading": "Verified Certificate of Completion / Appointment",
+      "verifiedCredential": "Verified Credential",
+      "tablistAriaTemplate": "{title} details tabs",
+      "sourceNote": "Source: Azhara Rahma Effendi's verified Academic & Professional Curriculum Vitae (CV) records.",
+      "closeDetails": "Close Details"
+    },
+    "cards": {
+      "hmsi": {
+        "roleType": "Leadership Role",
+        "period": "FEB — DEC 2025",
+        "role": "Coordinator, Academic, Research & Technology",
+        "entity": "HMSI Telkom University",
+        "desc": "Directed departmental academic support initiatives, technical skill seminars, and student research development cohorts in structured collaboration with Information Systems faculty leadership.",
+        "tags": [
+          "Academic Leadership",
+          "Technical Workshops",
+          "Faculty Liaison"
+        ],
+        "mediaCount": "4 Photos Available",
+        "mediaTitle": "4 activity photos available",
+        "exploreAria": "Explore HMSI experience details"
+      },
+      "sag": {
+        "roleType": "Research Study Group",
+        "period": "MAY 2024",
+        "role": "Business Process Study Group",
+        "entity": "SAG Laboratory — Telkom University",
+        "desc": "Applied BPM principles and Bizagi Modeler to model, simulate, and optimize institutional workflows and enterprise processes.",
+        "tags": [
+          "BPMN Modeling",
+          "Bizagi",
+          "Process Simulation"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Explore SAG Laboratory experience details"
+      },
+      "esd": {
+        "roleType": "Design Study Group",
+        "period": "JAN — SEP 2024",
+        "role": "UI/UX Design Study Group",
+        "entity": "ESD Laboratory — Telkom University",
+        "desc": "Conducted human-centered design research, user journey mapping, wireframing, and interactive prototyping using Figma and Miro.",
+        "tags": [
+          "Figma Prototyping",
+          "Miro",
+          "User Journeys"
+        ],
+        "mediaCount": "2 Photos + Certificate",
+        "mediaTitle": "2 activity photos and official certificate available",
+        "exploreAria": "Explore ESD Laboratory experience details"
+      },
+      "search": {
+        "roleType": "Academic Society",
+        "period": "NOV 2023 — SEP 2024",
+        "role": "Essay Club Study Member",
+        "entity": "SEARCH Telkom University",
+        "desc": "Participated in collaborative peer-review sessions and structured essay development to refine academic argumentation and writing.",
+        "tags": [
+          "Peer Review",
+          "Academic Writing",
+          "Critical Analysis"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Explore SEARCH experience details"
+      },
+      "eaLecture": {
+        "roleType": "Event Committee",
+        "period": "SEP 2024",
+        "role": "Publication, Decoration & Documentation",
+        "entity": "Enterprise Architecture Public Lecture — Telkom University",
+        "desc": "Designed official promotional visual media and attendee certificates, managing event photography and digital publishing.",
+        "tags": [
+          "Visual Media",
+          "Event Documentation",
+          "Publishing"
+        ],
+        "mediaCount": "1 Photo + 1 Certificate",
+        "mediaTitle": "1 activity photo and 1 certificate available",
+        "exploreAria": "Explore Enterprise Architecture Lecture experience details"
+      },
+      "jbc": {
+        "roleType": "National Competition",
+        "period": "JUL — OCT 2023",
+        "role": "Fundraising Division",
+        "entity": "Java Business Competition — Telkom University",
+        "desc": "Prepared corporate sponsorship proposals, conducted partner outreach, and assisted in fundraising strategies and sponsor coordination.",
+        "tags": [
+          "Corporate Sponsorship",
+          "Partner Outreach",
+          "Fundraising"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Explore Java Business Competition experience details"
+      }
+    },
+    "details": {
+      "hmsi": {
+        "title": "Coordinator, Academic, Research & Technology",
+        "organization": "HMSI Telkom University",
+        "period": "Feb 2025 — Dec 2025",
+        "category": "STUDENT ASSOCIATION DEPARTMENT LEADERSHIP",
+        "headline": "Coordinated academic development, research initiatives, and technical seminars for the Information Systems student body in collaboration with faculty leadership.",
+        "keyContributions": [
+          {
+            "title": "Academic Program Leadership",
+            "desc": "Planned and directed educational workshops, curriculum tutoring sessions, and study support initiatives for undergraduate students."
+          },
+          {
+            "title": "Technical Skill Seminars",
+            "desc": "Facilitated technical skill-building seminars, software engineering discussions, and undergraduate research workshops."
+          },
+          {
+            "title": "Faculty & Stakeholder Liaison",
+            "desc": "Served as departmental bridge between Information Systems faculty members, student committees, and external guest speakers."
+          }
+        ],
+        "summary": "As Coordinator of Akademik, Riset, & Teknologi in Himpunan Mahasiswa Sistem Informasi (HMSI) Telkom University from February to December 2025, led departmental initiatives designed to elevate student academic performance, foster technical competency, and stimulate undergraduate research participation.",
+        "context": "The Academic, Research, and Technology department serves as the core academic catalyst within the Information Systems Student Association, bridging curriculum requirements with industry-relevant technical competencies and faculty research agendas.",
+        "responsibilities": [
+          "Coordinated departmental academic programs, workshops, seminars, and technical mentoring sessions throughout the 2025 term.",
+          "Collaborated directly with Telkom University Information Systems faculty members and departmental heads to align student initiatives with academic standards.",
+          "Facilitated academic study circles, exam preparation bootcamps, and technical skill development cohorts across multiple student batches.",
+          "Monitored program attendance, feedback metrics, and learning outcomes to drive continuous iterative enhancement of student initiatives."
+        ],
+        "skills": [
+          "Program Leadership",
+          "Cross-Functional Collaboration",
+          "Academic Mentoring",
+          "Stakeholder Communication",
+          "Workshop Facilitation",
+          "Event Management"
+        ],
+        "contributions": [
+          {
+            "label": "Strategic Program Planning",
+            "text": "Architected semester-long roadmaps for technical workshops, ensuring topic alignment with emerging IT fields including Data Analytics, Software Engineering, and Enterprise Architecture."
+          },
+          {
+            "label": "Faculty Collaboration",
+            "text": "Organized consultative dialogues with university lecturers to identify student learning hurdles, securing faculty endorsements and guest speakers for specialized review sessions."
+          },
+          {
+            "label": "Student Empowerment & Mentorship",
+            "text": "Mentored junior committee members, delegating operational responsibilities, reviewing workshop curricula, and establishing standard operating procedures for event documentation."
+          },
+          {
+            "label": "Impact & Evaluation",
+            "text": "Gathered structured post-event participant evaluations to benchmark satisfaction, attendee engagement, and knowledge acquisition across all conducted sessions."
+          }
+        ],
+        "outcomes": [
+          "Successfully executed full-year schedule of academic tutorials and technical workshops with sustained high student attendance.",
+          "Strengthened communicative linkages between undergraduate students and faculty administration.",
+          "Formally recognized for dedicated departmental leadership and organizational service."
+        ],
+        "tools": [
+          "Google Workspace",
+          "Notion",
+          "Figma",
+          "Trello",
+          "Zoom / Google Meet"
+        ],
+        "photos": [
+          {
+            "title": "Technical Seminar & Student Forum",
+            "caption": "Interactive student seminar session facilitating technology discussions and academic guidance with student participants."
+          },
+          {
+            "title": "Departmental Collaboration & Planning Session",
+            "caption": "Collaborative working session with student association leaders planning academic milestones and event logistics."
+          },
+          {
+            "title": "Student Body Community Gathering",
+            "caption": "Broad student assembly and departmental presentation engaging the Telkom University Information Systems community."
+          },
+          {
+            "title": "Academic Milestone Review & Evaluation",
+            "caption": "End-of-term evaluation and departmental wrap-up reviewing program outcomes and operational achievements."
+          }
+        ]
+      },
+      "sag": {
+        "title": "Business Process Study Group Member",
+        "organization": "SAG Laboratory — Telkom University",
+        "period": "May 2024",
+        "category": "ACADEMIC RESEARCH LABORATORY STUDY GROUP",
+        "headline": "Applied BPM methodologies and Bizagi Modeler to analyze, model, and simulate enterprise workflows within the Software Engineering & Architecture Group Laboratory.",
+        "keyContributions": [
+          {
+            "title": "BPMN 2.0 Process Modeling",
+            "desc": "Created standardized business process models using Bizagi Modeler adhering to BPMN 2.0 specifications."
+          },
+          {
+            "title": "Workflow Simulation & Analysis",
+            "desc": "Simulated process flow paths, cycle times, and resource constraints to identify operational bottlenecks."
+          },
+          {
+            "title": "Collaborative Architecture Review",
+            "desc": "Participated in laboratory study group sessions benchmarking enterprise business architecture best practices."
+          }
+        ],
+        "summary": "Participated as an active member in the Business Process Study Group at the Software Engineering & Architecture Group (SAG) Laboratory, Telkom University in May 2024, focusing on advanced business process modeling, workflow simulation, and enterprise architecture concepts.",
+        "context": "SAG Laboratory specializes in software engineering, enterprise systems, and business architecture research, providing structured study groups for students to gain rigorous practical competence in industry-standard modeling tools.",
+        "responsibilities": [
+          "Modeled end-to-end business workflows and process architectures using Bizagi Modeler and BPMN 2.0 notation standards.",
+          "Simulated operational execution paths, analyzing queue times, resource allocation, and workflow efficiency.",
+          "Formulated process improvement recommendations by identifying redundant handoffs and operational bottlenecks.",
+          "Engaged in collaborative review sessions, presenting workflow models and incorporating peer feedback."
+        ],
+        "skills": [
+          "Business Process Modeling (BPMN)",
+          "Bizagi Modeler",
+          "Process Simulation",
+          "Workflow Optimization",
+          "Gap Analysis",
+          "Business Architecture"
+        ],
+        "contributions": [
+          {
+            "label": "Process Decomposition",
+            "text": "Deconstructed complex organizational procedures into clear swimlanes, events, gateways, and automated vs manual task classifications."
+          },
+          {
+            "label": "Simulation & Metric Analysis",
+            "text": "Conducted discrete simulation runs to evaluate throughput times, processing delays, and human resource utilization rates."
+          },
+          {
+            "label": "Optimization Proposals",
+            "text": "Designed 'To-Be' process models that streamlined approvals, reduced transition latency, and enhanced operational transparency."
+          }
+        ],
+        "outcomes": [
+          "Successfully completed intensive Business Process study group curriculum with verified competence in Bizagi Modeler.",
+          "Demonstrated proficiency in BPMN 2.0 standards, workflow simulation, and enterprise business process re-engineering.",
+          "Awarded official SAG Laboratory Study Group completion certificate."
+        ],
+        "tools": [
+          "Bizagi Modeler",
+          "BPMN 2.0",
+          "Microsoft Visio / Diagrams.net",
+          "Google Docs"
+        ]
+      },
+      "esd": {
+        "title": "UI/UX Design Study Group Member",
+        "organization": "ESD Laboratory — Telkom University",
+        "period": "Jan 2024 — Sep 2024",
+        "category": "ACADEMIC RESEARCH LABORATORY STUDY GROUP",
+        "headline": "Conducted user experience research, wireframing, and interactive prototyping using Figma and Miro within the Enterprise Systems Development Laboratory.",
+        "keyContributions": [
+          {
+            "title": "User-Centered Interface Design",
+            "desc": "Created wireframes, user personas, and high-fidelity interactive prototypes adhering to human-centered design principles."
+          },
+          {
+            "title": "User Journey & Empathy Mapping",
+            "desc": "Mapped end-to-end customer journeys and empathy diagrams to identify friction points and user pain areas."
+          },
+          {
+            "title": "Heuristic Review & Usability",
+            "desc": "Participated in regular design critique sessions, evaluating usability heuristics and component accessibility."
+          }
+        ],
+        "summary": "Participated in the UI/UX Design Study Group at the Enterprise Systems Development (ESD) Laboratory, Telkom University from January to September 2024, acquiring deep practical skills in user research, wireframing, interaction design, and design systems.",
+        "context": "ESD Laboratory conducts applied research in enterprise applications, software engineering, and digital product design, offering study groups focused on industry-standard UI/UX methodologies.",
+        "responsibilities": [
+          "Conducted exploratory user research, developing user personas, empathy maps, and problem statements for digital products.",
+          "Architected user flows, site maps, and low-fidelity wireframes using Miro to establish intuitive navigation hierarchies.",
+          "Designed pixel-precise high-fidelity screens and component-based design systems in Figma.",
+          "Created interactive, clickable prototypes to simulate realistic user journeys and micro-interactions.",
+          "Participated in laboratory design critiques, presenting rationales and incorporating feedback into design iterations."
+        ],
+        "skills": [
+          "Figma",
+          "Miro",
+          "UI/UX Design",
+          "User Research",
+          "Wireframing",
+          "Interactive Prototyping",
+          "Design Systems",
+          "Usability Heuristics"
+        ],
+        "contributions": [
+          {
+            "label": "Component-Based Design Systems",
+            "text": "Built reusable UI components, color palettes, typography scales, and auto-layout frames in Figma to ensure consistent layout structures."
+          },
+          {
+            "label": "Information Architecture",
+            "text": "Created structured user journeys and flowcharts in Miro to eliminate cognitive friction and simplify multi-step task execution."
+          },
+          {
+            "label": "Interactive Prototyping",
+            "text": "Configured smart animate transitions, interactive component variants, and realistic user flows for usability validation."
+          }
+        ],
+        "outcomes": [
+          "Developed comprehensive UI/UX artifacts across 9 months of structured study group curriculum.",
+          "Mastered industry-standard design tools including Figma and Miro.",
+          "Awarded official ESD Laboratory Study Group certificate of completion."
+        ],
+        "tools": [
+          "Figma",
+          "Miro",
+          "FigJam",
+          "Google Slides"
+        ],
+        "galleryTitle": "Laboratory Activity Documentation",
+        "photos": [
+          {
+            "title": "UI/UX Design Studio Session",
+            "caption": "Interactive design study group session at ESD Laboratory discussing interface layouts, wireframes, and design systems."
+          },
+          {
+            "title": "Collaborative Design Critique",
+            "caption": "Collaborative design review session with ESD Laboratory members evaluating prototype usability and user flows."
+          }
+        ],
+        "certificate": {
+          "title": "ESD Laboratory Study Group Certificate",
+          "subtitle": "Issued by Enterprise Systems Development (ESD) Laboratory, Telkom University",
+          "caption": "Official Certificate of Completion for the UI/UX Design Study Group at ESD Laboratory (Jan — Sep 2024)."
+        }
+      },
+      "search": {
+        "title": "Essay Club Study Member",
+        "organization": "SEARCH Telkom University",
+        "period": "Nov 2023 — Sep 2024",
+        "category": "ACADEMIC & RESEARCH SOCIETY",
+        "headline": "Engaged in rigorous peer-review sessions, academic argumentation structuring, and critical analysis discussions in SEARCH Telkom University.",
+        "keyContributions": [
+          {
+            "title": "Academic Essay Structuring",
+            "desc": "Crafted structured argumentative essays with sound thesis statements, empirical citations, and logical cohesion."
+          },
+          {
+            "title": "Collaborative Peer Review",
+            "desc": "Conducted systematic peer critique sessions evaluating clarity, persuasive rhetoric, and evidence rigor."
+          },
+          {
+            "title": "Critical Discourse & Analysis",
+            "desc": "Participated in group discussions analyzing contemporary technological, socio-economic, and scientific topics."
+          }
+        ],
+        "summary": "Active member of the Essay Club Study in SEARCH (Society of Educational and Academic Research Club) Telkom University from November 2023 to September 2024, sharpening scholarly writing, critical thinking, and structured debate abilities.",
+        "context": "SEARCH is Telkom University's premier academic and scientific writing society, cultivating student excellence in scientific papers, competitive essays, and academic discourse.",
+        "responsibilities": [
+          "Participated in regular essay study sessions focusing on structural outlining, argumentative synthesis, and academic prose.",
+          "Conducted rigorous peer evaluations on fellow members' essay drafts, providing actionable editorial feedback.",
+          "Researched diverse topics spanning technology governance, sustainability, and socio-economic systems.",
+          "Honed analytical argumentation techniques following international academic writing frameworks."
+        ],
+        "skills": [
+          "Academic Writing",
+          "Peer Review",
+          "Critical Thinking",
+          "Argumentation Structuring",
+          "Literature Review",
+          "Editorial Feedback"
+        ],
+        "contributions": [
+          {
+            "label": "Analytical Essay Development",
+            "text": "Authored structured essays focusing on logical progression, counter-argument refutation, and evidence synthesis."
+          },
+          {
+            "label": "Constructive Peer Review",
+            "text": "Reviewed and provided substantive line edits on draft essays, improving coherence, academic tone, and thesis alignment."
+          },
+          {
+            "label": "Collaborative Ideation",
+            "text": "Collaborated with club peers to brainstorm topic frameworks, evaluate research papers, and refine presentation pitches."
+          }
+        ],
+        "outcomes": [
+          "Deepened analytical rigor and academic writing fluency directly supporting academic coursework and research publication drafting.",
+          "Contributed to 10 months of consistent weekly writing workshops and review circles."
+        ],
+        "tools": [
+          "Google Docs",
+          "Mendeley / Zotero",
+          "Grammarly",
+          "Notion"
+        ]
+      },
+      "ea-lecture": {
+        "title": "Publication, Decoration & Documentation Member",
+        "organization": "Enterprise Architecture Public Lecture — Telkom University",
+        "period": "Sep 2024",
+        "category": "ACADEMIC EVENT ORGANIZING COMMITTEE",
+        "headline": "Designed official visual media assets, attendee certificates, and managed live event photography for the Enterprise Architecture Public Lecture.",
+        "keyContributions": [
+          {
+            "title": "Promotional Asset Design",
+            "desc": "Created official promotional posters and visual assets aligned with university design guidelines."
+          },
+          {
+            "title": "Event Certification Design",
+            "desc": "Authored and generated official attendance certificates for keynote speakers and participants."
+          },
+          {
+            "title": "Live Photographic Documentation",
+            "desc": "Captured high-definition photo coverage of keynote lectures, audience discussions, and Q&A sessions."
+          }
+        ],
+        "summary": "Served as an active member of the Publication, Decoration, and Documentation (Pubdekdok) Division for the Enterprise Architecture Public Lecture held at Telkom University in September 2024.",
+        "context": "The public lecture featured prominent enterprise architecture practitioners presenting modern TOGAF frameworks and digital enterprise transformation to university students and faculty.",
+        "responsibilities": [
+          "Designed promotional marketing collateral including digital posters, social media banners, and stage backdrops.",
+          "Formatted and produced official certificates of participation for keynote speakers and attendees.",
+          "Managed real-time photographic documentation and captured live event proceedings throughout keynote and Q&A sessions.",
+          "Archived and organized high-resolution visual assets for departmental social media distribution and post-event reporting."
+        ],
+        "skills": [
+          "Visual Design",
+          "Event Photography",
+          "Digital Asset Management",
+          "Typography & Layout",
+          "Social Media Dissemination"
+        ],
+        "contributions": [
+          {
+            "label": "Design Production",
+            "text": "Created cohesive visual identity materials across digital announcements, screen backdrops, and printed name tags."
+          },
+          {
+            "label": "Media Coverage",
+            "text": "Documented keynote presentations, interactive question rounds, and formal memento handover ceremonies."
+          },
+          {
+            "label": "Post-Event Publishing",
+            "text": "Curated and color-graded photo documentation for immediate distribution via institutional channels."
+          }
+        ],
+        "outcomes": [
+          "Delivered complete visual package on schedule, enhancing attendee engagement and event prestige.",
+          "Ensured 100% timely issuance of participant and speaker certificates."
+        ],
+        "tools": [
+          "Canva / Figma",
+          "Adobe Photoshop / Lightroom",
+          "Google Drive"
+        ],
+        "galleryTitle": "Event Photographic Documentation",
+        "photos": [
+          {
+            "title": "Enterprise Architecture Public Lecture Documentation",
+            "caption": "Live event session and participant engagement during the Enterprise Architecture Public Lecture organized in collaboration with SAG Laboratory."
+          }
+        ],
+        "certificate": {
+          "title": "Enterprise Architecture Committee Certificate",
+          "subtitle": "Issued by SAG Laboratory & Telkom University",
+          "caption": "Official Certificate of Appreciation recognizing contributions in the Publication, Decoration & Documentation Division (Sep 2024)."
+        }
+      },
+      "jbc": {
+        "title": "Fundraising Division Member",
+        "organization": "Java Business Competition — Telkom University",
+        "period": "Jul 2023 — Oct 2023",
+        "category": "NATIONAL STUDENT COMPETITION COMMITTEE",
+        "headline": "Prepared corporate sponsorship proposals, conducted partner outreach, and supported fundraising strategies for the prestigious Java Business Competition.",
+        "keyContributions": [
+          {
+            "title": "Sponsorship Proposal Drafting",
+            "desc": "Drafted compelling sponsorship packages detailing brand exposure tiers, attendee demographics, and partner ROI."
+          },
+          {
+            "title": "Corporate Partner Outreach",
+            "desc": "Contacted prospective corporate sponsors, delivering pitch communications and negotiating partnership deliverables."
+          },
+          {
+            "title": "Fundraising Coordination",
+            "desc": "Collaborated with the committee finance division to track sponsorship pipelines and meet organizational budget goals."
+          }
+        ],
+        "summary": "Served as a key member of the Fundraising (Dana Usaha / Sponsorship) Division for the Java Business Competition (JBC) at Telkom University from July to October 2023.",
+        "context": "Java Business Competition is a flagship national-level business case and business plan competition drawing student delegates from top universities across Indonesia.",
+        "responsibilities": [
+          "Formulated sponsorship packages highlighting branding exposure, digital presence, and on-site activation benefits for enterprise partners.",
+          "Prospected and established communication channels with potential corporate and retail sponsors.",
+          "Coordinated the fulfillment of sponsor entitlements, including logo placements, marketing mentions, and product distributions.",
+          "Collaborated with committee leadership to achieve event financial independence and meet overarching budgetary targets."
+        ],
+        "skills": [
+          "Sponsorship Outreach",
+          "Proposal Development",
+          "B2B Communication",
+          "Financial Budgeting",
+          "Partnership Management",
+          "Team Coordination"
+        ],
+        "contributions": [
+          {
+            "label": "Proposal Customization",
+            "text": "Tailored sponsorship decks to target enterprise industries, emphasizing graduate talent recruitment and brand positioning."
+          },
+          {
+            "label": "Pipeline Management",
+            "text": "Maintained outreach status logs, tracking proposal dispatches, follow-up calls, and contract approvals."
+          },
+          {
+            "label": "Sponsor Liaison",
+            "text": "Served as dedicated contact person ensuring sponsor brand assets met display standards across all competition media."
+          }
+        ],
+        "outcomes": [
+          "Contributed to the successful funding of a national business competition with hundreds of participants.",
+          "Acquired practical experience in professional business communication, negotiation, and sponsorship contract management."
+        ],
+        "tools": [
+          "Microsoft Word / Excel",
+          "Google Workspace",
+          "Canva",
+          "WhatsApp Business / Email"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "ruleNo": "07 / TECHNICAL CAPABILITIES",
+    "ruleCategory": "SKILLS & TOOLKIT",
+    "heading": "SKILLS & <span class=\"skills-toolkit-accent\">TOOLKIT</span>",
+    "lead": "Technology Stack, Methodologies & Domain Competencies",
+    "matrixEyebrow": "TECHNOLOGY & COMPETENCY MATRIX",
+    "countBadge": "28 Competencies",
+    "countSingle": "{count} Competency",
+    "countPlural": "{count} Competencies",
+    "cardAriaTemplate": "View details for {name} ({category})",
+    "intro": "Applied tools, software engineering frameworks, and verified business competencies demonstrated through professional internship, academic systems, and research.",
+    "searchPlaceholder": "Search skills or technologies…",
+    "clearSearchAria": "Clear search query",
+    "resultsCount": "Showing 28 competencies",
+    "emptyStateTitle": "No matching competencies found",
+    "emptyStateDesc": "No skills match your search within the active filter category.",
+    "resetBtn": "Reset Search & Filters",
+    "filters": {
+      "all": "All Skills",
+      "businessAnalysis": "Business Analysis",
+      "dataBi": "Data & BI",
+      "softwareEngineering": "Software Engineering",
+      "uiUx": "UI/UX Design",
+      "itGovernance": "IT Governance"
+    },
+    "categories": {
+      "business-analysis": "Business Analysis",
+      "data-bi": "Data & BI",
+      "software-engineering": "Software Engineering",
+      "ui-ux": "UI/UX Design",
+      "it-governance": "IT Governance"
+    },
+    "exploreDetails": "Explore Details",
+    "drawer": {
+      "appliedIn": "APPLIED IN:",
+      "viewProject": "View Related Project:",
+      "viewExperience": "View Experience:",
+      "closeAria": "Close skill details",
+      "openProjectAriaTemplate": "Open related project case study for {name}",
+      "navExpAria": "Navigate to work experience section"
+    },
+    "items": {
+      "requirements-analysis": {
+        "name": "Requirements Analysis",
+        "applicationContext": "Specification & Elicitation",
+        "shortContext": "Functional & Non-Functional Specs",
+        "description": "Translating stakeholder business needs into structured functional and non-functional requirements, system diagrams, and specifications for engineering execution.",
+        "usageContext": "iStock Procurement & Inventory System (Integrated Course Project)",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "bpmn-modeling": {
+        "name": "BPMN Process Modeling",
+        "applicationContext": "Workflow & Notation Standards",
+        "shortContext": "BPMN 2.0 Swimlanes & Gateways",
+        "description": "Standardized business process modeling using BPMN 2.0, mapping swimlanes, sequential tasks, decision gateways, and automated vs manual operational handoffs.",
+        "usageContext": "iStock Course Project & SAG Laboratory Study Group",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "gap-analysis": {
+        "name": "Gap Analysis",
+        "applicationContext": "Process & Capability Assessment",
+        "shortContext": "As-Is vs To-Be Workflows",
+        "description": "Evaluating operational gaps between existing As-Is procedures and target To-Be states to identify inefficiencies, redundant steps, and governance compliance hurdles.",
+        "usageContext": "Transtrack IT Governance Analysis & iStock Course Project",
+        "relatedTitle": "Transtrack Case",
+        "transparencyNote": ""
+      },
+      "process-improvement": {
+        "name": "Process Improvement",
+        "applicationContext": "Workflow Optimization",
+        "shortContext": "Cost-Quality-Time Analysis",
+        "description": "Redesigning business processes using cost, quality, time, and flexibility analysis; simulating operational scenarios to eliminate bottlenecks and optimize throughput.",
+        "usageContext": "iStock Procurement & Inventory Course Project",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "use-cases": {
+        "name": "Use Case Modeling",
+        "applicationContext": "System Behavioral Modeling",
+        "shortContext": "Actor Interaction & Flows",
+        "description": "Defining system boundaries, user actor roles, preconditions, happy paths, and alternative exception flows through structured use case diagrams and specifications.",
+        "usageContext": "iStock Procurement & Inventory System Course Project",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "user-stories": {
+        "name": "User Stories",
+        "applicationContext": "Agile Functional Scenarios",
+        "shortContext": "Acceptance Criteria",
+        "description": "Formulating user-centered functional stories accompanied by measurable acceptance criteria to align development teams with user persona requirements.",
+        "usageContext": "iStock Procurement & Inventory Course Project",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "stakeholder-communication": {
+        "name": "Stakeholder Communication",
+        "applicationContext": "Cross-Functional Alignment",
+        "shortContext": "User Alignment & Reviews",
+        "description": "Conducting stakeholder interviews, facilitating requirements walkthroughs, and bridging operational expectations between business divisions and technical developers.",
+        "usageContext": "PT Pertamina Hulu Rokan (IT Business Solutions Internship)",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "uat-testing": {
+        "name": "UAT & Functional Testing",
+        "applicationContext": "Verification & Manuals",
+        "shortContext": "Test Scenarios & TKPA",
+        "description": "Formulating test scenarios, validating application features against specifications, conducting functional testing, and authoring user manual documentation (TKPA).",
+        "usageContext": "PT Pertamina Hulu Rokan Internship & SkillHub Course Project",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "power-bi": {
+        "name": "Microsoft Power BI",
+        "applicationContext": "Enterprise Dashboard Visualization",
+        "shortContext": "Operational Dashboard Development",
+        "description": "Developed interactive Power BI operational dashboards visualizing material availability and employee attendance tracking with function, team, and date filtering.",
+        "usageContext": "PT Pertamina Hulu Rokan (IT Business Solutions Intern)",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "looker-studio": {
+        "name": "Google Looker Studio",
+        "applicationContext": "Cloud BI Analytics",
+        "shortContext": "Sales Performance Dashboard",
+        "description": "Designed an interactive sales performance dashboard connected to cloud MySQL data warehouse, monitoring annual sales growth, discounts, and order volume.",
+        "usageContext": "Business Intelligence & Process Optimization Project",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "mysql-bi": {
+        "name": "MySQL",
+        "applicationContext": "Relational Data Warehousing",
+        "shortContext": "Aiven Cloud Database",
+        "description": "Configured cloud-hosted relational database on Aiven Cloud, managing relational tables and structured analytical queries connected to Looker Studio.",
+        "usageContext": "Business Intelligence Project & SkillHub Web Platform",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "excel": {
+        "name": "Microsoft Excel",
+        "applicationContext": "Advanced Spreadsheet Modeling",
+        "shortContext": "Assessment Matrices & Data Analysis",
+        "description": "Advanced formulas, lookup structures, statistical aggregations, and tabular IT governance scoring calculations developed for academic assessment frameworks.",
+        "usageContext": "ADIGOV Strategic Governance Assessment Tool",
+        "relatedTitle": "ADIGOV Assessment Tool",
+        "transparencyNote": ""
+      },
+      "sql-querying": {
+        "name": "SQL (Intermediate)",
+        "applicationContext": "Querying & Data Aggregation",
+        "shortContext": "Relational Joins & Transformations",
+        "description": "Intermediate relational query drafting, multi-table joins, grouped aggregations, and dataset filtering supporting reporting dashboards.",
+        "usageContext": "Business Intelligence Project & PT Pertamina Hulu Rokan Internship",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "data-visualization": {
+        "name": "Data Visualization",
+        "applicationContext": "KPI Design & Reporting",
+        "shortContext": "Business Intelligence Charts",
+        "description": "Transforming multidimensional data into clear executive charts, trendlines, comparative heatmaps, and actionable decision-support dashboards.",
+        "usageContext": "Business Intelligence Course Project & Corporate Internship",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "laravel": {
+        "name": "Laravel",
+        "applicationContext": "Full-Stack MVC Framework",
+        "shortContext": "Web Learning Platform Development",
+        "description": "Developed web-based platform modules utilizing Laravel MVC architecture, routing, controllers, Blade templates, and Eloquent ORM relations.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "SkillHub Platform",
+        "transparencyNote": ""
+      },
+      "php": {
+        "name": "PHP",
+        "applicationContext": "Backend Web Engineering",
+        "shortContext": "Object-Oriented Programming",
+        "description": "Backend logic implementation, server-side data processing, user authentication, and business rules integrated within the Laravel ecosystem.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "SkillHub Platform",
+        "transparencyNote": ""
+      },
+      "mysql-dev": {
+        "name": "MySQL (Database Design)",
+        "applicationContext": "Relational Database Engineering",
+        "shortContext": "Schema Migrations & Relations",
+        "description": "Engineered database schemas, migrations, primary/foreign key constraints, and seeders supporting user learning, quiz, and course data.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "SkillHub Platform",
+        "transparencyNote": ""
+      },
+      "laravel-dusk": {
+        "name": "Laravel Dusk",
+        "applicationContext": "Automated Browser & UI Testing",
+        "shortContext": "End-to-End Test Automation",
+        "description": "Authored automated browser testing scripts to validate user journeys, dashboard interactions, and quiz module functionality programmatically.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "SkillHub Platform",
+        "transparencyNote": ""
+      },
+      "github": {
+        "name": "GitHub",
+        "applicationContext": "Version Control & Collaboration",
+        "shortContext": "Git Repository Management",
+        "description": "Collaborative version control, pull requests, branch management, merge conflict resolution, and technical code documentation.",
+        "usageContext": "SkillHub Collaborative Engineering Repository",
+        "relatedTitle": "SkillHub Platform",
+        "transparencyNote": ""
+      },
+      "figma": {
+        "name": "Figma",
+        "applicationContext": "High-Fidelity UI Prototyping",
+        "shortContext": "Design Systems & Wireframes",
+        "description": "Created interactive high-fidelity user interface prototypes, responsive component sets, color palettes, and structured user navigation flows.",
+        "usageContext": "iStock Course Project & ESD Laboratory Study Group",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "miro": {
+        "name": "Miro",
+        "applicationContext": "User Research & Flowcharts",
+        "shortContext": "Journey Mapping & Architecture",
+        "description": "Architected low-fidelity wireframes, information architecture diagrams, customer journey maps, and empathy diagrams to eliminate user friction.",
+        "usageContext": "iStock Course Project & ESD Laboratory Study Group",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "bizagi": {
+        "name": "Bizagi Modeler",
+        "applicationContext": "BPMN 2.0 Process Simulation",
+        "shortContext": "Workflow Modeling & Simulation",
+        "description": "Modeled enterprise workflows and performed discrete simulation runs to measure cycle times, resource allocation, and operational handoff latency.",
+        "usageContext": "iStock Course Project & SAG Laboratory Study Group",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "wireframing": {
+        "name": "Wireframing & Prototyping",
+        "applicationContext": "Interaction & Usability Design",
+        "shortContext": "Low-to-High Fidelity Prototypes",
+        "description": "Translating user requirements into low-fidelity conceptual layouts and interactive clickable prototypes simulating real-world digital interactions.",
+        "usageContext": "iStock Integrated Course Project & ESD Laboratory",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "user-journey": {
+        "name": "User Journey Mapping",
+        "applicationContext": "Human-Centered Design Research",
+        "shortContext": "Touchpoint & Empathy Mapping",
+        "description": "Mapping user emotional touchpoints, expectations, and operational roadblocks across multi-step procurement and inventory workflows.",
+        "usageContext": "iStock Integrated Course Project & ESD Laboratory",
+        "relatedTitle": "iStock System",
+        "transparencyNote": ""
+      },
+      "cobit": {
+        "name": "COBIT 2019",
+        "applicationContext": "Academic Evaluation & PAM Assessment",
+        "shortContext": "Process Capability Analysis",
+        "description": "Applied the Process Assessment Model (PAM) to evaluate Transtrack's BAI11 (Manage Project) process capability and mapped design factors in ADIGOV.",
+        "usageContext": "ADIGOV Final-Year Project & Transtrack Course Project",
+        "relatedTitle": "Transtrack Case",
+        "transparencyNote": "Framework knowledge applied in academic projects; does not denote formal professional certification."
+      },
+      "itil": {
+        "name": "ITIL 4",
+        "applicationContext": "Academic Framework Mapping",
+        "shortContext": "Service Value System Alignment",
+        "description": "Mapped IT service management principles, continual improvement, and service value chain concepts into the ADIGOV governance assessment indicators.",
+        "usageContext": "ADIGOV Final-Year Project (GOVERN Domain)",
+        "relatedTitle": "ADIGOV Assessment Tool",
+        "transparencyNote": "Framework knowledge applied in academic projects; does not denote formal professional certification."
+      },
+      "togaf": {
+        "name": "TOGAF (TOGAF 10 Standard)",
+        "applicationContext": "Architecture Governance & Foundation Training",
+        "shortContext": "Enterprise Architecture Concepts",
+        "description": "Studied enterprise architecture principles, Architecture Development Method (ADM) phases, and governance strategy through coursework and Udemy foundation training.",
+        "usageContext": "ADIGOV Final-Year Project & Enterprise Architecture Training",
+        "relatedTitle": "ADIGOV Assessment Tool",
+        "transparencyNote": "Enterprise Architecture Foundation training completed via Udemy; framework applied in academic project."
+      },
+      "iso-iec-38500": {
+        "name": "ISO/IEC 38500",
+        "applicationContext": "Corporate Governance of IT Standards",
+        "shortContext": "Evaluate, Direct & Monitor",
+        "description": "Mapped corporate governance principles (Evaluate, Direct, Monitor) into assessment indicators for Strategic Alignment and Risk & Compliance oversight.",
+        "usageContext": "ADIGOV Final-Year Project (GOVERN Domain)",
+        "relatedTitle": "ADIGOV Assessment Tool",
+        "transparencyNote": "International standard studied and applied in academic evaluation tool; does not denote formal certification."
+      }
+    }
+  },
+  "capabilities": {
+    "ariaLabel": "Professional capabilities, research and languages",
+    "skillsAria": "Skills and technology showcase",
+    "skillsFilterAria": "Filter skills by domain category",
+    "skillsGridAria": "Skills and technology showcase cards",
+    "researchAria": "Academic research and publications",
+    "languagesAria": "Languages and global communication",
+    "languagesCardAria": "Multilingual fluency and communication",
+    "ruleNo": "07 / PROFESSIONAL PROFILE",
+    "ruleCategory": "PROFESSIONAL CAPABILITIES",
+    "heading": "PROFESSIONAL <em>CAPABILITIES</em>",
+    "lead": "A multidisciplinary toolkit spanning business analysis, data analytics, technology, research, and communication.",
+    "subsections": {
+      "skills": "01 / SKILLS & TOOLKIT",
+      "research": "02 / RESEARCH & PUBLICATION",
+      "languages": "03 / LANGUAGES & COMMUNICATION"
+    },
+    "carousel": {
+      "prevAria": "Previous skills",
+      "nextAria": "Next skills",
+      "navAria": "Skills carousel navigation"
+    }
+  },
+  "research": {
+    "ruleNo": "08 / ACADEMIC SCHOLARSHIP",
+    "ruleCategory": "RESEARCH & PUBLICATION",
+    "heading": "RESEARCH & <em>PUBLICATION</em>",
+    "lead": "Peer-Reviewed Academic Scholarship",
+    "badgePub": "Conference Research Publication",
+    "badgeStatus": "Accepted — Publication in Process",
+    "paperTitle": "Design and Development of a Strategic Governance Assessment Tool for an Integrated IT Governance",
+    "shortContext": "Independent peer-reviewed conference paper investigating digital IT governance assessment frameworks, strategic alignment, and compliance evaluation (separate from the ADIGOV group thesis).",
+    "context": "An independent peer-reviewed academic research paper investigating digital IT governance assessment frameworks, strategic alignment, and compliance evaluation. This independent scholarship is strictly separate from the final-year group thesis.",
+    "toggleBtn": "View Research Scope & Core Pillars",
+    "pillars": [
+      {
+        "num": "01",
+        "title": "Strategic Alignment",
+        "desc": "Harmonizing organizational digital objectives with IT capability models to ensure measurable business value delivery."
+      },
+      {
+        "num": "02",
+        "title": "Digital Value Realization",
+        "desc": "Quantifying return on technology investments and evaluating service delivery maturity across operational units."
+      },
+      {
+        "num": "03",
+        "title": "Risk & Compliance Oversight",
+        "desc": "Assessing governance controls, security compliance protocols, and regulatory alignment against international standards."
+      },
+      {
+        "num": "04",
+        "title": "Framework Synthesis",
+        "desc": "Integrating evaluation metrics from COBIT 2019 and ISO/IEC 38500 into a unified, actionable digital assessment instrument."
+      }
+    ],
+    "tags": [
+      "Strategic Alignment",
+      "Digital Value Realization",
+      "Risk & Compliance Oversight",
+      "IT Governance Frameworks"
+    ],
+    "sidebarHeading": "PUBLICATION METADATA",
+    "metaConference": "CONFERENCE",
+    "metaManuscript": "MANUSCRIPT IDENTIFIER",
+    "metaAuthor": "AUTHOR",
+    "metaStatus": "STATUS",
+    "statusVal": "Accepted — In Process",
+    "metaPeerReview": "PEER REVIEW",
+    "peerReviewVal": "Independent Academic Review",
+    "citationLabel": "OFFICIAL CITATION (PRE-PUB):",
+    "copyBtn": "Copy Citation",
+    "copyAria": "Copy citation to clipboard",
+    "copyFallback": "Press Ctrl+C to copy",
+    "copiedBtn": "✓ Citation Copied!",
+    "clarificationNote": "Independent research publication. Not associated with the ADIGOV thesis group project.",
+    "viewDetailsBtn": "VIEW RESEARCH DETAILS",
+    "scopeHeading": "RESEARCH SCOPE & CORE PILLARS",
+    "closeBtn": "Close Details",
+    "closeModalAria": "Close research details",
+    "verifiedRecord": "Accepted Conference Paper",
+    "conferenceName": "INSIGHT 2026",
+    "conferenceLinkAria": "INSIGHT 2026 official conference website (opens in new tab)",
+    "metaPublisher": "PUBLISHER",
+    "publisherName": "Springer",
+    "publisherSeries": "Lecture Notes in Networks and Systems (LNNS)",
+    "publisherStatus": "Planned Publication",
+    "metaIndexing": "INDEXING",
+    "indexingName": "Scopus",
+    "indexingDetail": "Expected Indexing",
+    "indexingStatus": "Subject to Indexing",
+    "manuscriptId": "INSIGHT 2026-182",
+    "authorName": "Azhara Rahma Effendi",
+    "sourceNote": "Independent conference research publication. Strictly separate from the ADIGOV final-year thesis group project."
+  },
+  "languages": {
+    "ruleNo": "09 / GLOBAL PROFICIENCY",
+    "ruleCategory": "LANGUAGES & COMMUNICATION",
+    "heading": "LANGUAGES & <em>COMMUNICATION</em>",
+    "lead": "Multilingual Fluency & Professional Working Proficiency",
+    "appliedContext": "APPLIED CONTEXT:",
+    "indonesian": {
+      "name": "Indonesian",
+      "nativeName": "Bahasa Indonesia",
+      "levelBadge": "Native Fluency",
+      "flagAlt": "Flag of Indonesia",
+      "desc": "Native fluency; primary language of academic instruction, professional correspondence, official documentation, and technical reporting.",
+      "chips": [
+        "Academic Research & Thesis",
+        "Executive Reporting",
+        "Stakeholder Presentations"
+      ]
+    },
+    "english": {
+      "name": "English",
+      "nativeName": "Professional Working Proficiency",
+      "levelBadge": "Working Proficiency",
+      "flagAlt": "Flag of the United Kingdom",
+      "desc": "Professional working proficiency; reading and analyzing international IT governance frameworks (COBIT, ITIL, TOGAF), writing technical documentation, and cross-functional technical communication.",
+      "chips": [
+        "IT Governance Frameworks",
+        "Technical Documentation",
+        "Cross-Functional Collaboration"
+      ]
+    }
+  },
+  "contact": {
+    "by": "BY AZHARA RAHMA EFFENDI",
+    "tagline": "LET'S WORK TOGETHER",
+    "scriptTitle": "Thank You",
+    "subtext": "LET'S TURN AN IDEA INTO SOMETHING MEANINGFUL.",
+    "generalCvBtn": "GENERAL CV ↓",
+    "baCvBtn": "BUSINESS ANALYST CV ↓",
+    "ruleNo": "08 / GET IN TOUCH",
+    "ruleCategory": "CONTACT & CONNECT",
+    "heading": "LET'S <em>CONNECT</em>",
+    "intro": "I'm open to opportunities as an IT Business Analyst, IT GRC, Technology Consulting, and related roles, as well as meaningful professional collaborations.",
+    "channelsAria": "Direct contact and social profiles",
+    "channels": {
+      "emailLabel": "EMAIL",
+      "emailValue": "azhararhm.e13@gmail.com",
+      "emailAria": "Send email to azhararhm.e13@gmail.com",
+      "linkedinLabel": "LINKEDIN",
+      "linkedinValue": "linkedin.com/in/azhararhma",
+      "linkedinAria": "Visit Azhara Rahma Effendi LinkedIn profile (opens in new tab)",
+      "instagramLabel": "INSTAGRAM",
+      "instagramValue": "@azhararhma",
+      "instagramAria": "Visit Azhara Rahma Effendi Instagram profile @azhararhma (opens in new tab)",
+      "phoneLabel": "PHONE / WHATSAPP",
+      "phoneValue": "+62 823-7295-0627",
+      "whatsappAria": "Open WhatsApp chat with Azhara Rahma Effendi at +62 823-7295-0627 (opens in new tab)",
+      "whatsappBtn": "WhatsApp ↗",
+      "callBtn": "Call",
+      "callBtnAria": "Call +62 823-7295-0627 directly",
+      "addressLabel": "DOMICILE ADDRESS",
+      "addressValue": "Jl. Dr. Ciptomangunkusumo No.75,<br>Sumur Batu, Kec. Tlk. Betung Utara,<br>Kota Bandar Lampung, Lampung 35228",
+      "mapsBtn": "View on Maps ↗",
+      "mapsAria": "View domicile address on Google Maps (opens in new tab)"
+    },
+    "docs": {
+      "heading": "PROFESSIONAL DOCUMENTS",
+      "subtitle": "Explore my curriculum vitae directly in your browser.",
+      "badgePdf": "PDF PREVIEW",
+      "cvTitle": "CV — AZHARA RAHMA EFFENDI",
+      "cvDesc": "Explore my professional background, business analysis experience, technical skills, academic projects, and organizational involvement.",
+      "cvAria": "Preview CV — Azhara Rahma Effendi PDF in a new browser tab",
+      "previewBtn": "PREVIEW CV"
+    },
+    "backToTopAria": "Scroll back to top of portfolio",
+    "backToTop": "BACK TO TOP ↑",
+    "copyright": "© <span id=\"year\">2026</span>. Designed &amp; Developed by <strong class=\"contact-copyright-author\">Azhara Rahma Effendi</strong>"
+  },
+  "lightbox": {
+    "closeAria": "Close image preview",
+    "prevAria": "Previous internship photograph",
+    "nextAria": "Next internship photograph",
+    "defaultAlt": "Image preview"
+  }
+}

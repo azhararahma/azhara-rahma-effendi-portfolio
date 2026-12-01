@@ -1,0 +1,2084 @@
+{
+  "meta": {
+    "siteTitle": "Azhara Rahma Effendi — Portofolio",
+    "siteDescription": "Portofolio profesional Azhara Rahma Effendi — Lulusan Sistem Informasi yang berfokus pada tata kelola TI, analisis bisnis, BI, rekayasa perangkat lunak, dan pengalaman digital.",
+    "role": "Lulusan Sistem Informasi"
+  },
+  "nav": {
+    "skipToContent": "Loncat ke konten",
+    "brand": "AR",
+    "brandAria": "Kembali ke beranda",
+    "menuToggleAria": "Buka atau tutup menu navigasi",
+    "moreMenuAria": "Tautan navigasi lainnya",
+    "langMenuAria": "Pilihan bahasa yang tersedia",
+    "home": "Beranda",
+    "about": "Tentang",
+    "education": "Pendidikan",
+    "experience": "Pengalaman",
+    "projects": "Proyek",
+    "organizations": "Organisasi",
+    "capabilities": "Kompetensi Profesional",
+    "skills": "Keahlian & Perangkat",
+    "research": "Riset & Publikasi",
+    "languages": "Bahasa & Komunikasi",
+    "contact": "Kontak",
+    "downloadCv": "Unduh CV",
+    "viewCv": "Lihat CV",
+    "viewCvAria": "Lihat CV — Azhara Rahma Effendi PDF di tab baru",
+    "mainNavAria": "Navigasi utama",
+    "more": "Lainnya"
+  },
+  "hero": {
+    "yearLabel": "Portofolio 2026",
+    "roleLabel": "Lulusan Sistem Informasi",
+    "scriptTitle": "Portofolio",
+    "portraitAlt": "Azhara Rahma Effendi — Lulusan Sistem Informasi, Telkom University",
+    "silhouetteLabel": "TEMPAT FOTO PROFIL",
+    "name": "Azhara Rahma Effendi",
+    "email": "azhararhm.e13@gmail.com",
+    "contactButton": "Hubungi Saya",
+    "contactAria": "Gulir ke bagian Kontak",
+    "exploreButton": "Jelajahi",
+    "exploreAria": "Gulir ke bagian Tentang Saya",
+    "ariaLabel": "Halaman utama portofolio"
+  },
+  "about": {
+    "ariaLabel": "Tentang Azhara Rahma Effendi",
+    "eyebrow": "01 / PENGENALAN",
+    "title": "TENTANG <em>SAYA</em>",
+    "visualCaption": "PERSPEKTIF MULTIDISIPLIN",
+    "portraitAlt": "Azhara Rahma Effendi memegang penghargaan akademik di Telkom University",
+    "typingAria": "Bidang fokus profesional",
+    "lead": "Menghubungkan <span>pemikiran bisnis</span>, teknologi, dan desain yang cermat.",
+    "bioParagraph1": "Saya Azhara Rahma Effendi, lulusan Sistem Informasi dari Telkom University dengan minat kuat di bidang IT Business Analysis, perbaikan proses bisnis, serta IT Governance, Risk & Compliance (IT GRC). Saya senang menghubungkan kebutuhan bisnis dengan teknologi melalui analisis kebutuhan, pemodelan proses, dan pemecahan masalah yang terstruktur.",
+    "bioParagraph2": "Selama magang di PT Pertamina Hulu Rokan, saya berkontribusi dalam pengembangan dashboard Power BI dan penyusunan dokumentasi pengguna E-Tax. Melalui proyek akademik dan organisasi, saya juga mendalami asesmen tata kelola TI, konsep risiko dan kepatuhan, business intelligence, pengembangan perangkat lunak, serta desain berbasis pengguna.",
+    "quickFacts": {
+      "gpaValue": "3.51 / 4.00",
+      "gpaLabel": "IPK",
+      "gpaAria": "IPK: 3.51 dari 4.00",
+      "projectsValue": "05",
+      "projectsLabel": "PROYEK AKADEMIK",
+      "projectsAria": "Proyek Akademik: 05 Selesai",
+      "gradValue": "Angkatan 2026",
+      "gradLabel": "KELULUSAN",
+      "gradAria": "Kelulusan: Angkatan 2026",
+      "careerValue": "IT Business Analyst",
+      "careerLabel": "MINAT KARIER",
+      "careerAria": "Minat Karier: IT Business Analyst"
+    },
+    "exploreLink": "Lihat proyek pilihan",
+    "greeting": "Hai! Saya Azhara 👋🏻",
+    "typingPhrases": [
+      "Saya Calon IT Business Analyst",
+      "Saya Lulusan Sistem Informasi",
+      "Saya Antusias terhadap Tata Kelola TI",
+      "Saya Tertarik pada Risiko dan Kepatuhan TI",
+      "Saya Antusias terhadap Transformasi Digital"
+    ]
+  },
+  "education": {
+    "ariaLabel": "Pendidikan dan kredensial",
+    "ruleNo": "02 / PERJALANAN BELAJAR",
+    "ruleCategory": "PENDIDIKAN & KREDENSIAL",
+    "title": "PENDIDIKAN",
+    "scriptTitle": "Pendidikan",
+    "academicTag": "BELAJAR · BANGUN · KEMBANGKAN",
+    "logosAria": "Logo Resmi Universitas dan Fakultas",
+    "degree": {
+      "period": "AGU 2022 — AGU 2026",
+      "institution": "Telkom University",
+      "major": "Sarjana Sistem Informasi",
+      "location": "Bandung, Indonesia",
+      "gpa": "IPK 3.51 / 4.00 (Cumlaude)"
+    },
+    "academicDesc": "Studi Sistem Informasi membekali saya dengan fondasi dalam menjembatani teknologi dan bisnis, tempat saya belajar mengembangkan perangkat lunak enterprise, menganalisis big data untuk pengambilan keputusan strategis, serta merancang proses bisnis yang efisien untuk mengoptimalkan kinerja organisasi, dengan peminatan System Architecture and Governance (SAG).",
+    "locationLabel": "LOKASI",
+    "gpaLabel": "IPK",
+    "campusTitle": "Telkom University Landmark Tower (TULT)",
+    "campusSub": "Bandung, Jawa Barat, Indonesia",
+    "campusCaption": "Telkom University Landmark Tower (TULT) — Bandung, Jawa Barat, Indonesia",
+    "campusAria": "Lihat foto Kampus Telkom University ukuran penuh",
+    "viewCampusPill": "Lihat Kampus ↗",
+    "viewPhotoPill": "Lihat Foto ↗",
+    "viewCertPill": "Lihat Sertifikat ↗",
+    "certFocusAria": "Area fokus utama",
+    "milestonesKicker": "PENCAPAIAN AKADEMIK",
+    "milestonesTitle": "Perjalanan Kampus & Momen Akademik",
+    "milestonesHint": "KLIK UNTUK MEMPERBESAR ↗",
+    "milestoneLabel1": "PENCAPAIAN 01",
+    "milestoneLabel2": "PENCAPAIAN 02",
+    "milestoneLabel3": "PENCAPAIAN 03",
+    "milestoneDate1": "14 Januari 2026",
+    "milestoneDate2": "6 Agustus 2026",
+    "milestoneDate3": "24 November 2026",
+    "milestone1": "Seminar Proposal Skripsi",
+    "milestone2": "Sidang Akhir Skripsi",
+    "milestone3": "Hari Wisuda",
+    "milestoneDesc1": "Mempresentasikan proposal tugas akhir saya.",
+    "milestoneDesc2": "Menyelesaikan sidang akhir tugas akhir saya.",
+    "milestoneDesc3": "Merayakan kelulusan saya dari Telkom University.",
+    "milestoneCaption1": "Seminar Proposal Skripsi — Mempresentasikan proposal tugas akhir saya, Telkom University",
+    "milestoneCaption2": "Sidang Akhir Skripsi — Menyelesaikan sidang akhir tugas akhir saya, Telkom University",
+    "milestoneCaption3": "Hari Wisuda — Merayakan kelulusan saya dari Telkom University",
+    "milestoneAria1": "Lihat foto Seminar Proposal Skripsi ukuran penuh",
+    "milestoneAria2": "Lihat foto Sidang Akhir Skripsi ukuran penuh",
+    "milestoneAria3": "Lihat foto Hari Wisuda ukuran penuh",
+    "milestoneSub": "Telkom University · Perjalanan Belajar",
+    "gallery": {
+      "ariaLabel": "Galeri foto pencapaian akademik",
+      "controlsAria": "Navigasi galeri pencapaian akademik",
+      "prevAria": "Foto pencapaian sebelumnya",
+      "nextAria": "Foto pencapaian berikutnya",
+      "dotsAria": "Pilih pencapaian akademik",
+      "dotAriaTemplate": "Buka pencapaian {index}: {title}",
+      "altTemplate": "Azhara Rahma Effendi — {title}",
+      "comingSoon": "Foto Segera Hadir"
+    },
+    "certificationsHeading": "SERTIFIKASI & KREDENSIAL",
+    "certificationsSub": "Kredensial Profesional Terverifikasi",
+    "certificationsHint": "KLIK UNTUK MELIHAT ↗",
+    "certGallery": {
+      "ariaLabel": "Galeri sertifikasi dan kredensial",
+      "controlsAria": "Navigasi galeri sertifikasi",
+      "prevAria": "Sertifikasi sebelumnya",
+      "nextAria": "Sertifikasi berikutnya",
+      "dotsAria": "Pilih sertifikasi",
+      "dotAriaTemplate": "Buka sertifikasi {index}: {title}",
+      "altTemplate": "Pratinjau {title}"
+    },
+    "certifications": [
+      {
+        "badge": "ARSITEKTUR & TATA KELOLA",
+        "date": "MEI 2025",
+        "title": "Enterprise Architecture Foundation with TOGAF 10 Standard",
+        "issuer": "Udemy · Instruktur: Dr. Christopher Schulz, Tobias Smuda",
+        "desc": "Prinsip arsitektur enterprise, kerangka kerja TOGAF 10, tata kelola arsitektur, dan strategi.",
+        "caption": "Enterprise Architecture Foundation with TOGAF 10 Standard — Sertifikat Terverifikasi dari Udemy (Selesai Mei 2025)",
+        "aria": "Lihat Sertifikat TOGAF 10 ukuran penuh",
+        "focusAreas": [
+          "Enterprise Architecture",
+          "TOGAF 10",
+          "Tata Kelola Arsitektur",
+          "Strategi TI"
+        ]
+      },
+      {
+        "badge": "SISTEM & DUKUNGAN TI",
+        "date": "NOV 2022",
+        "title": "Google IT Support Professional Certificate",
+        "issuer": "Google melalui Coursera",
+        "desc": "Troubleshooting, administrasi sistem, jaringan, dasar-dasar keamanan, dan infrastruktur TI.",
+        "caption": "Google IT Support Professional Certificate — Sertifikat Terverifikasi dari Google melalui Coursera (Selesai November 2022)",
+        "aria": "Lihat Sertifikat Google IT Support ukuran penuh",
+        "focusAreas": [
+          "Troubleshooting Teknis",
+          "Jaringan Komputer",
+          "Administrasi Sistem",
+          "Dasar Keamanan Siber"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "ariaLabel": "Pengalaman kerja",
+    "ruleNo": "03 / PERJALANAN PROFESIONAL",
+    "ruleCategory": "SOLUSI ENTERPRISE & BI",
+    "heading": "PENGALAMAN <em>KERJA</em>",
+    "period": "JUNI 2025 — AGUSTUS 2025",
+    "role": "IT Business Solutions Intern",
+    "company": "PT Pertamina Hulu Rokan",
+    "location": "Sistem Enterprise · Operasional Data & Tata Kelola",
+    "lead": "Berkontribusi pada solusi bisnis enterprise melalui pengembangan dashboard operasional Power BI, dukungan pelaporan enterprise, serta penyusunan dokumentasi teknis untuk aplikasi internal.",
+    "tabsAria": "Detail pengalaman kerja",
+    "tabs": {
+      "responsibilities": "TANGGUNG JAWAB",
+      "tools": "ALAT & TEKNOLOGI",
+      "learnings": "PEMBELAJARAN UTAMA"
+    },
+    "bullets": [
+      "<strong>Pengembangan Dashboard Power BI:</strong> Mengembangkan dashboard operasional Power BI untuk memvisualisasikan ketersediaan material dan memantau data kehadiran karyawan guna mendukung pengambilan keputusan pimpinan.",
+      "<strong>Tampilan Presensi Interaktif:</strong> Merancang dashboard kehadiran interaktif dengan tampilan pelaporan harian, mingguan, dan bulanan.",
+      "<strong>Filter Data Terarah:</strong> Menerapkan filter multidimensi berdasarkan fungsi, tim, dan tanggal untuk mengefisienkan pelaporan operasional serta evaluasi tren.",
+      "<strong>Dokumentasi Teknis (TKPA):</strong> Menyusun dokumentasi teknis terstandar berupa <em>Tata Kerja Penggunaan Alat (TKPA)</em> untuk prosedur operasional.",
+      "<strong>Panduan Pengguna Aplikasi E-Tax:</strong> Menyusun manual pengguna akhir untuk aplikasi web E-Tax guna membantu pengguna mengakses dan memantau data faktur yang telah diproses.",
+      "<strong>Alur Pelaporan Operasional:</strong> Mendukung pelaporan operasional berkala menggunakan ekstraksi basis data relasional dan data sistem enterprise."
+    ],
+    "tools": {
+      "activelyApplied": "DITERAPKAN SECARA AKTIF",
+      "activelyAppliedAria": "Alat dan teknologi yang diterapkan secara aktif",
+      "exposure": "EKSPOSUR PROFESIONAL",
+      "exposureAria": "Sistem yang ditemui melalui eksposur profesional",
+      "activeTags": [
+        "Microsoft Power BI",
+        "Basis Data & SQL",
+        "Dokumentasi Teknis (TKPA & Manual Pengguna)",
+        "Sistem Informasi Enterprise"
+      ],
+      "exposureTags": [
+        "MySAP ERP <em>(Eksposur)</em>",
+        "Tata Kelola TI & Standar ISO <em>(Eksposur)</em>"
+      ]
+    },
+    "learnings": [
+      "<strong>Visualisasi Data Operasional:</strong> Menerjemahkan catatan operasional menjadi antarmuka pelaporan Power BI yang intuitif dan siap pakai untuk pengambilan keputusan.",
+      "<strong>Alur Pelaporan Enterprise:</strong> Menata pengumpulan data dan rutinitas peninjauan berkala lintas fungsi perusahaan.",
+      "<strong>Dokumentasi Teknis:</strong> Menyusun prosedur TKPA dan panduan pengguna yang komprehensif untuk menjembatani logika sistem dengan pengguna akhir.",
+      "<strong>Penyelarasan Bisnis &amp; Teknologi:</strong> Menyelaraskan solusi bisnis TI dengan kebutuhan operasional enterprise dan alur kerja tim.",
+      "<strong>Kesadaran Tata Kelola &amp; Kepatuhan TI:</strong> Memahami standar regulasi, prosedur operasional perusahaan, serta prinsip tata kelola data."
+    ],
+    "hostCompany": "PERUSAHAAN MITRA",
+    "logoCaption": "PT Pertamina Hulu Rokan — Logo Resmi Perusahaan",
+    "logoAria": "Lihat logo PT Pertamina Hulu Rokan ukuran penuh",
+    "gallery": {
+      "ariaLabel": "Galeri dokumentasi magang interaktif",
+      "enlargePreview": "Perbesar Pratinjau ↗",
+      "controlsAria": "Kontrol galeri",
+      "prevAria": "Foto sebelumnya",
+      "nextAria": "Foto berikutnya",
+      "thumbGroupAria": "Pilih foto untuk ditampilkan",
+      "viewFullTemplate": "Lihat {title} ukuran penuh",
+      "thumbPills": [
+        "01 · Utama",
+        "02 · Lingkungan Kerja",
+        "03 · Momen"
+      ],
+      "thumbArias": [
+        "Pilih foto 1: Dokumentasi Magang di Lokasi",
+        "Pilih foto 2: Kolaborasi Profesional",
+        "Pilih foto 3: Dokumentasi Pencapaian"
+      ],
+      "photos": [
+        {
+          "alt": "Azhara Rahma Effendi saat magang IT Business Solutions di PT Pertamina Hulu Rokan",
+          "title": "Dokumentasi Magang di Lokasi",
+          "sub": "IT Business Solutions · PT Pertamina Hulu Rokan (Juni – Agustus 2025)",
+          "caption": "Azhara Rahma Effendi — Dokumentasi Magang IT Business Solutions di PT Pertamina Hulu Rokan (Juni – Agustus 2025)"
+        },
+        {
+          "alt": "Kolaborasi dan keterlibatan di lingkungan kerja PT Pertamina Hulu Rokan",
+          "title": "Kolaborasi Profesional",
+          "sub": "Lingkungan Kerja Enterprise · PT Pertamina Hulu Rokan",
+          "caption": "Dokumentasi Magang & Keterlibatan Profesional — PT Pertamina Hulu Rokan"
+        },
+        {
+          "alt": "Dokumentasi pencapaian magang di lokasi PT Pertamina Hulu Rokan",
+          "title": "Dokumentasi Pencapaian",
+          "sub": "Momen Pengalaman di Lokasi · PT Pertamina Hulu Rokan",
+          "caption": "Dokumentasi Lapangan & Pencapaian Magang — PT Pertamina Hulu Rokan"
+        }
+      ]
+    },
+    "dashboard": {
+      "kicker": "POWER BI",
+      "title": "SKEMATIK DASHBOARD KONSEPTUAL",
+      "badge": "KONSEP SAJA",
+      "badgeAria": "Status: Konsep saja",
+      "desc": "Konsep ilustratif dashboard kehadiran karyawan yang memperlihatkan tata letak pelaporan, struktur filter, dan pendekatan visualisasi yang diusulkan.",
+      "viewBtn": "Lihat Skematik Dashboard",
+      "hideBtn": "Sembunyikan Skematik Dashboard",
+      "previewCaption": "Skematik Konseptual Dashboard Kehadiran Power BI — Konsep ilustratif pelaporan kehadiran karyawan yang menampilkan tata letak, filter multidimensi, dan pendekatan visualisasi (Hanya konsep — Bukan data aktual perusahaan)",
+      "previewAlt": "Skematik Konseptual Dashboard Kehadiran Power BI",
+      "previewAria": "Perbesar Skematik Dashboard Konseptual Power BI layar penuh",
+      "zoomPill": "Klik untuk Perbesar Layar Penuh ↗",
+      "disclosure": "<strong>Hanya ilustrasi konseptual.</strong> Bukan data aktual PT Pertamina Hulu Rokan. Seluruh angka dan grafik bersifat ilustratif."
+    },
+    "projectsCta": "Lihat proyek akademik terapan",
+    "disclaimer": "SKEMATIK UI KONSEPTUAL · BUKAN DATA AKTUAL PERUSAHAAN"
+  },
+  "projects": {
+    "ariaLabel": "Proyek kerja pilihan",
+    "ruleNo": "04 / PROYEK PILIHAN",
+    "ruleCategory": "DISIPLIN ILMU · RINGKASAN STUDI KASUS",
+    "title": "PROYEK <em>PILIHAN</em>",
+    "scriptTitle": "PROYEK <em>PILIHAN</em>",
+    "lead": "Lima proyek akademik dan terapan di bidang tata kelola TI, analitik data & BI, rekayasa perangkat lunak, serta rekayasa proses bisnis dengan desain UI/UX.",
+    "filterRowAria": "Filter proyek berdasarkan bidang",
+    "carouselNavAria": "Navigasi karusel proyek",
+    "prevAria": "Proyek sebelumnya",
+    "nextAria": "Proyek berikutnya",
+    "viewportAria": "Etalase proyek pilihan",
+    "liveAll": "Menampilkan seluruh 5 proyek.",
+    "liveCountSingle": "Menampilkan {count} proyek.",
+    "liveCountPlural": "Menampilkan {count} proyek.",
+    "filters": {
+      "all": "Semua Proyek",
+      "governance": "Tata Kelola TI",
+      "analytics": "Data & BI",
+      "engineering": "Rekayasa Perangkat Lunak",
+      "systemsUx": "Analisis Bisnis & UX"
+    },
+    "transparencyNote": "Kartu proyek merangkum karya akademik dan pencapaian kolaboratif kuliah sesuai CV. Visual karya merupakan representasi konseptual; data internal perusahaan tidak dipublikasikan.",
+    "transparencyNoteHtml": "<strong>Catatan Transparansi:</strong> Kartu proyek merangkum karya akademik dan pencapaian kolaboratif kuliah sesuai CV. Visual karya merupakan representasi konseptual; data internal perusahaan tidak dipublikasikan.",
+    "viewCaseLink": "Lihat Detail Proyek",
+    "artProjectPrefix": "PROYEK",
+    "cardAriaTemplate": "Baca detail proyek: {title}",
+    "closeModalAria": "Tutup detail proyek",
+    "closeModal": "Tutup Studi Kasus Proyek",
+    "standardModal": {
+      "scopeHeading": "Ruang lingkup & kontribusi",
+      "academicNoteLabel": "Catatan Akademik:"
+    },
+    "modalTabs": {
+      "tab0": "Gambaran & Ruang Lingkup",
+      "tab1": "Arsitektur & Metodologi",
+      "tab2": "Implementasi & Sistem",
+      "tab3": "Evaluasi & Hasil",
+      "tab4": "Spesifikasi Teknis"
+    },
+    "items": {
+      "adigov": {
+        "type": "TATA KELOLA TI & KEPATUHAN",
+        "title": "ADIGOV — Strategic Governance Assessment Tool",
+        "period": "NOV 2025 — JUL 2026",
+        "short": "Alat asesmen tata kelola TI terintegrasi berbasis kerangka kerja Adaptive Digital IT Governance.",
+        "intro": "Proyek tugas akhir: pendekatan asesmen tata kelola TI terintegrasi yang dirancang menggunakan kerangka kerja Adaptive Digital IT Governance (ADIGOV), berfokus pada domain GOVERN untuk menjembatani strategi bisnis dan pengawasan TI.",
+        "artSubtitle": "Alat Asesmen Strategis",
+        "tags": [
+          "Tata Kelola TI",
+          "COBIT 2019",
+          "ITIL 4",
+          "TOGAF",
+          "ISO/IEC 38500",
+          "Kepatuhan"
+        ],
+        "bullets": [
+          "Merancang indikator asesmen terstruktur pada tiga pilar strategis: Strategic Alignment, Digital Value Realization, dan Risk & Compliance Oversight.",
+          "Memetakan kriteria tata kelola secara langsung ke standar dan kerangka kerja global utama: COBIT 2019, ITIL 4, TOGAF 10, dan ISO/IEC 38500.",
+          "Menyusun metode asesmen untuk mengevaluasi kondisi awal tata kelola TI serta menghasilkan rekomendasi perbaikan yang selaras dengan tujuan organisasi."
+        ]
+      },
+      "bi": {
+        "type": "ANALITIK DATA & BUSINESS INTELLIGENCE",
+        "title": "Business Intelligence & Process Optimization",
+        "period": "MEI 2025",
+        "short": "Dashboard intelijen penjualan interaktif yang terhubung ke data warehouse MySQL berbasis cloud untuk analisis KPI.",
+        "intro": "Proyek mata kuliah Data Warehousing dan Business Intelligence yang mengintegrasikan penyimpanan data MySQL berbasis cloud dengan Looker Studio untuk analisis kinerja penjualan multidimensi.",
+        "artSubtitle": "Looker Studio + MySQL",
+        "tags": [
+          "Looker Studio",
+          "MySQL",
+          "Aiven Cloud",
+          "Data Warehousing",
+          "Analitik BI"
+        ],
+        "bullets": [
+          "Mengonfigurasi basis data MySQL berbasis cloud di Aiven Cloud dan membangun konektivitas langsung dengan Looker Studio.",
+          "Memvisualisasikan KPI kinerja bisnis utama, termasuk pertumbuhan penjualan tahunan, rata-rata diskon per pelanggan, dan jumlah penjualan berdasarkan subkategori produk.",
+          "Membangun tampilan dashboard interaktif dengan filter dinamis untuk menganalisis hambatan operasional dan mendukung pengambilan keputusan berbasis data."
+        ]
+      },
+      "skillhub": {
+        "type": "REKAYASA PERANGKAT LUNAK",
+        "title": "SkillHub — Web-Based Coding Learning Platform",
+        "period": "MAR — MEI 2025",
+        "short": "Platform pembelajaran pemrograman berbasis web yang dibangun dengan Laravel dan MySQL, dilengkapi dashboard, kuis, dan pengujian otomatis.",
+        "intro": "Proyek akhir kolaboratif mata kuliah Rekayasa Perangkat Lunak: aplikasi web komprehensif untuk pembelajaran pemrograman dengan ruang belajar siswa dan manajemen kursus.",
+        "artSubtitle": "Platform Laravel & MySQL",
+        "linkLabel": "Lihat Repositori GitHub ↗",
+        "tags": [
+          "Laravel",
+          "MySQL",
+          "Laravel Dusk",
+          "Pengujian Otomatis",
+          "PHP"
+        ],
+        "bullets": [
+          "Berkontribusi langsung pada modul Dashboard Siswa dan Kuis menggunakan Laravel dan MySQL.",
+          "Berkolaborasi pada modul platform lainnya termasuk kelas langsung, langganan siswa, publikasi artikel, dan pembuatan sertifikat otomatis.",
+          "Melaksanakan pengujian UI dan fungsional otomatis menggunakan Laravel Dusk untuk memvalidasi alur kerja penting dan keandalan antarmuka."
+        ]
+      },
+      "transtrack": {
+        "type": "TATA KELOLA & AUDIT TI",
+        "title": "Transtrack — IT Governance Capability Analysis",
+        "period": "MAR — JUN 2024",
+        "short": "Analisis kapabilitas dan kesenjangan tata kelola pada proses BAI11 Manage Project menggunakan COBIT 2019 dan PAM.",
+        "intro": "Proyek mata kuliah Tata Kelola & Manajemen TI yang mengevaluasi tata kelola proyek enterprise pada studi kasus Transtrack menggunakan COBIT 2019 dan Process Assessment Model (PAM).",
+        "artSubtitle": "Analisis Kapabilitas COBIT 2019",
+        "tags": [
+          "COBIT 2019",
+          "PAM",
+          "BAI11 Manage Project",
+          "Analisis Kesenjangan",
+          "Peta Jalan"
+        ],
+        "bullets": [
+          "Menilai kapabilitas proses BAI11 (Manage Project) pada Transtrack menggunakan panduan COBIT 2019 dan Process Assessment Model (PAM).",
+          "Melakukan analisis kesenjangan terhadap dokumentasi proses, produk kerja, dan kontrol tata kelola untuk menentukan tingkat kapabilitas saat ini.",
+          "Merumuskan rekomendasi strategis dan menyusun peta jalan perbaikan guna memperkuat manajemen proyek enterprise dan kematangan tata kelola TI."
+        ]
+      },
+      "istock": {
+        "type": "ANALISIS BISNIS & DESAIN UI/UX",
+        "title": "iStock — Procurement & Inventory Information System",
+        "period": "JAN — SEP 2024",
+        "short": "Usulan sistem informasi untuk MR.DIY yang didukung perancangan ulang proses BPMN, analisis simulasi, dan prototipe Figma beresolusi tinggi.",
+        "intro": "Proyek akhir terintegrasi yang mencakup Rekayasa Proses Bisnis, Analisis & Perancangan Sistem Informasi, serta Desain Pengalaman Pengguna untuk operasional MR.DIY.",
+        "artSubtitle": "BPMN & Prototipe Figma",
+        "note": "Hasil simulasi akademik (penurunan lead time 33% dan biaya 20%); bukan hasil produksi terverifikasi.",
+        "tags": [
+          "BPMN",
+          "Simulasi Proses",
+          "Analisis Kebutuhan",
+          "Desain UI/UX",
+          "Figma"
+        ],
+        "bullets": [
+          "Menganalisis dan merancang ulang alur operasional inti pada pengadaan, inventaris, rekrutmen, dan pemasaran menggunakan pemodelan proses BPMN.",
+          "Menerjemahkan kebutuhan bisnis enterprise menjadi spesifikasi kebutuhan fungsional dan non-fungsional, diagram arsitektur sistem, serta prototipe UI interaktif beresolusi tinggi di Figma.",
+          "Melakukan simulasi proses untuk mengevaluasi peningkatan waktu, biaya, kualitas, dan fleksibilitas.",
+          "Catatan Simulasi Akademik: Hasil simulasi menunjukkan penurunan lead time pengadaan sebesar 33% dan penurunan biaya pengadaan sebesar 20% (merupakan hasil simulasi akademik, bukan hasil produksi terverifikasi)."
+        ]
+      }
+    },
+    "caseStudies": {
+      "adigov": {
+        "scopeNotice": "<strong>Proyek Tugas Akhir Kolaboratif:</strong> ADIGOV dikembangkan sebagai proyek tugas akhir kelompok di Telkom University yang mencakup tiga domain utama: <strong>GOVERN</strong>, <strong>MANAGE</strong>, dan <strong>ADAPT</strong>. Kontribusi individu saya berfokus secara khusus pada domain <strong>GOVERN</strong> (menjembatani strategi bisnis enterprise dengan pengawasan TI), sedangkan domain MANAGE dan ADAPT dikembangkan oleh anggota tim lainnya.",
+        "highlightsKicker": "RUANG LINGKUP INDIVIDU",
+        "highlightsTitle": "KONTRIBUSI UTAMA SAYA",
+        "highlights": [
+          {
+            "title": "Arsitektur Domain GOVERN",
+            "sub": "Indikator Strategic Alignment, Value & Risk"
+          },
+          {
+            "title": "Instrumen Lembar Kerja Asesmen",
+            "sub": "Pemodelan skor & analisis kesenjangan berbasis spreadsheet"
+          },
+          {
+            "title": "Validasi Metodologis",
+            "sub": "Evaluasi kegunaan & pengujian lapangan"
+          }
+        ],
+        "tabsAria": "Bagian Studi Kasus ADIGOV",
+        "tabs": [
+          "GAMBARAN PROYEK",
+          "KONTRIBUSI SAYA",
+          "EVALUASI & PERANGKAT",
+          "PEMBELAJARAN UTAMA"
+        ],
+        "overview": {
+          "bgTitle": "Latar Belakang Proyek",
+          "bgText": "Alat asesmen tata kelola TI berbasis spreadsheet yang dikembangkan sebagai bagian dari proyek tugas akhir Adaptive Digital IT Governance (ADIGOV) di Telkom University. Alat ini menerjemahkan standar tata kelola enterprise yang kompleks menjadi indikator evaluasi yang terstruktur dan terukur.",
+          "ctxTitle": "Konteks Riset Akademik",
+          "ctxText": "Dilaksanakan sebagai penelitian tugas akhir yang menjembatani teori tata kelola akademik dengan asesmen organisasi sektor publik. Kerangka kerja ini bertujuan menetapkan kematangan tata kelola dasar secara konsisten sambil menjaga keselarasan strategis dengan tujuan organisasi.",
+          "objTitle": "Tujuan Proyek Terverifikasi",
+          "objectives": [
+            "<strong>Merumuskan Pilar Asesmen:</strong> Menyusun kriteria evaluasi terstruktur pada tiga dimensi strategis inti: <em>Strategic Alignment</em>, <em>Digital Value Realization</em>, dan <em>Risk &amp; Compliance Oversight</em>.",
+            "<strong>Mengoperasionalkan Kerangka Kerja Global:</strong> Memetakan dan mengintegrasikan standar tata kelola industri (COBIT 2019, ITIL 4, TOGAF 10, ISO/IEC 38500) ke dalam lembar kerja asesmen yang aplikatif.",
+            "<strong>Menjembatani Strategi dan Kontrol Teknis:</strong> Membantu pengambil keputusan mengevaluasi kematangan awal, mengenali celah tata kelola, dan memprioritaskan peta jalan perbaikan berbasis bukti."
+          ],
+          "fwTitle": "Kerangka Kerja Tata Kelola & Standar Global",
+          "frameworks": [
+            {
+              "name": "COBIT 2019",
+              "desc": "Tujuan tata kelola, penyelarasan sasaran enterprise, dan prinsip evaluasi proses."
+            },
+            {
+              "name": "ITIL 4",
+              "desc": "Service Value System, perbaikan berkelanjutan, dan penciptaan nilai bersama bagi pemangku kepentingan."
+            },
+            {
+              "name": "TOGAF 10",
+              "desc": "Tata kelola arsitektur enterprise dan prinsip penyelarasan strategis bisnis–TI."
+            },
+            {
+              "name": "ISO/IEC 38500",
+              "desc": "Tata kelola TI korporat melalui model Evaluate, Direct, dan Monitor."
+            }
+          ]
+        },
+        "contributions": {
+          "intro": "Kontribusi individu langsung yang berfokus khusus pada domain <strong>GOVERN</strong> (domain MANAGE dan ADAPT dikembangkan oleh anggota tim lainnya):",
+          "cards": [
+            {
+              "badge": "KEPEMIMPINAN DOMAIN",
+              "title": "Perancangan Instrumen Domain GOVERN",
+              "desc": "Merancang dan mengembangkan instrumen asesmen berbasis spreadsheet khusus pada domain GOVERN untuk mengevaluasi bagaimana organisasi mengatur strategi TI, merealisasikan nilai digital, dan menegakkan pengawasan kepatuhan."
+            },
+            {
+              "badge": "PERUMUSAN KRITERIA",
+              "title": "Pengembangan Indikator Strategis",
+              "desc": "Merumuskan indikator asesmen terukur untuk Strategic Alignment, Digital Value Realization, dan Risk & Compliance Oversight, lengkap dengan metrik evaluasi serta aturan penilaian yang jelas."
+            },
+            {
+              "badge": "SINTESIS KERANGKA KERJA",
+              "title": "Pemetaan Standar Internasional",
+              "desc": "Memetakan kriteria evaluasi tata kelola secara langsung ke COBIT 2019, ITIL 4, TOGAF 10, dan ISO/IEC 38500 untuk memastikan validitas teoretis dan keselarasan benchmark internasional."
+            },
+            {
+              "badge": "PEMODELAN BUKTI",
+              "title": "Penyusunan Lembar Kerja Asesmen & Validasi",
+              "desc": "Membuat template evaluasi dan model validasi berbasis spreadsheet yang mendukung pencatatan bukti secara konsisten, analisis kesenjangan, serta agregasi umpan balik instrumen."
+            }
+          ]
+        },
+        "eval": {
+          "delivKicker": "DOKUMEN & KELUARAN",
+          "delivTitle": "HASIL KERJA PROYEK",
+          "delivSubtitle": "Perangkat Asesmen & Dokumentasi Validasi",
+          "doc1Badge": "TEMPLATE ASESMEN",
+          "doc1Title": "Template Asesmen Tata Kelola",
+          "doc1Desc": "Lembar kerja asesmen tata kelola berbasis spreadsheet yang dikembangkan untuk proyek ADIGOV.",
+          "doc1Btn": "Lihat Template Asesmen",
+          "doc1Aria": "Lihat Template Asesmen Tata Kelola di Google Sheets (buka di tab baru)",
+          "doc2Badge": "TEMPLATE VALIDASI",
+          "doc2Title": "Template Validasi Asesmen",
+          "doc2Desc": "Template spreadsheet yang digunakan untuk memvalidasi hasil asesmen tata kelola ADIGOV.",
+          "doc2Note": "Lembar kerja validasi penelitian akademik. Mengacu pada konteks studi di Diskominfo Jawa Barat; bukan asesmen resmi yang disahkan oleh instansi terkait.",
+          "doc2Btn": "Lihat Template Validasi",
+          "doc2Aria": "Lihat Template Validasi Asesmen di Google Sheets (buka di tab baru)",
+          "metricsKicker": "METRIK EVALUASI",
+          "metricsDomainTag": "KHUSUS DOMAIN GOVERN",
+          "metricsTitle": "ADIGOV — Evaluasi Domain GOVERN",
+          "metricsSubtitle": "Umpan Balik Kegunaan Instrumen Asesmen",
+          "kpi1Label": "RESPONDEN",
+          "kpi1Sub": "Evaluator anonim",
+          "kpi2Label": "KRITERIA EVALUASI",
+          "kpi2Sub": "Dimensi kegunaan",
+          "kpi3Label": "RATA-RATA PENILAIAN",
+          "kpi3Sub": "Umpan balik keseluruhan GOVERN",
+          "chartAria": "Grafik umpan balik kegunaan asesmen domain GOVERN",
+          "chartMaxLabel": "4.0 (Maks)",
+          "feedback": [
+            {
+              "criterion": "Kejelasan & Kemudahan Dipahami",
+              "note": "Rincian penilaian: 1× skor 3, 1× skor 4 (Skala 1–4)",
+              "aria": "Kejelasan & Kemudahan Dipahami: 3.50 dari 4.00. Distribusi penilaian: satu skor 3, satu skor 4."
+            },
+            {
+              "criterion": "Kepraktisan & Kemudahan Penggunaan",
+              "note": "Rincian penilaian: 1× skor 3, 1× skor 4 (Skala 1–4)",
+              "aria": "Kepraktisan & Kemudahan Penggunaan: 3.50 dari 4.00. Distribusi penilaian: satu skor 3, satu skor 4."
+            },
+            {
+              "criterion": "Manfaat yang Dirasakan",
+              "note": "Rincian penilaian: 1× skor 3, 1× skor 4 (Skala 1–4)",
+              "aria": "Manfaat yang Dirasakan: 3.50 dari 4.00. Distribusi penilaian: satu skor 3, satu skor 4."
+            }
+          ],
+          "explanatoryNote": "<strong>Catatan Penjelasan:</strong> Hasil menampilkan umpan balik deskriptif anonim dari dua responden yang mengevaluasi kejelasan, kepraktisan, dan manfaat instrumen asesmen domain GOVERN.",
+          "disclaimer": "<strong>Penafian Metodologis:</strong> Hasil ini menggambarkan umpan balik evaluasi instrumen dan tidak merepresentasikan tingkat kematangan atau kinerja tata kelola TI organisasi.",
+          "photoKicker": "DOKUMENTASI LAPANGAN",
+          "photoTitle": "Dokumentasi Asesmen di Lokasi",
+          "photoSubtitle": "Asesmen Domain GOVERN ADIGOV — Diskominfo Jawa Barat",
+          "photoCaption": "Asesmen Domain GOVERN ADIGOV — Diskominfo Jawa Barat",
+          "photoAlt": "Sesi asesmen dan peninjauan dokumentasi domain GOVERN ADIGOV di Diskominfo Jawa Barat",
+          "photoAria": "Perbesar foto Dokumentasi Asesmen di Lokasi layar penuh",
+          "photoZoomPill": "Klik untuk Perbesar Layar Penuh ↗",
+          "photoDesc": "Sesi asesmen lapangan dan peninjauan indikator untuk domain GOVERN ADIGOV yang dilaksanakan di Diskominfo Jawa Barat.",
+          "photoDisclaimer": "(Konteks studi akademik; tidak menyiratkan dukungan resmi dari instansi tuan rumah)."
+        },
+        "learnings": {
+          "heading": "Pembelajaran Utama Proyek",
+          "items": [
+            {
+              "title": "Menguraikan Standar Tata Kelola yang Kompleks",
+              "desc": "Mempelajari cara menguraikan kerangka kerja tata kelola teoretis (COBIT, ITIL, TOGAF, ISO/IEC 38500) menjadi indikator asesmen praktis dan terukur untuk evaluasi enterprise di dunia nyata."
+            },
+            {
+              "title": "Penyelarasan Strategis & Realisasi Nilai",
+              "desc": "Memperdalam pemahaman praktis mengenai penyelarasan kapabilitas TI operasional dengan prioritas tata kelola eksekutif, pengawasan investasi digital, dan kepatuhan regulasi."
+            },
+            {
+              "title": "Validasi Metodologis & Ketelitian Praktis",
+              "desc": "Memperoleh pengalaman langsung dalam validasi instrumen asesmen, mengevaluasi kejelasan serta kegunaan indikator bersama evaluator lapangan sembari menjaga pemisahan yang jelas antara instrumen studi akademik dan pengesahan resmi organisasi."
+            }
+          ]
+        }
+      },
+      "bi": {
+        "scopeNotice": "<strong>Proyek Kelompok Akademik:</strong> Tugas kolaboratif mata kuliah <strong>Data Warehousing &amp; Business Intelligence</strong> di Telkom University, berfokus pada pemodelan data relasional, hosting basis data MySQL cloud di Aiven Cloud, dan visualisasi dashboard KPI penjualan eksekutif di <strong>Google Looker Studio</strong>.",
+        "highlightsKicker": "RUANG LINGKUP INDIVIDU",
+        "highlightsTitle": "KONTRIBUSI UTAMA SAYA",
+        "highlights": [
+          {
+            "title": "Arsitektur Basis Data Cloud",
+            "sub": "MySQL di Aiven Cloud & konektivitas langsung"
+          },
+          {
+            "title": "Pemodelan KPI Eksekutif",
+            "sub": "Metrik pertumbuhan penjualan, diskon & subkategori"
+          },
+          {
+            "title": "Dashboard Looker Studio",
+            "sub": "Filter interaktif & tampilan multidimensi"
+          }
+        ],
+        "tabsAria": "Bagian Studi Kasus Business Intelligence",
+        "tabs": [
+          "GAMBARAN PROYEK",
+          "KONTRIBUSI SAYA",
+          "DASHBOARD & TEKNOLOGI",
+          "PENGEMBANGAN & PEMBELAJARAN"
+        ],
+        "overview": {
+          "ctxTitle": "Konteks Proyek Akademik",
+          "ctxText": "Proyek akhir mata kuliah <strong>Data Warehousing &amp; Business Intelligence</strong> (Mei 2025) di Program Studi Sistem Informasi Telkom University, menampilkan rekayasa alur data cloud menyeluruh dan pelaporan eksekutif.",
+          "probTitle": "Permasalahan Bisnis & Ruang Lingkup",
+          "probText": "Operasional komersial multiwilayah menghadapi tantangan dalam memantau tren penjualan yang terpisah, profitabilitas produk, dan pola pemberian diskon pelanggan. Proyek ini menjawab kebutuhan akan metrik operasional terpadu untuk mengidentifikasi hambatan penjualan dan mendukung keputusan berbasis data.",
+          "objTitle": "Tujuan Proyek Terverifikasi",
+          "objectives": [
+            "<strong>Infrastruktur Basis Data Cloud:</strong> Menyusun skema penjualan relasional ternormalisasi dan menghostingnya pada layanan terkelola MySQL Aiven Cloud.",
+            "<strong>Alur Pelaporan Langsung:</strong> Membangun konektivitas aman secara real-time antara basis data MySQL cloud dan Google Looker Studio.",
+            "<strong>Metrik Kinerja Eksekutif:</strong> Merancang dan memvisualisasikan KPI komersial penting, termasuk laju pertumbuhan penjualan tahunan, tingkat diskon, dan distribusi kategori.",
+            "<strong>Filter Multidimensi:</strong> Menerapkan filter dimensi dinamis (rentang tanggal, lokasi geografis, lini produk) untuk mendukung analisis rincian secara cepat."
+          ]
+        },
+        "contributions": {
+          "intro": "Tanggung jawab individu langsung dalam tim kolaboratif business intelligence:",
+          "cards": [
+            {
+              "badge": "REKAYASA DATA",
+              "title": "Konfigurasi Basis Data MySQL Cloud",
+              "desc": "Mengonfigurasi instance basis data MySQL terkelola di Aiven Cloud, mengelola tabel relasional, dan membangun koneksi langsung yang aman ke Google Looker Studio."
+            },
+            {
+              "badge": "PEMODELAN KPI",
+              "title": "Perancangan Metrik Kinerja Eksekutif",
+              "desc": "Menyusun kueri agregasi SQL dan metrik terhitung untuk memvisualisasikan pertumbuhan penjualan tahunan, rata-rata tingkat diskon pelanggan, serta kuantitas penjualan per subkategori produk."
+            },
+            {
+              "badge": "VISUALISASI & UX",
+              "title": "Pengembangan Dashboard Interaktif",
+              "desc": "Merancang tata letak dashboard interaktif di Google Looker Studio dengan filter dimensi dinamis (tanggal, wilayah, kategori produk) untuk menganalisis hambatan operasional dan mendukung pengambilan keputusan berbasis data."
+            }
+          ]
+        },
+        "dashboard": {
+          "kicker": "ETALASE DASHBOARD",
+          "title": "DASHBOARD KINERJA PENJUALAN",
+          "subtitle": "Business Intelligence & Visualisasi Data",
+          "caption": "Dashboard Kinerja Penjualan — Proyek akademik Business Intelligence yang dikembangkan dengan Google Looker Studio dan MySQL cloud",
+          "alt": "Dashboard Kinerja Penjualan yang dikembangkan dengan Google Looker Studio menampilkan KPI penjualan, filter produk, dan visualisasi kinerja subkategori",
+          "aria": "Perbesar Dashboard Kinerja Penjualan layar penuh",
+          "zoomPill": "Klik untuk Perbesar Layar Penuh ↗",
+          "pills": [
+            "Google Looker Studio",
+            "MySQL",
+            "Cloud Data Warehouse",
+            "Pelaporan KPI Eksekutif"
+          ],
+          "desc": "Rekonstruksi visual dari Dashboard Kinerja Penjualan akademik yang semula dikembangkan menggunakan Google Looker Studio. Desain dashboard ini mencakup filter tanggal, lokasi, dan produk, indikator kinerja penjualan, serta visualisasi penjualan per subkategori.",
+          "disclosure": "<strong>Keterangan Rekonstruksi:</strong> Ilustrasi portofolio yang direkonstruksi dari demonstrasi proyek akademik. Dashboard langsung dan basis data aslinya sudah tidak lagi aktif.",
+          "enlargeBtn": "Perbesar Pratinjau Layar Penuh",
+          "enlargeAria": "Perbesar pratinjau Dashboard Kinerja Penjualan layar penuh",
+          "toolsTitle": "Alat & Teknologi yang Digunakan",
+          "tools": [
+            {
+              "name": "Google Looker Studio",
+              "role": "Pembuatan dashboard, filter interaktif, pemformatan scorecard, dan perancangan visualisasi."
+            },
+            {
+              "name": "MySQL (Aiven Cloud)",
+              "role": "Instance basis data relasional berbasis cloud, pengelolaan skema, dan koneksi pelaporan langsung."
+            },
+            {
+              "name": "Agregasi Data SQL",
+              "role": "Penyusunan kueri, agregasi transaksional, dan penyiapan data dimensional."
+            },
+            {
+              "name": "Perancangan KPI Eksekutif",
+              "role": "Scorecard KPI, pelacakan pertumbuhan deret waktu, dan grafik distribusi penjualan subkategori."
+            }
+          ]
+        },
+        "learnings": [
+          {
+            "title": "Konektivitas & Infrastruktur Cloud BI",
+            "desc": "Memperoleh kompetensi langsung dalam membangun jalur pelaporan langsung yang andal antara mesin basis data cloud (Aiven MySQL) dan platform visualisasi business intelligence."
+          },
+          {
+            "title": "Operasionalisasi KPI Eksekutif",
+            "desc": "Mempelajari cara menerjemahkan catatan relasional mentah menjadi indikator bisnis terstruktur tingkat eksekutif yang menyoroti pola kinerja komersial dan hambatan operasional."
+          },
+          {
+            "title": "Hierarki Visual & Ergonomi",
+            "desc": "Memperdalam pemahaman mengenai tata letak dashboard eksekutif, penempatan filter yang intuitif, serta kejelasan visual untuk mendukung pengambilan keputusan yang cepat."
+          },
+          {
+            "title": "Alur Kerja Analitik Kolaboratif",
+            "desc": "Berkolaborasi secara efektif bersama anggota tim untuk menyelaraskan definisi skema basis data dengan kebutuhan dashboard guna menghasilkan keluaran analitik yang padu."
+          }
+        ]
+      },
+      "istock": {
+        "modalTitle": "iStock — Sistem Informasi Pengadaan & Inventaris untuk MR.DIY",
+        "leadIntro": "Proyek akademik terintegrasi yang mencakup Rekayasa Proses Bisnis, Analisis & Perancangan Sistem Informasi, serta Desain Pengalaman Pengguna, berfokus pada perancangan ulang alur kerja operasional dan pemodelan prototipe beresolusi tinggi untuk MR.DIY.",
+        "scopeNotice": "<strong>Proyek Akademik Terintegrasi:</strong> Tugas kuliah yang menjembatani Rekayasa Proses Bisnis, Analisis &amp; Perancangan Sistem Informasi, dan Desain UX di Telkom University. Mengevaluasi alur kerja operasional serta merancang usulan sistem manajemen pengadaan dan inventaris untuk <strong>MR.DIY</strong>.",
+        "highlightsKicker": "RUANG LINGKUP INDIVIDU",
+        "highlightsTitle": "KONTRIBUSI UTAMA SAYA",
+        "highlights": [
+          {
+            "title": "Pemodelan Proses BPMN",
+            "sub": "Perancangan ulang alur kerja As-Is & To-Be di Bizagi"
+          },
+          {
+            "title": "Simulasi Proses & CQTF",
+            "sub": "-33% lead time & -20% biaya pada simulasi"
+          },
+          {
+            "title": "Analisis Kebutuhan & Prototipe UI/UX",
+            "sub": "Spesifikasi sistem & prototipe interaktif Figma"
+          }
+        ],
+        "tabsAria": "Bagian Studi Kasus iStock",
+        "tabs": [
+          "GAMBARAN PROYEK",
+          "KONTRIBUSI SAYA",
+          "PROSES & DESAIN",
+          "PEMBELAJARAN UTAMA"
+        ],
+        "overview": {
+          "ctxTitle": "Konteks Proyek Akademik",
+          "ctxText": "Proyek akhir terintegrasi yang menyatukan tiga disiplin inti—<strong>Rekayasa Proses Bisnis</strong>, <strong>Analisis &amp; Perancangan Sistem Informasi</strong>, dan <strong>Desain Pengalaman Pengguna</strong> (Januari – September 2024) di Telkom University.",
+          "entTitle": "Konteks Enterprise: MR.DIY",
+          "entText": "Menganalisis proses operasional ritel di MR.DIY dengan menelaah serah terima prosedur antara toko cabang, gudang regional, dan tim pengadaan untuk merumuskan sistem manajemen terpadu bernama <strong>iStock</strong>.",
+          "objTitle": "Tujuan Proyek Terverifikasi",
+          "objectives": [
+            "<strong>Mengidentifikasi Hambatan Operasional:</strong> Menelaah keterlambatan prosedural dan celah visibilitas stok pada alur pengadaan, inventaris, rekrutmen, dan pemasaran.",
+            "<strong>Memodelkan &amp; Mengoptimalkan Alur Kerja:</strong> Merancang ulang proses bisnis as-is menjadi alur kerja to-be terstandar menggunakan notasi BPMN 2.0 di Bizagi Modeler.",
+            "<strong>Memvalidasi melalui Simulasi:</strong> Mengukur potensi peningkatan menggunakan simulasi kejadian diskret berdasarkan kriteria Cost, Quality, Time, dan Flexibility (CQTF).",
+            "<strong>Menyusun Spesifikasi Sistem:</strong> Menerjemahkan alur bisnis teroptimasi menjadi kebutuhan fungsional &amp; non-fungsional, use case, serta diagram arsitektur sistem.",
+            "<strong>Merancang Prototipe UI Interaktif:</strong> Membuat wireframe berbasis pengguna di Miro dan prototipe interaktif beresolusi tinggi di Figma bagi staf toko dan gudang."
+          ]
+        },
+        "contributions": {
+          "intro": "Tanggung jawab individu langsung pada alur Analisis Bisnis dan UI/UX:",
+          "cards": [
+            {
+              "badge": "PEMODELAN & REDESAIN PROSES",
+              "title": "Analisis & Optimalisasi Alur Kerja BPMN",
+              "desc": "Menganalisis dan merancang ulang alur operasional inti pada pengadaan, inventaris, rekrutmen, dan pemasaran menggunakan notasi BPMN standar di Bizagi Modeler untuk menghilangkan penundaan serah terima dan bottleneck operasional."
+            },
+            {
+              "badge": "SIMULASI PROSES",
+              "title": "Simulasi CQTF & Pemodelan Kinerja",
+              "desc": "Melakukan simulasi proses kejadian diskret di Bizagi Modeler menggunakan parameter Cost, Quality, Time, dan Flexibility (CQTF), memvalidasi penurunan model sebesar 33% pada lead time pengadaan dan 20% pada biaya operasional proses."
+            },
+            {
+              "badge": "ANALISIS KEBUTUHAN & SISTEM",
+              "title": "Rekayasa Kebutuhan & Diagram Sistem",
+              "desc": "Menerjemahkan kebutuhan bisnis operasional menjadi spesifikasi fungsional dan non-fungsional formal, model use case terstruktur, serta diagram alur kerja sistem untuk usulan sistem informasi iStock."
+            },
+            {
+              "badge": "DESAIN PENGALAMAN PENGGUNA",
+              "title": "Prototipe UI/UX & Pemetaan Perjalanan Pengguna",
+              "desc": "Menerapkan pemetaan perjalanan pengguna, arsitektur informasi, dan prinsip desain berpusat pada pengguna untuk menyusun wireframe di Miro serta prototipe UI interaktif beresolusi tinggi di Figma bagi staf toko dan gudang."
+            }
+          ]
+        },
+        "process": {
+          "cards": [
+            {
+              "title": "Pemodelan Proses",
+              "lead": "BPMN 2.0 & Bizagi Modeler",
+              "desc": "Memetakan proses swimlane as-is dan to-be lintas cabang toko, gudang pusat, dan departemen pengadaan, menetapkan titik serah terima dan gerbang persetujuan yang terstandar."
+            },
+            {
+              "title": "Simulasi Proses",
+              "lead": "Analisis Simulasi CQTF",
+              "desc": "Memodelkan throughput operasional, waktu tunggu antrean, dan biaya aktivitas di Bizagi Modeler berdasarkan kriteria Cost, Quality, Time, dan Flexibility untuk memvalidasi proses hasil rancangan ulang secara objektif."
+            },
+            {
+              "title": "Rekayasa Kebutuhan",
+              "lead": "Spesifikasi Sistem & Use Case",
+              "desc": "Menyusun kebutuhan fungsional & non-fungsional, spesifikasi use case, serta model aliran data yang menghubungkan proses operasional ritel dengan kapabilitas perangkat lunak."
+            },
+            {
+              "title": "Prototipe UI/UX",
+              "lead": "Prototipe Figma & Miro",
+              "desc": "Membuat peta perjalanan pengguna, wireframe low-fidelity di Miro, dan prototipe interaktif berbasis komponen di Figma yang dioptimalkan untuk pencatatan data cepat di gudang dan toko ritel."
+            }
+          ],
+          "simHeading": "Hasil Simulasi Proses (Bizagi Modeler)",
+          "metrics": [
+            {
+              "label": "LEAD TIME PENGADAAN",
+              "val": "-33%",
+              "sub": "Penurunan model simulasi"
+            },
+            {
+              "label": "BIAYA PROSES PENGADAAN",
+              "val": "-20%",
+              "sub": "Penurunan model simulasi"
+            },
+            {
+              "label": "CAKUPAN PROSES",
+              "val": "4 Alur",
+              "sub": "Pengadaan, inventaris, rekrutmen, pemasaran"
+            }
+          ],
+          "disclosure": "<strong>Catatan Simulasi Akademik:</strong> Angka ini (-33% lead time dan -20% biaya) merepresentasikan hasil simulasi akademik teoretis yang dimodelkan di Bizagi Modeler, bukan telemetri produksi komersial di MR.DIY."
+        },
+        "learnings": [
+          {
+            "title": "Menjembatani Analisis Bisnis dengan Desain UX",
+            "desc": "Menguasai keterkaitan antara pemodelan proses bisnis (BPMN) dan desain antarmuka pengguna (Figma), memastikan setiap layar dan kolom input terhubung langsung dengan tugas proses operasional."
+          },
+          {
+            "title": "Simulasi & Validasi Proses Secara Objektif",
+            "desc": "Mempelajari pemanfaatan simulasi kejadian diskret di Bizagi Modeler dan kerangka CQTF untuk memberikan dasar kuantitatif berbasis data sebelum investasi pengembangan perangkat lunak."
+          },
+          {
+            "title": "Ketepatan & Keterlacakan Kebutuhan",
+            "desc": "Mengembangkan kemampuan menerjemahkan tantangan operasional ritel yang tidak terstruktur menjadi kebutuhan fungsional dan non-fungsional yang jelas serta dapat diverifikasi bagi tim bisnis dan pengembang."
+          },
+          {
+            "title": "Desain Berpusat pada Pengguna di Lingkungan Cepat",
+            "desc": "Memperdalam pemetaan perjalanan pengguna dan prinsip kegunaan melalui kelompok studi UI/UX serta perkuliahan, mengoptimalkan ergonomi antarmuka demi kecepatan input dan akurasi manajemen inventaris."
+          }
+        ]
+      },
+      "skillhub": {
+        "scopeNotice": "<strong>Proyek Akademik Kolaboratif:</strong> Dikembangkan sebagai proyek kelompok rekayasa perangkat lunak di Telkom University. Kontribusi langsung saya berfokus pada <strong>Dashboard Siswa</strong>, <strong>Modul Kuis</strong>, dan <strong>Pengujian Otomatis dengan Laravel Dusk</strong>, berdampingan dengan fitur tim lainnya seperti kelas langsung, langganan, artikel, dan pembuatan sertifikat.",
+        "highlightsKicker": "RUANG LINGKUP INDIVIDU",
+        "highlightsTitle": "KONTRIBUSI UTAMA SAYA",
+        "highlights": [
+          {
+            "title": "Dashboard Siswa",
+            "sub": "Antarmuka ruang belajar & tampilan progres"
+          },
+          {
+            "title": "Modul Kuis",
+            "sub": "Asesmen evaluasi pemahaman interaktif"
+          },
+          {
+            "title": "Pengujian Otomatis",
+            "sub": "Rangkaian uji UI & fungsional Laravel Dusk"
+          }
+        ],
+        "tabsAria": "Bagian Studi Kasus SkillHub",
+        "tabs": [
+          "GAMBARAN PROYEK",
+          "KONTRIBUSI SAYA",
+          "TEKNOLOGI UTAMA",
+          "PENGEMBANGAN & PENGUJIAN"
+        ],
+        "overview": {
+          "ctxTitle": "Konteks Proyek Akademik",
+          "ctxText": "Dikembangkan sebagai proyek akhir kolaboratif untuk mata kuliah Rekayasa Perangkat Lunak (Maret – Mei 2025) di Telkom University. Proyek ini menugaskan tim mahasiswa untuk merancang, membangun, dan menguji aplikasi web edukasi dengan beragam fitur.",
+          "purposeTitle": "Tujuan & Sasaran Platform",
+          "purposeText": "SkillHub dirancang untuk menghadirkan pembelajaran pemrograman melalui ruang kerja belajar yang terstruktur, asesmen pemahaman interaktif, dan manajemen kursus terpusat yang menyatukan pengalaman belajar siswa dengan pengelolaan administratif.",
+          "scopeTitle": "Ruang Lingkup Lengkap Platform",
+          "scopeText": "Platform tim secara menyeluruh mencakup dashboard ruang kerja siswa, kuis interaktif, sesi kelas langsung, manajemen langganan, publikasi artikel, dan pembuatan sertifikat otomatis setelah penyelesaian kursus."
+        },
+        "contributions": {
+          "intro": "Tanggung jawab individu langsung dalam tim rekayasa kolaboratif:",
+          "cards": [
+            {
+              "badge": "FITUR UTAMA",
+              "title": "Modul Dashboard Siswa",
+              "desc": "Berkontribusi langsung pada arsitektur dan implementasi Dashboard Siswa menggunakan Laravel dan MySQL, menyediakan ruang belajar yang jelas bagi peserta untuk mengakses kursus terdaftar, memantau progres belajar, dan menavigasi modul platform."
+            },
+            {
+              "badge": "FITUR UTAMA",
+              "title": "Modul Kuis & Asesmen",
+              "desc": "Mengembangkan modul Kuis interaktif menggunakan Laravel dan MySQL yang memungkinkan siswa mengikuti asesmen pemrograman modular, mengevaluasi pemahaman, dan mencatat hasil evaluasi."
+            },
+            {
+              "badge": "PENJAMINAN MUTU",
+              "title": "Pengujian UI & Fungsional Otomatis",
+              "desc": "Menulis dan menjalankan rangkaian pengujian UI serta fungsional otomatis menggunakan Laravel Dusk untuk memvalidasi alur kerja penting, input formulir, dan keandalan antarmuka secara sistematis."
+            }
+          ],
+          "distinction": "<strong>Batasan Ruang Lingkup:</strong> Modul platform lain—seperti integrasi siaran langsung, pemrosesan pembayaran langganan, CMS artikel, dan pembuatan PDF sertifikat—dikembangkan oleh anggota tim lainnya."
+        },
+        "tech": {
+          "intro": "Teknologi inti yang dikelompokkan berdasarkan peran arsitektural sesuai repositori proyek dan CV:",
+          "backendTitle": "Pengembangan Backend",
+          "laravelDesc": "Framework Web PHP",
+          "phpDesc": "Bahasa Sisi Server",
+          "dbTitle": "Basis Data",
+          "mysqlDesc": "Manajemen Basis Data Relasional",
+          "testingTitle": "Pengujian",
+          "duskDesc": "Otomatisasi Browser & Uji UI"
+        },
+        "dev": [
+          {
+            "title": "Alur Rekayasa & Implementasi",
+            "desc": "Diimplementasikan menggunakan pola Model-View-Controller (MVC) Laravel dan tabel basis data relasional MySQL. Mengembangkan logika controller backend, model data, serta template tampilan untuk mendukung navigasi dashboard siswa dan pengerjaan kuis."
+          },
+          {
+            "title": "Pengujian UI & Fungsional Otomatis",
+            "desc": "Melakukan pengujian otomatis end-to-end dengan Laravel Dusk. Skrip uji tingkat browser memvalidasi alur pengguna utama—termasuk autentikasi, pemuatan data dashboard, navigasi kuis, dan pengiriman jawaban—guna menjaga stabilitas antarmuka dan mencegah regresi fungsional."
+          },
+          {
+            "title": "Kontrol Versi Kolaboratif",
+            "desc": "Berkolaborasi dalam alur kerja Git tim di GitHub, berpartisipasi dalam manajemen branch, peninjauan kode, dan pengujian berkelanjutan untuk menyelaraskan pengembangan modul antar anggota tim."
+          }
+        ],
+        "repoBtn": "Lihat Repositori GitHub",
+        "repoAria": "Lihat Repositori GitHub SkillHub (buka di tab baru)"
+      },
+      "transtrack": {
+        "scopeNotice": "<strong>Studi Kasus Akademik Tata Kelola TI:</strong> Proyek akhir mata kuliah <strong>Tata Kelola &amp; Manajemen TI</strong> di Telkom University. Mengevaluasi kapabilitas tata kelola proyek enterprise pada studi kasus <strong>Transtrack</strong> menggunakan kerangka kerja <strong>COBIT 2019</strong> dan <strong>Process Assessment Model (PAM)</strong> untuk proses <strong>BAI11 (Manage Project)</strong>.",
+        "highlightsKicker": "RUANG LINGKUP ASESMEN",
+        "highlightsTitle": "EVALUASI TATA KELOLA INTI",
+        "highlights": [
+          {
+            "title": "COBIT 2019 & PAM",
+            "sub": "Asesmen kapabilitas proses BAI11 Manage Project"
+          },
+          {
+            "title": "Dokumentasi & Analisis Kesenjangan",
+            "sub": "Tinjauan bukti & celah praktik tata kelola"
+          },
+          {
+            "title": "Peta Jalan Perbaikan",
+            "sub": "Rekomendasi strategis untuk kematangan TI"
+          }
+        ],
+        "tabsAria": "Bagian Studi Kasus Transtrack",
+        "tabs": [
+          "GAMBARAN PROYEK",
+          "KONTRIBUSI SAYA",
+          "KERANGKA KERJA & METODOLOGI",
+          "PEMBELAJARAN UTAMA"
+        ],
+        "overview": {
+          "ctxTitle": "Konteks Proyek Akademik",
+          "ctxText": "Dilaksanakan sebagai tugas akhir mata kuliah <strong>Tata Kelola &amp; Manajemen TI</strong> (Maret – Juni 2024) di Program Studi Sistem Informasi Telkom University. Proyek ini menugaskan mahasiswa untuk melakukan asesmen kapabilitas TI secara teliti pada studi kasus enterprise.",
+          "focusTitle": "Fokus Studi Kasus: Transtrack",
+          "focusText": "Transtrack menjadi konteks empiris dalam menilai praktik manajemen proyek TI enterprise. Evaluasi berfokus pada bagaimana inisiatif proyek diatur, disetujui, dipantau, dan didokumentasikan sesuai standar internasional yang diakui.",
+          "objTitle": "Tujuan Proyek Terverifikasi",
+          "objectives": [
+            "<strong>Menilai Kapabilitas Proses:</strong> Membandingkan kapabilitas manajemen proyek Transtrack menggunakan kerangka kerja COBIT 2019 dan Process Assessment Model (PAM).",
+            "<strong>Menargetkan Domain Tata Kelola BAI11:</strong> Mengevaluasi secara khusus proses <em>BAI11 (Manage Programs and Projects / Manage Project)</em> pada pelaksanaan praktik dan produk kerja.",
+            "<strong>Melakukan Analisis Kesenjangan Bukti:</strong> Menganalisis dokumentasi proses untuk mengidentifikasi ketidaksesuaian antara praktik operasional dan kriteria target tata kelola.",
+            "<strong>Merumuskan Peta Jalan Perbaikan:</strong> Menyusun rekomendasi prioritas dan peta jalan yang dapat ditindaklanjuti untuk meningkatkan praktik tata kelola TI serta manajemen proyek."
+          ]
+        },
+        "contributions": {
+          "intro": "Tanggung jawab individu langsung dalam proyek asesmen tata kelola TI:",
+          "cards": [
+            {
+              "badge": "EVALUASI INTI",
+              "title": "Asesmen Kapabilitas Proses BAI11",
+              "desc": "Menilai kapabilitas proses <strong>BAI11 (Manage Project)</strong> pada Transtrack menggunakan panduan COBIT 2019 dan Process Assessment Model (PAM), mengevaluasi pelaksanaan proses, praktik manajemen, dan kelengkapan produk kerja."
+            },
+            {
+              "badge": "ANALISIS & BUKTI",
+              "title": "Tinjauan Dokumentasi & Artefak Proses",
+              "desc": "Memeriksa catatan operasional, dokumentasi proyek, dan artefak manajemen untuk menilai kepatuhan prosedural serta mengidentifikasi kesenjangan nyata antara praktik yang berjalan dan kriteria tata kelola standar."
+            },
+            {
+              "badge": "PERENCANAAN STRATEGIS",
+              "title": "Peta Jalan Perbaikan & Rekomendasi",
+              "desc": "Mensintesis temuan menjadi peta jalan perbaikan yang aplikatif serta merumuskan rekomendasi bertahap untuk memperkuat kontrol tata kelola, standardisasi proses, dan kematangan manajemen proyek enterprise."
+            }
+          ]
+        },
+        "framework": [
+          {
+            "title": "Kerangka Kerja Tata Kelola TI",
+            "lead": "COBIT 2019 (ISACA)",
+            "desc": "Menggunakan kerangka kerja COBIT 2019 yang diakui secara global untuk tata kelola informasi dan teknologi. Berfokus khusus pada domain <strong>Build, Acquire, and Implement (BAI)</strong> dengan menganalisis proses <strong>BAI11 — Manage Programs and Projects (Manage Project)</strong>."
+          },
+          {
+            "title": "Pendekatan Asesmen",
+            "lead": "Process Assessment Model (PAM)",
+            "desc": "Menerapkan panduan Process Assessment Model (PAM) berbasis standar ISO/IEC untuk menelaah aktivitas proses, bukti produk kerja, dan indikator tingkat kapabilitas secara sistematis."
+          },
+          {
+            "title": "Metodologi Analisis",
+            "lead": "Dokumentasi & Analisis Kesenjangan",
+            "desc": "Membandingkan alur kerja operasional terdokumentasi dan artefak manajemen terhadap persyaratan dasar COBIT 2019 untuk mengidentifikasi defisit kapabilitas serta area risiko."
+          },
+          {
+            "title": "Perangkat & Referensi",
+            "lead": "Instrumen Evaluasi",
+            "desc": "Publikasi COBIT 2019 Governance and Management Objectives, lembar kerja Process Assessment Model, serta template matriks analisis kesenjangan terstruktur."
+          }
+        ],
+        "learnings": [
+          {
+            "title": "Mengoperasionalkan Kerangka Kerja Tata Kelola",
+            "desc": "Memperoleh pengalaman langsung dalam menerjemahkan panduan COBIT 2019 menjadi kriteria evaluasi terstruktur dan terukur bagi lingkungan manajemen proyek enterprise."
+          },
+          {
+            "title": "Ketelitian Asesmen Berbasis Bukti",
+            "desc": "Mengembangkan kompetensi dalam menilai dokumentasi organisasi serta membedakan praktik proyek informal dengan produk kerja terkelola yang dapat diaudit."
+          },
+          {
+            "title": "Menerjemahkan Kesenjangan ke Peta Jalan Strategis",
+            "desc": "Mempelajari penyusunan peta jalan perbaikan bertahap dan praktis yang menyelaraskan rekomendasi tata kelola proyek teknis dengan kapabilitas organisasi."
+          },
+          {
+            "title": "Fondasi untuk Riset Tata Kelola TI Lanjutan",
+            "desc": "Membangun metodologi asesmen kapabilitas inti yang secara langsung menjadi landasan riset dan pengembangan selanjutnya pada kerangka asesmen tata kelola strategis <strong>ADIGOV</strong>."
+          }
+        ]
+      }
+    }
+  },
+  "organizations": {
+    "ariaLabel": "Pengalaman organisasi dan kepemimpinan",
+    "ruleNo": "06 / KEPEMIMPINAN & KETERLIBATAN",
+    "ruleCategory": "PENGALAMAN ORGANISASI",
+    "heading": "PENGALAMAN <em>ORGANISASI</em>",
+    "lead": "Kepemimpinan, Kolaborasi & Keterlibatan Akademik",
+    "filterBarAria": "Filter pengalaman organisasi berdasarkan kategori",
+    "filterRowAria": "Kategori pengalaman organisasi",
+    "carouselNavAria": "Navigasi karusel pengalaman organisasi",
+    "prevAria": "Pengalaman sebelumnya",
+    "nextAria": "Pengalaman berikutnya",
+    "viewportAria": "Etalase pengalaman organisasi",
+    "liveAll": "Menampilkan seluruh 6 pengalaman organisasi.",
+    "liveCountSingle": "Menampilkan {count} pengalaman organisasi.",
+    "liveCountPlural": "Menampilkan {count} pengalaman organisasi.",
+    "closeModalAria": "Tutup detail organisasi",
+    "filters": {
+      "all": "Semua Pengalaman",
+      "leadership": "Kepemimpinan",
+      "academicResearch": "Akademik & Riset",
+      "eventsCommittees": "Acara & Kepanitiaan"
+    },
+    "exploreBtn": "Lihat Pengalaman",
+    "photos": "Foto",
+    "certificate": "Sertifikat",
+    "photosAndCert": "Foto + Sertifikat",
+    "competencies": {
+      "ariaLabel": "Kompetensi profesional yang dikembangkan",
+      "label": "KOMPETENSI YANG DIKEMBANGKAN",
+      "items": [
+        "Kepemimpinan & Tanggung Jawab",
+        "Kolaborasi Lintas Fungsi",
+        "Komunikasi",
+        "Berpikir Analitis"
+      ]
+    },
+    "modalTabs": {
+      "overview": "Gambaran & Ruang Lingkup",
+      "contributions": "Kontribusi & Keahlian",
+      "documentation": "Dokumentasi",
+      "documentationCert": "Dokumentasi & Sertifikat"
+    },
+    "modalHeadings": {
+      "verifiedCv": "Catatan CV Terverifikasi",
+      "myContributions": "KONTRIBUSI UTAMA SAYA",
+      "focus": "Fokus",
+      "focusRoles": {
+        "Leadership": "Fokus Kepemimpinan",
+        "Study Group": "Fokus Kelompok Studi",
+        "Study Club": "Fokus Klub Studi",
+        "Committee": "Fokus Kepanitiaan",
+        "Design": "Fokus Desain",
+        "Research": "Fokus Riset"
+      },
+      "contextMandate": "Konteks Organisasi & Mandat:",
+      "coreResponsibilities": "Tanggung Jawab Utama",
+      "appliedCompetencies": "Kompetensi yang Diterapkan",
+      "keyIndividualContributions": "Kontribusi Individu Utama",
+      "detailedContributions": "Kontribusi & Inisiatif Terperinci",
+      "outcomesImpact": "Capaian & Dampak Terverifikasi",
+      "toolsPlatforms": "Metodologi & Perangkat yang Digunakan",
+      "activityDocTitle": "Dokumentasi Foto Kegiatan",
+      "labDocTitle": "Dokumentasi Kegiatan Laboratorium",
+      "eventDocTitle": "Dokumentasi Foto Acara",
+      "photoCounterTemplate": "Foto {current} dari {total}",
+      "clickExpand": "Klik untuk memperbesar ↗",
+      "clickExpandCert": "Klik untuk memperbesar sertifikat ↗",
+      "clickPhotoTitle": "Klik untuk melihat foto beresolusi tinggi di lightbox",
+      "clickCertTitle": "Klik untuk membuka sertifikat resmi di lightbox",
+      "prevPhotoAria": "Foto sebelumnya",
+      "nextPhotoAria": "Foto berikutnya",
+      "thumbStripAria": "Thumbnail foto",
+      "viewPhotoAriaTemplate": "Lihat foto {index}: {title}",
+      "verifiedCertHeading": "Sertifikat Penyelesaian / Penugasan Terverifikasi",
+      "verifiedCredential": "Kredensial Terverifikasi",
+      "tablistAriaTemplate": "Tab detail {title}",
+      "sourceNote": "Sumber: Catatan resmi Curriculum Vitae (CV) akademik & profesional Azhara Rahma Effendi.",
+      "closeDetails": "Tutup Detail"
+    },
+    "cards": {
+      "hmsi": {
+        "roleType": "Peran Kepemimpinan",
+        "period": "FEB — DES 2025",
+        "role": "Koordinator Akademik, Riset & Teknologi",
+        "entity": "HMSI Telkom University",
+        "desc": "Mengarahkan inisiatif dukungan akademik departemen, seminar keahlian teknis, dan kelompok riset mahasiswa melalui kolaborasi terstruktur bersama pimpinan program studi Sistem Informasi.",
+        "tags": [
+          "Kepemimpinan Akademik",
+          "Workshop Teknis",
+          "Penghubung Dosen"
+        ],
+        "mediaCount": "4 Foto Tersedia",
+        "mediaTitle": "4 foto kegiatan tersedia",
+        "exploreAria": "Lihat detail pengalaman HMSI"
+      },
+      "sag": {
+        "roleType": "Kelompok Studi Riset",
+        "period": "MEI 2024",
+        "role": "Kelompok Studi Proses Bisnis",
+        "entity": "SAG Laboratory — Telkom University",
+        "desc": "Menerapkan prinsip BPM dan Bizagi Modeler untuk memodelkan, mensimulasikan, dan mengoptimalkan alur kerja institusional serta proses enterprise.",
+        "tags": [
+          "Pemodelan BPMN",
+          "Bizagi",
+          "Simulasi Proses"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Lihat detail pengalaman SAG Laboratory"
+      },
+      "esd": {
+        "roleType": "Kelompok Studi Desain",
+        "period": "JAN — SEP 2024",
+        "role": "Kelompok Studi Desain UI/UX",
+        "entity": "ESD Laboratory — Telkom University",
+        "desc": "Melakukan riset desain berpusat pada pengguna, pemetaan perjalanan pengguna, wireframing, dan pembuatan prototipe interaktif menggunakan Figma dan Miro.",
+        "tags": [
+          "Prototipe Figma",
+          "Miro",
+          "Perjalanan Pengguna"
+        ],
+        "mediaCount": "2 Foto + Sertifikat",
+        "mediaTitle": "2 foto kegiatan dan sertifikat resmi tersedia",
+        "exploreAria": "Lihat detail pengalaman ESD Laboratory"
+      },
+      "search": {
+        "roleType": "Komunitas Akademik",
+        "period": "NOV 2023 — SEP 2024",
+        "role": "Anggota Studi Essay Club",
+        "entity": "SEARCH Telkom University",
+        "desc": "Berpartisipasi dalam sesi tinjauan rekan kolaboratif dan penulisan esai terstruktur untuk mempertajam argumentasi akademik dan penulisan kritis.",
+        "tags": [
+          "Peer Review",
+          "Penulisan Akademik",
+          "Analisis Kritis"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Lihat detail pengalaman SEARCH"
+      },
+      "eaLecture": {
+        "roleType": "Panitia Acara",
+        "period": "SEP 2024",
+        "role": "Publikasi, Dekorasi & Dokumentasi",
+        "entity": "Enterprise Architecture Public Lecture — Telkom University",
+        "desc": "Merancang media promosi visual resmi dan sertifikat peserta, mengelola dokumentasi fotografi acara, serta publikasi digital.",
+        "tags": [
+          "Media Visual",
+          "Dokumentasi Acara",
+          "Publikasi Digital"
+        ],
+        "mediaCount": "1 Foto + 1 Sertifikat",
+        "mediaTitle": "1 foto kegiatan dan 1 sertifikat tersedia",
+        "exploreAria": "Lihat detail pengalaman Enterprise Architecture Public Lecture"
+      },
+      "jbc": {
+        "roleType": "Kompetisi Nasional",
+        "period": "JUL — OKT 2023",
+        "role": "Divisi Penggalangan Dana",
+        "entity": "Java Business Competition — Telkom University",
+        "desc": "Menyusun proposal sponsorship korporat, melakukan penjangkauan mitra industri, serta membantu strategi pendanaan dan koordinasi sponsor.",
+        "tags": [
+          "Sponsorship Korporat",
+          "Penjangkauan Mitra",
+          "Penggalangan Dana"
+        ],
+        "mediaCount": "",
+        "mediaTitle": "",
+        "exploreAria": "Lihat detail pengalaman Java Business Competition"
+      }
+    },
+    "details": {
+      "hmsi": {
+        "title": "Koordinator Akademik, Riset & Teknologi",
+        "organization": "HMSI Telkom University",
+        "period": "Feb 2025 — Des 2025",
+        "category": "KEPEMIMPINAN DEPARTEMEN HIMPUNAN MAHASISWA",
+        "headline": "Mengoordinasikan pengembangan akademik, inisiatif riset, dan seminar teknis bagi mahasiswa Sistem Informasi melalui kolaborasi erat bersama pimpinan program studi.",
+        "keyContributions": [
+          {
+            "title": "Kepemimpinan Program Akademik",
+            "desc": "Merencanakan dan mengarahkan workshop edukasi, sesi bimbingan kurikulum, serta inisiatif dukungan belajar bagi mahasiswa sarjana."
+          },
+          {
+            "title": "Seminar Keahlian Teknis",
+            "desc": "Memfasilitasi seminar pengembangan keterampilan teknis, diskusi rekayasa perangkat lunak, dan workshop riset mahasiswa."
+          },
+          {
+            "title": "Penghubung Dosen & Pemangku Kepentingan",
+            "desc": "Menjadi jembatan departemen antara dosen Sistem Informasi, panitia mahasiswa, dan pembicara tamu eksternal."
+          }
+        ],
+        "summary": "Sebagai Koordinator Departemen Akademik, Riset, & Teknologi di Himpunan Mahasiswa Sistem Informasi (HMSI) Telkom University dari Februari hingga Desember 2025, memimpin inisiatif departemen untuk meningkatkan prestasi akademik mahasiswa, mengasah kompetensi teknis, dan mendorong partisipasi riset sarjana.",
+        "context": "Departemen Akademik, Riset, dan Teknologi berperan sebagai katalisator akademik utama dalam Himpunan Mahasiswa Sistem Informasi, menjembatani kurikulum perkuliahan dengan kompetensi teknis yang relevan dengan industri dan agenda riset dosen.",
+        "responsibilities": [
+          "Mengoordinasikan program akademik departemen, workshop, seminar, dan bimbingan teknis sepanjang periode kepengurusan 2025.",
+          "Berkolaborasi langsung dengan dosen dan pimpinan Program Studi Sistem Informasi Telkom University untuk menyelaraskan inisiatif mahasiswa dengan standar akademik.",
+          "Memfasilitasi kelompok belajar akademik, bootcamp persiapan ujian, dan pembinaan keahlian teknis lintas angkatan mahasiswa.",
+          "Memantau tingkat kehadiran program, metrik umpan balik peserta, dan capaian pembelajaran untuk mendorong perbaikan berkelanjutan."
+        ],
+        "skills": [
+          "Kepemimpinan Program",
+          "Kolaborasi Lintas Fungsi",
+          "Pendampingan Akademik",
+          "Komunikasi Pemangku Kepentingan",
+          "Fasilitasi Workshop",
+          "Manajemen Acara"
+        ],
+        "contributions": [
+          {
+            "label": "Perencanaan Program Strategis",
+            "text": "Menyusun peta jalan workshop teknis sepanjang semester guna memastikan keselarasan topik dengan bidang TI terkini seperti Data Analytics, Rekayasa Perangkat Lunak, dan Enterprise Architecture."
+          },
+          {
+            "label": "Kolaborasi dengan Dosen",
+            "text": "Menyelenggarakan dialog konsultatif bersama dosen untuk mengidentifikasi tantangan belajar mahasiswa serta menghadirkan dukungan fakultas dan narasumber ahli bagi sesi pendalaman materi."
+          },
+          {
+            "label": "Pemberdayaan & Pendampingan Mahasiswa",
+            "text": "Membimbing anggota panitia junior, mendelegasikan tugas operasional, meninjau kurikulum workshop, dan menetapkan prosedur standar dokumentasi kegiatan."
+          },
+          {
+            "label": "Dampak & Evaluasi",
+            "text": "Mengumpulkan evaluasi peserta secara terstruktur pasca-kegiatan untuk mengukur tingkat kepuasan, keterlibatan, dan penguasaan materi di seluruh sesi."
+          }
+        ],
+        "outcomes": [
+          "Berhasil melaksanakan rangkaian jadwal tutorial akademik dan workshop teknis sepanjang tahun dengan tingkat kehadiran mahasiswa yang konsisten tinggi.",
+          "Memperkuat jalur komunikasi antara mahasiswa sarjana dan pimpinan program studi.",
+          "Memperoleh pengakuan resmi atas dedikasi kepemimpinan departemen dan kontribusi organisasi."
+        ],
+        "tools": [
+          "Google Workspace",
+          "Notion",
+          "Figma",
+          "Trello",
+          "Zoom / Google Meet"
+        ],
+        "photos": [
+          {
+            "title": "Seminar Teknis & Forum Mahasiswa",
+            "caption": "Sesi seminar mahasiswa interaktif yang memfasilitasi diskusi teknologi dan bimbingan akademik bersama peserta mahasiswa."
+          },
+          {
+            "title": "Sesi Kolaborasi & Perencanaan Departemen",
+            "caption": "Sesi kerja kolaboratif bersama pengurus himpunan mahasiswa untuk merencanakan agenda akademik dan logistik kegiatan."
+          },
+          {
+            "title": "Pertemuan Komunitas Mahasiswa",
+            "caption": "Forum mahasiswa dan pemaparan departemen yang melibatkan komunitas Sistem Informasi Telkom University."
+          },
+          {
+            "title": "Tinjauan & Evaluasi Pencapaian Akademik",
+            "caption": "Evaluasi akhir periode dan rangkuman departemen untuk meninjau capaian program serta hasil operasional."
+          }
+        ]
+      },
+      "sag": {
+        "title": "Anggota Kelompok Studi Proses Bisnis",
+        "organization": "SAG Laboratory — Telkom University",
+        "period": "Mei 2024",
+        "category": "KELOMPOK STUDI LABORATORIUM RISET AKADEMIK",
+        "headline": "Menerapkan metodologi BPM dan Bizagi Modeler untuk menganalisis, memodelkan, dan mensimulasikan alur kerja enterprise di SAG Laboratory.",
+        "keyContributions": [
+          {
+            "title": "Pemodelan Proses BPMN 2.0",
+            "desc": "Menyusun model proses bisnis terstandar menggunakan Bizagi Modeler sesuai spesifikasi BPMN 2.0."
+          },
+          {
+            "title": "Simulasi & Analisis Alur Kerja",
+            "desc": "Mensimulasikan jalur alur proses, waktu siklus, dan keterbatasan sumber daya untuk mengidentifikasi bottleneck operasional."
+          },
+          {
+            "title": "Tinjauan Arsitektur Kolaboratif",
+            "desc": "Berpartisipasi dalam sesi kelompok studi laboratorium untuk mengkaji praktik terbaik arsitektur bisnis enterprise."
+          }
+        ],
+        "summary": "Berpartisipasi aktif sebagai anggota Kelompok Studi Proses Bisnis di Software Engineering & Architecture Group (SAG) Laboratory, Telkom University pada Mei 2024, berfokus pada pemodelan proses bisnis lanjutan, simulasi alur kerja, dan konsep arsitektur enterprise.",
+        "context": "SAG Laboratory berfokus pada riset rekayasa perangkat lunak, sistem enterprise, dan arsitektur bisnis, dengan menyediakan kelompok studi terstruktur agar mahasiswa memperoleh kompetensi praktis menggunakan perangkat pemodelan standar industri.",
+        "responsibilities": [
+          "Memodelkan alur kerja bisnis menyeluruh dan arsitektur proses menggunakan Bizagi Modeler serta standar notasi BPMN 2.0.",
+          "Mensimulasikan jalur eksekusi operasional dengan menganalisis waktu antrean, alokasi sumber daya, dan efisiensi alur kerja.",
+          "Merumuskan rekomendasi perbaikan proses dengan mengidentifikasi serah terima yang berulang dan hambatan operasional.",
+          "Berpartisipasi dalam sesi tinjauan kolaboratif dengan mempresentasikan model alur kerja dan menindaklanjuti masukan rekan."
+        ],
+        "skills": [
+          "Pemodelan Proses Bisnis (BPMN)",
+          "Bizagi Modeler",
+          "Simulasi Proses",
+          "Optimalisasi Alur Kerja",
+          "Analisis Kesenjangan",
+          "Arsitektur Bisnis"
+        ],
+        "contributions": [
+          {
+            "label": "Dekomposisi Proses",
+            "text": "Menguraikan prosedur organisasi yang kompleks ke dalam swimlane, event, gateway, serta klasifikasi aktivitas otomatis dan manual secara jelas."
+          },
+          {
+            "label": "Simulasi & Analisis Metrik",
+            "text": "Menjalankan simulasi kejadian diskret untuk mengevaluasi waktu penyelesaian, keterlambatan pemrosesan, dan tingkat utilisasi sumber daya manusia."
+          },
+          {
+            "label": "Usulan Optimalisasi",
+            "text": "Merancang model proses 'To-Be' yang menyederhanakan alur persetujuan, mengurangi waktu transisi, dan meningkatkan transparansi operasional."
+          }
+        ],
+        "outcomes": [
+          "Menyelesaikan kurikulum intensif Kelompok Studi Proses Bisnis dengan kompetensi terverifikasi dalam penggunaan Bizagi Modeler.",
+          "Menunjukkan penguasaan standar BPMN 2.0, simulasi alur kerja, dan rekayasa ulang proses bisnis enterprise.",
+          "Meraih sertifikat penyelesaian resmi Kelompok Studi SAG Laboratory."
+        ],
+        "tools": [
+          "Bizagi Modeler",
+          "BPMN 2.0",
+          "Microsoft Visio / Diagrams.net",
+          "Google Docs"
+        ]
+      },
+      "esd": {
+        "title": "Anggota Kelompok Studi Desain UI/UX",
+        "organization": "ESD Laboratory — Telkom University",
+        "period": "Jan 2024 — Sep 2024",
+        "category": "KELOMPOK STUDI LABORATORIUM RISET AKADEMIK",
+        "headline": "Melakukan riset pengalaman pengguna, wireframing, dan pembuatan prototipe interaktif menggunakan Figma dan Miro di ESD Laboratory.",
+        "keyContributions": [
+          {
+            "title": "Desain Antarmuka Berpusat pada Pengguna",
+            "desc": "Membuat wireframe, persona pengguna, dan prototipe interaktif beresolusi tinggi berdasarkan prinsip desain berpusat pada manusia."
+          },
+          {
+            "title": "Pemetaan Perjalanan & Empati Pengguna",
+            "desc": "Memetakan perjalanan pelanggan menyeluruh dan peta empati untuk mengidentifikasi titik hambatan serta kendala pengguna."
+          },
+          {
+            "title": "Tinjauan Heuristik & Kegunaan",
+            "desc": "Berpartisipasi rutin dalam sesi kritik desain untuk mengevaluasi heuristik kegunaan dan aksesibilitas komponen."
+          }
+        ],
+        "summary": "Berpartisipasi dalam Kelompok Studi Desain UI/UX di Enterprise Systems Development (ESD) Laboratory, Telkom University dari Januari hingga September 2024, membangun keterampilan praktis mendalam di bidang riset pengguna, wireframing, desain interaksi, dan sistem desain.",
+        "context": "ESD Laboratory melaksanakan riset terapan di bidang aplikasi enterprise, rekayasa perangkat lunak, dan desain produk digital melalui kelompok studi berstandar industri di bidang metodologi UI/UX.",
+        "responsibilities": [
+          "Melakukan riset pengguna eksploratif dengan menyusun persona pengguna, empathy map, dan rumusan masalah untuk produk digital.",
+          "Merancang alur pengguna, peta situs, dan wireframe low-fidelity di Miro untuk membangun hierarki navigasi yang intuitif.",
+          "Mendesain layar high-fidelity yang presisi dan sistem desain berbasis komponen di Figma.",
+          "Membuat prototipe interaktif yang dapat diklik untuk mensimulasikan alur pengguna dan mikro-interaksi secara realistis.",
+          "Mengikuti sesi kritik desain laboratorium, mempresentasikan rasional desain, serta menerapkan masukan dalam iterasi perbaikan."
+        ],
+        "skills": [
+          "Figma",
+          "Miro",
+          "Desain UI/UX",
+          "Riset Pengguna",
+          "Wireframing",
+          "Prototipe Interaktif",
+          "Design Systems",
+          "Heuristik Kegunaan"
+        ],
+        "contributions": [
+          {
+            "label": "Sistem Desain Berbasis Komponen",
+            "text": "Membangun komponen UI yang dapat digunakan ulang, palet warna, skala tipografi, dan frame auto-layout di Figma guna menjaga konsistensi tata letak."
+          },
+          {
+            "label": "Arsitektur Informasi",
+            "text": "Menyusun peta perjalanan pengguna dan diagram alur terstruktur di Miro untuk mengurangi beban kognitif dan menyederhanakan alur tugas bertahap."
+          },
+          {
+            "label": "Prototipe Interaktif",
+            "text": "Mengonfigurasi transisi smart animate, varian komponen interaktif, dan alur pengguna realistis untuk validasi kegunaan."
+          }
+        ],
+        "outcomes": [
+          "Menghasilkan beragam artefak UI/UX komprehensif selama 9 bulan kurikulum kelompok studi terstruktur.",
+          "Menguasai perangkat desain berstandar industri termasuk Figma dan Miro.",
+          "Meraih sertifikat penyelesaian resmi Kelompok Studi ESD Laboratory."
+        ],
+        "tools": [
+          "Figma",
+          "Miro",
+          "FigJam",
+          "Google Slides"
+        ],
+        "galleryTitle": "Dokumentasi Kegiatan Laboratorium",
+        "photos": [
+          {
+            "title": "Sesi Studio Desain UI/UX",
+            "caption": "Sesi kelompok studi desain interaktif di ESD Laboratory membahas tata letak antarmuka, wireframe, dan sistem desain."
+          },
+          {
+            "title": "Kritik Desain Kolaboratif",
+            "caption": "Sesi tinjauan desain kolaboratif bersama anggota ESD Laboratory untuk mengevaluasi kegunaan prototipe dan alur pengguna."
+          }
+        ],
+        "certificate": {
+          "title": "Sertifikat Kelompok Studi ESD Laboratory",
+          "subtitle": "Diterbitkan oleh Enterprise Systems Development (ESD) Laboratory, Telkom University",
+          "caption": "Sertifikat Penyelesaian Resmi Kelompok Studi Desain UI/UX di ESD Laboratory (Jan — Sep 2024)."
+        }
+      },
+      "search": {
+        "title": "Anggota Studi Essay Club",
+        "organization": "SEARCH Telkom University",
+        "period": "Nov 2023 — Sep 2024",
+        "category": "KOMUNITAS AKADEMIK & RISET",
+        "headline": "Terlibat aktif dalam sesi peer-review, penyusunan struktur argumentasi akademik, dan diskusi analisis kritis di SEARCH Telkom University.",
+        "keyContributions": [
+          {
+            "title": "Penyusunan Struktur Esai Akademik",
+            "desc": "Menyusun esai argumentatif terstruktur dengan pernyataan tesis yang kuat, sitasi empiris, dan kohesi logika."
+          },
+          {
+            "title": "Peer Review Kolaboratif",
+            "desc": "Menjalankan sesi tinjauan rekan sistematis untuk mengevaluasi kejelasan gagasan, retorika persuasif, dan kekuatan bukti."
+          },
+          {
+            "title": "Diskursus & Analisis Kritis",
+            "desc": "Berpartisipasi dalam diskusi kelompok yang membahas isu teknologi, sosial-ekonomi, dan ilmiah terkini."
+          }
+        ],
+        "summary": "Anggota aktif Essay Club Study di SEARCH (Society of Educational and Academic Research Club) Telkom University dari November 2023 hingga September 2024, mengasah kemampuan penulisan ilmiah, berpikir kritis, dan penyusunan argumen terstruktur.",
+        "context": "SEARCH merupakan komunitas penulisan akademik dan ilmiah terkemuka di Telkom University yang membina keunggulan mahasiswa dalam karya tulis ilmiah, esai kompetitif, dan diskursus akademik.",
+        "responsibilities": [
+          "Mengikuti sesi studi esai berkala yang berfokus pada penyusunan kerangka tulisan, sintesis argumen, dan gaya bahasa akademik.",
+          "Melakukan evaluasi rekan terhadap draf esai anggota lain serta memberikan umpan balik editorial yang konstruktif.",
+          "Meneliti berbagai topik mulai dari tata kelola teknologi, keberlanjutan, hingga sistem sosial-ekonomi.",
+          "Mengasah teknik argumentasi analitis mengikuti kaidah penulisan akademik internasional."
+        ],
+        "skills": [
+          "Penulisan Akademik",
+          "Peer Review",
+          "Berpikir Kritis",
+          "Penyusunan Argumentasi",
+          "Tinjauan Literatur",
+          "Umpan Balik Editorial"
+        ],
+        "contributions": [
+          {
+            "label": "Pengembangan Esai Analitis",
+            "text": "Menulis esai terstruktur yang menekankan alur logika runtut, sanggahan argumen tandingan, dan sintesis bukti."
+          },
+          {
+            "label": "Peer Review Konstruktif",
+            "text": "Meninjau dan memberikan masukan penyuntingan substantif pada draf esai untuk meningkatkan koherensi, gaya akademik, dan keselarasan tesis."
+          },
+          {
+            "label": "Ideasi Kolaboratif",
+            "text": "Berkolaborasi bersama anggota klub untuk merumuskan kerangka topik, menelaah makalah penelitian, dan menyempurnakan penyampaian presentasi."
+          }
+        ],
+        "outcomes": [
+          "Memperdalam ketajaman analisis dan kelancaran penulisan akademik yang mendukung langsung tugas perkuliahan dan penyusunan publikasi riset.",
+          "Berkontribusi secara konsisten selama 10 bulan dalam workshop penulisan mingguan dan kelompok tinjauan esai."
+        ],
+        "tools": [
+          "Google Docs",
+          "Mendeley / Zotero",
+          "Grammarly",
+          "Notion"
+        ]
+      },
+      "ea-lecture": {
+        "title": "Anggota Divisi Publikasi, Dekorasi & Dokumentasi",
+        "organization": "Enterprise Architecture Public Lecture — Telkom University",
+        "period": "Sep 2024",
+        "category": "PANITIA PENYELENGGARA ACARA AKADEMIK",
+        "headline": "Merancang aset media visual resmi, sertifikat peserta, serta mengelola dokumentasi fotografi langsung pada Enterprise Architecture Public Lecture.",
+        "keyContributions": [
+          {
+            "title": "Desain Aset Promosi",
+            "desc": "Membuat poster promosi resmi dan aset visual yang selaras dengan panduan desain universitas."
+          },
+          {
+            "title": "Desain Sertifikat Acara",
+            "desc": "Merancang dan menerbitkan sertifikat kehadiran resmi bagi pembicara utama dan peserta."
+          },
+          {
+            "title": "Dokumentasi Fotografi Langsung",
+            "desc": "Mengabadikan liputan foto beresolusi tinggi selama sesi kuliah utama, diskusi audiens, dan tanya jawab."
+          }
+        ],
+        "summary": "Bertugas sebagai anggota aktif Divisi Publikasi, Dekorasi, dan Dokumentasi (Pubdekdok) dalam kegiatan Enterprise Architecture Public Lecture yang diselenggarakan di Telkom University pada September 2024.",
+        "context": "Kuliah umum ini menghadirkan praktisi enterprise architecture terkemuka yang memaparkan kerangka kerja TOGAF modern dan transformasi digital enterprise kepada mahasiswa dan dosen.",
+        "responsibilities": [
+          "Merancang materi promosi visual termasuk poster digital, spanduk media sosial, dan latar panggung.",
+          "Menyusun format dan memproduksi sertifikat partisipasi resmi bagi pembicara utama dan seluruh peserta.",
+          "Mengelola dokumentasi fotografi secara langsung sepanjang sesi pemaparan materi dan tanya jawab.",
+          "Mengarsipkan dan menata aset visual beresolusi tinggi untuk distribusi media sosial departemen serta pelaporan pasca-acara."
+        ],
+        "skills": [
+          "Desain Visual",
+          "Fotografi Acara",
+          "Manajemen Aset Digital",
+          "Tipografi & Tata Letak",
+          "Diseminasi Media Sosial"
+        ],
+        "contributions": [
+          {
+            "label": "Produksi Desain",
+            "text": "Menghasilkan materi identitas visual yang seragam mulai dari pengumuman digital, latar layar, hingga kartu tanda pengenal cetak."
+          },
+          {
+            "label": "Liputan Media",
+            "text": "Mendokumentasikan presentasi pembicara utama, sesi tanya jawab interaktif, dan penyerahan cenderamata resmi."
+          },
+          {
+            "label": "Publikasi Pasca-Acara",
+            "text": "Mengkurasi dan menyelaraskan warna foto dokumentasi untuk segera didistribusikan melalui kanal institusi."
+          }
+        ],
+        "outcomes": [
+          "Menyelesaikan seluruh paket visual tepat waktu sehingga meningkatkan antusiasme peserta dan citra acara.",
+          "Memastikan 100% penerbitan sertifikat peserta dan pembicara tepat waktu."
+        ],
+        "tools": [
+          "Canva / Figma",
+          "Adobe Photoshop / Lightroom",
+          "Google Drive"
+        ],
+        "galleryTitle": "Dokumentasi Foto Acara",
+        "photos": [
+          {
+            "title": "Dokumentasi Enterprise Architecture Public Lecture",
+            "caption": "Sesi acara langsung dan partisipasi audiens dalam Enterprise Architecture Public Lecture yang diselenggarakan bersama SAG Laboratory."
+          }
+        ],
+        "certificate": {
+          "title": "Sertifikat Panitia Enterprise Architecture",
+          "subtitle": "Diterbitkan oleh SAG Laboratory & Telkom University",
+          "caption": "Sertifikat Apresiasi Resmi atas kontribusi dalam Divisi Publikasi, Dekorasi & Dokumentasi (Sep 2024)."
+        }
+      },
+      "jbc": {
+        "title": "Anggota Divisi Penggalangan Dana",
+        "organization": "Java Business Competition — Telkom University",
+        "period": "Jul 2023 — Okt 2023",
+        "category": "PANITIA KOMPETISI MAHASISWA NASIONAL",
+        "headline": "Menyusun proposal sponsorship korporat, melakukan penjangkauan mitra, dan mendukung strategi penggalangan dana untuk Java Business Competition.",
+        "keyContributions": [
+          {
+            "title": "Penyusunan Proposal Sponsorship",
+            "desc": "Menyusun paket sponsorship menarik yang merinci tingkatan eksposur merek, demografi peserta, dan nilai manfaat bagi mitra."
+          },
+          {
+            "title": "Penjangkauan Mitra Korporat",
+            "desc": "Menghubungi calon sponsor perusahaan, menyampaikan komunikasi penawaran, dan menegosiasikan bentuk kerja sama."
+          },
+          {
+            "title": "Koordinasi Penggalangan Dana",
+            "desc": "Berkolaborasi dengan divisi keuangan panitia untuk memantau pipeline sponsorship dan mencapai target anggaran acara."
+          }
+        ],
+        "summary": "Berperan aktif sebagai anggota Divisi Penggalangan Dana (Dana Usaha / Sponsorship) untuk Java Business Competition (JBC) di Telkom University dari Juli hingga Oktober 2023.",
+        "context": "Java Business Competition merupakan kompetisi business case dan business plan tingkat nasional unggulan yang diikuti delegasi mahasiswa dari berbagai universitas terkemuka di Indonesia.",
+        "responsibilities": [
+          "Menyusun paket sponsorship yang menonjolkan eksposur branding, kehadiran digital, dan manfaat aktivasi di lokasi bagi mitra perusahaan.",
+          "Melakukan prospek dan membangun jalur komunikasi dengan calon sponsor korporat maupun ritel.",
+          "Mengoordinasikan pemenuhan hak sponsor, termasuk penempatan logo, penyebutan promosi, dan distribusi produk.",
+          "Berkolaborasi dengan pimpinan panitia untuk mendukung kemandirian pendanaan acara dan memenuhi target anggaran."
+        ],
+        "skills": [
+          "Penjangkauan Sponsorship",
+          "Penyusunan Proposal",
+          "Komunikasi B2B",
+          "Perencanaan Anggaran",
+          "Manajemen Kemitraan",
+          "Koordinasi Tim"
+        ],
+        "contributions": [
+          {
+            "label": "Penyesuaian Proposal",
+            "text": "Menyesuaikan deck sponsorship dengan sektor industri target, menonjolkan peluang rekrutmen talenta muda dan penguatan citra merek."
+          },
+          {
+            "label": "Manajemen Pipeline",
+            "text": "Mengelola catatan status penjangkauan untuk memantau pengiriman proposal, tindak lanjut komunikasi, dan persetujuan kontrak."
+          },
+          {
+            "label": "Narahubung Sponsor",
+            "text": "Menjadi kontak utama yang memastikan aset merek sponsor tampil sesuai standar di seluruh media kompetisi."
+          }
+        ],
+        "outcomes": [
+          "Berkontribusi terhadap keberhasilan pendanaan kompetisi bisnis tingkat nasional dengan ratusan peserta.",
+          "Memperoleh pengalaman praktis dalam komunikasi bisnis profesional, negosiasi, dan pengelolaan kerja sama sponsorship."
+        ],
+        "tools": [
+          "Microsoft Word / Excel",
+          "Google Workspace",
+          "Canva",
+          "WhatsApp Business / Email"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "ruleNo": "07 / KAPABILITAS TEKNIS",
+    "ruleCategory": "KEAHLIAN & PERANGKAT",
+    "heading": "KEAHLIAN & <span class=\"skills-toolkit-accent\">PERANGKAT</span>",
+    "lead": "Teknologi, Metodologi & Kompetensi Bidang",
+    "matrixEyebrow": "MATRIKS TEKNOLOGI & KOMPETENSI",
+    "countBadge": "28 Kompetensi",
+    "countSingle": "{count} Kompetensi",
+    "countPlural": "{count} Kompetensi",
+    "cardAriaTemplate": "Lihat detail untuk {name} ({category})",
+    "intro": "Alat terapan, kerangka rekayasa perangkat lunak, dan kompetensi bisnis terverifikasi yang didemonstrasikan melalui magang profesional, sistem akademik, dan penelitian.",
+    "searchPlaceholder": "Cari keahlian atau teknologi…",
+    "clearSearchAria": "Hapus kueri pencarian",
+    "resultsCount": "Menampilkan 28 kompetensi",
+    "emptyStateTitle": "Tidak ada kompetensi yang cocok",
+    "emptyStateDesc": "Tidak ada keahlian yang cocok dengan pencarian Anda dalam kategori filter aktif.",
+    "resetBtn": "Reset Pencarian & Filter",
+    "filters": {
+      "all": "Semua Keahlian",
+      "businessAnalysis": "Analisis Bisnis",
+      "dataBi": "Data & BI",
+      "softwareEngineering": "Rekayasa Perangkat Lunak",
+      "uiUx": "Desain UI/UX",
+      "itGovernance": "Tata Kelola TI"
+    },
+    "categories": {
+      "business-analysis": "Analisis Bisnis",
+      "data-bi": "Data & BI",
+      "software-engineering": "Rekayasa Perangkat Lunak",
+      "ui-ux": "Desain UI/UX",
+      "it-governance": "Tata Kelola TI"
+    },
+    "exploreDetails": "Lihat Detail",
+    "drawer": {
+      "appliedIn": "DITERAPKAN PADA:",
+      "viewProject": "Lihat Proyek Terkait:",
+      "viewExperience": "Lihat Pengalaman:",
+      "closeAria": "Tutup detail keahlian",
+      "openProjectAriaTemplate": "Buka studi kasus proyek terkait untuk {name}",
+      "navExpAria": "Menuju bagian pengalaman kerja"
+    },
+    "items": {
+      "requirements-analysis": {
+        "name": "Analisis Kebutuhan",
+        "applicationContext": "Spesifikasi & Elisitasi",
+        "shortContext": "Spesifikasi Fungsional & Non-Fungsional",
+        "description": "Menerjemahkan kebutuhan bisnis pemangku kepentingan ke dalam spesifikasi fungsional dan non-fungsional terstruktur, diagram sistem, serta spesifikasi untuk implementasi rekayasa.",
+        "usageContext": "Sistem Pengadaan & Inventaris iStock (Proyek Kuliah Terintegrasi)",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "bpmn-modeling": {
+        "name": "Pemodelan Proses BPMN",
+        "applicationContext": "Standar Alur Kerja & Notasi",
+        "shortContext": "Swimlane & Gateway BPMN 2.0",
+        "description": "Pemodelan proses bisnis terstandardisasi menggunakan BPMN 2.0, memetakan swimlane, aktivitas berurutan, decision gateway, serta serah terima operasional otomatis dan manual.",
+        "usageContext": "Proyek Kuliah iStock & Kelompok Studi SAG Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "gap-analysis": {
+        "name": "Analisis Kesenjangan",
+        "applicationContext": "Asesmen Proses & Kapabilitas",
+        "shortContext": "Alur Kerja As-Is vs To-Be",
+        "description": "Mengevaluasi kesenjangan operasional antara prosedur As-Is saat ini dan kondisi target To-Be untuk mengidentifikasi inefisiensi, langkah berulang, serta kendala kepatuhan tata kelola.",
+        "usageContext": "Analisis Tata Kelola TI Transtrack & Proyek Kuliah iStock",
+        "relatedTitle": "Studi Kasus Transtrack",
+        "transparencyNote": ""
+      },
+      "process-improvement": {
+        "name": "Perbaikan Proses Bisnis",
+        "applicationContext": "Optimalisasi Alur Kerja",
+        "shortContext": "Analisis Biaya-Kualitas-Waktu",
+        "description": "Merancang ulang proses bisnis menggunakan analisis biaya, kualitas, waktu, dan fleksibilitas; mensimulasikan skenario operasional untuk menghilangkan bottleneck dan mengoptimalkan kinerja.",
+        "usageContext": "Proyek Kuliah Pengadaan & Inventaris iStock",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "use-cases": {
+        "name": "Pemodelan Use Case",
+        "applicationContext": "Pemodelan Perilaku Sistem",
+        "shortContext": "Interaksi Aktor & Alur",
+        "description": "Mendefinisikan batasan sistem, peran aktor pengguna, prasyarat, alur utama, dan alur pengecualian melalui diagram serta spesifikasi use case terstruktur.",
+        "usageContext": "Proyek Kuliah Sistem Pengadaan & Inventaris iStock",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "user-stories": {
+        "name": "User Stories",
+        "applicationContext": "Skenario Fungsional Agile",
+        "shortContext": "Kriteria Penerimaan",
+        "description": "Merumuskan cerita fungsional berpusat pada pengguna disertai kriteria penerimaan terukur untuk menyelaraskan tim pengembang dengan kebutuhan persona pengguna.",
+        "usageContext": "Proyek Kuliah Pengadaan & Inventaris iStock",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "stakeholder-communication": {
+        "name": "Komunikasi Pemangku Kepentingan",
+        "applicationContext": "Penyelarasan Lintas Fungsi",
+        "shortContext": "Penyelarasan Pengguna & Tinjauan",
+        "description": "Melaksanakan wawancara pemangku kepentingan, memfasilitasi peninjauan kebutuhan, dan menjembatani ekspektasi operasional antara divisi bisnis dan pengembang teknis.",
+        "usageContext": "PT Pertamina Hulu Rokan (Magang IT Business Solutions)",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "uat-testing": {
+        "name": "UAT & Pengujian Fungsional",
+        "applicationContext": "Verifikasi & Panduan Pengguna",
+        "shortContext": "Skenario Uji & TKPA",
+        "description": "Menyusun skenario pengujian, memvalidasi fitur aplikasi terhadap spesifikasi, menjalankan pengujian fungsional, dan menyusun dokumentasi panduan pengguna (TKPA).",
+        "usageContext": "Magang PT Pertamina Hulu Rokan & Proyek Kuliah SkillHub",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "power-bi": {
+        "name": "Microsoft Power BI",
+        "applicationContext": "Visualisasi Dashboard Enterprise",
+        "shortContext": "Pengembangan Dashboard Operasional",
+        "description": "Mengembangkan dashboard operasional Power BI interaktif untuk memvisualisasikan ketersediaan material dan pemantauan kehadiran karyawan dengan filter fungsi, tim, dan tanggal.",
+        "usageContext": "PT Pertamina Hulu Rokan (IT Business Solutions Intern)",
+        "relatedTitle": "PT Pertamina Hulu Rokan",
+        "transparencyNote": ""
+      },
+      "looker-studio": {
+        "name": "Google Looker Studio",
+        "applicationContext": "Analitik Cloud BI",
+        "shortContext": "Dashboard Kinerja Penjualan",
+        "description": "Merancang dashboard kinerja penjualan interaktif yang terhubung ke data warehouse MySQL cloud untuk memantau pertumbuhan penjualan tahunan, diskon, dan volume pesanan.",
+        "usageContext": "Proyek Business Intelligence & Process Optimization",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "mysql-bi": {
+        "name": "MySQL",
+        "applicationContext": "Data Warehousing Relasional",
+        "shortContext": "Basis Data Aiven Cloud",
+        "description": "Mengonfigurasi basis data relasional berbasis cloud di Aiven Cloud, mengelola tabel relasional, serta menyusun kueri analitik terstruktur yang terhubung ke Looker Studio.",
+        "usageContext": "Proyek Business Intelligence & Platform Web SkillHub",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "excel": {
+        "name": "Microsoft Excel",
+        "applicationContext": "Pemodelan Spreadsheet Lanjutan",
+        "shortContext": "Matriks Asesmen & Analisis Data",
+        "description": "Menerapkan rumus lanjutan, struktur lookup, agregasi statistik, dan perhitungan skor tata kelola TI tabular yang dikembangkan untuk kerangka kerja asesmen akademik.",
+        "usageContext": "ADIGOV — Strategic Governance Assessment Tool",
+        "relatedTitle": "Alat Asesmen ADIGOV",
+        "transparencyNote": ""
+      },
+      "sql-querying": {
+        "name": "SQL (Menengah)",
+        "applicationContext": "Kueri & Agregasi Data",
+        "shortContext": "Join Relasional & Transformasi",
+        "description": "Menyusun kueri relasional tingkat menengah, multi-table join, agregasi terkelompok, dan penyaringan dataset untuk mendukung dashboard pelaporan.",
+        "usageContext": "Proyek Business Intelligence & Magang PT Pertamina Hulu Rokan",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "data-visualization": {
+        "name": "Visualisasi Data",
+        "applicationContext": "Perancangan KPI & Pelaporan",
+        "shortContext": "Grafik Business Intelligence",
+        "description": "Mengubah data multidimensi menjadi grafik eksekutif yang jelas, garis tren, peta perbandingan, dan dashboard pendukung keputusan yang aplikatif.",
+        "usageContext": "Proyek Kuliah Business Intelligence & Magang Perusahaan",
+        "relatedTitle": "BI & Process Optimization",
+        "transparencyNote": ""
+      },
+      "laravel": {
+        "name": "Laravel",
+        "applicationContext": "Framework MVC Full-Stack",
+        "shortContext": "Pengembangan Platform Belajar Web",
+        "description": "Mengembangkan modul platform berbasis web menggunakan arsitektur MVC Laravel, routing, controller, template Blade, dan relasi Eloquent ORM.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "Platform SkillHub",
+        "transparencyNote": ""
+      },
+      "php": {
+        "name": "PHP",
+        "applicationContext": "Rekayasa Web Backend",
+        "shortContext": "Pemrograman Berorientasi Objek",
+        "description": "Implementasi logika backend, pemrosesan data sisi server, autentikasi pengguna, dan aturan bisnis yang terintegrasi dalam ekosistem Laravel.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "Platform SkillHub",
+        "transparencyNote": ""
+      },
+      "mysql-dev": {
+        "name": "MySQL (Desain Basis Data)",
+        "applicationContext": "Rekayasa Basis Data Relasional",
+        "shortContext": "Migrasi Skema & Relasi",
+        "description": "Merancang skema basis data, migrasi, batasan primary/foreign key, serta seeder untuk mendukung data pembelajaran pengguna, kuis, dan kursus.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "Platform SkillHub",
+        "transparencyNote": ""
+      },
+      "laravel-dusk": {
+        "name": "Laravel Dusk",
+        "applicationContext": "Pengujian Browser & UI Otomatis",
+        "shortContext": "Otomatisasi Uji End-to-End",
+        "description": "Menulis skrip pengujian browser otomatis untuk memvalidasi perjalanan pengguna, interaksi dashboard, dan fungsionalitas modul kuis secara terprogram.",
+        "usageContext": "SkillHub — Web-Based Coding Learning Platform",
+        "relatedTitle": "Platform SkillHub",
+        "transparencyNote": ""
+      },
+      "github": {
+        "name": "GitHub",
+        "applicationContext": "Kontrol Versi & Kolaborasi",
+        "shortContext": "Manajemen Repositori Git",
+        "description": "Kontrol versi kolaboratif, pull request, pengelolaan branch, penyelesaian konflik merge, dan dokumentasi teknis kode.",
+        "usageContext": "Repositori Rekayasa Kolaboratif SkillHub",
+        "relatedTitle": "Platform SkillHub",
+        "transparencyNote": ""
+      },
+      "figma": {
+        "name": "Figma",
+        "applicationContext": "Prototipe UI High-Fidelity",
+        "shortContext": "Design Systems & Wireframe",
+        "description": "Membuat prototipe antarmuka pengguna high-fidelity interaktif, kumpulan komponen responsif, palet warna, serta alur navigasi pengguna terstruktur.",
+        "usageContext": "Proyek Kuliah iStock & Kelompok Studi ESD Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "miro": {
+        "name": "Miro",
+        "applicationContext": "Riset Pengguna & Diagram Alur",
+        "shortContext": "Pemetaan Perjalanan & Arsitektur",
+        "description": "Merancang wireframe low-fidelity, diagram arsitektur informasi, customer journey map, dan peta empati untuk mengurangi hambatan pengguna.",
+        "usageContext": "Proyek Kuliah iStock & Kelompok Studi ESD Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "bizagi": {
+        "name": "Bizagi Modeler",
+        "applicationContext": "Simulasi Proses BPMN 2.0",
+        "shortContext": "Pemodelan & Simulasi Alur Kerja",
+        "description": "Memodelkan alur kerja enterprise dan menjalankan simulasi kejadian diskret untuk mengukur waktu siklus, alokasi sumber daya, serta latensi serah terima operasional.",
+        "usageContext": "Proyek Kuliah iStock & Kelompok Studi SAG Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "wireframing": {
+        "name": "Wireframing & Prototyping",
+        "applicationContext": "Desain Interaksi & Kegunaan",
+        "shortContext": "Prototipe Low-to-High Fidelity",
+        "description": "Menerjemahkan kebutuhan pengguna menjadi tata letak konseptual low-fidelity hingga prototipe interaktif yang dapat diklik untuk mensimulasikan interaksi digital nyata.",
+        "usageContext": "Proyek Kuliah Terintegrasi iStock & ESD Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "user-journey": {
+        "name": "Pemetaan Perjalanan Pengguna",
+        "applicationContext": "Riset Desain Berpusat pada Pengguna",
+        "shortContext": "Pemetaan Titik Sentuh & Empati",
+        "description": "Memetakan titik sentuh emosional pengguna, ekspektasi, dan kendala operasional pada alur kerja pengadaan serta inventaris bertahap.",
+        "usageContext": "Proyek Kuliah Terintegrasi iStock & ESD Laboratory",
+        "relatedTitle": "Sistem iStock",
+        "transparencyNote": ""
+      },
+      "cobit": {
+        "name": "COBIT 2019",
+        "applicationContext": "Evaluasi Akademik & Asesmen PAM",
+        "shortContext": "Analisis Kapabilitas Proses",
+        "description": "Menerapkan Process Assessment Model (PAM) untuk mengevaluasi kapabilitas proses BAI11 (Manage Project) pada Transtrack dan memetakan faktor desain dalam ADIGOV.",
+        "usageContext": "Proyek Tugas Akhir ADIGOV & Proyek Kuliah Transtrack",
+        "relatedTitle": "Studi Kasus Transtrack",
+        "transparencyNote": "Pengetahuan kerangka kerja diterapkan dalam proyek akademik; tidak menunjukkan sertifikasi profesional resmi."
+      },
+      "itil": {
+        "name": "ITIL 4",
+        "applicationContext": "Pemetaan Kerangka Kerja Akademik",
+        "shortContext": "Penyelarasan Service Value System",
+        "description": "Memetakan prinsip manajemen layanan TI, perbaikan berkelanjutan, dan konsep rantai nilai layanan ke dalam indikator asesmen tata kelola ADIGOV.",
+        "usageContext": "Proyek Tugas Akhir ADIGOV (Domain GOVERN)",
+        "relatedTitle": "Alat Asesmen ADIGOV",
+        "transparencyNote": "Pengetahuan kerangka kerja diterapkan dalam proyek akademik; tidak menunjukkan sertifikasi profesional resmi."
+      },
+      "togaf": {
+        "name": "TOGAF (TOGAF 10 Standard)",
+        "applicationContext": "Tata Kelola Arsitektur & Pelatihan Dasar",
+        "shortContext": "Konsep Enterprise Architecture",
+        "description": "Mempelajari prinsip arsitektur enterprise, tahapan Architecture Development Method (ADM), dan strategi tata kelola melalui perkuliahan serta pelatihan dasar Udemy.",
+        "usageContext": "Proyek Tugas Akhir ADIGOV & Pelatihan Enterprise Architecture",
+        "relatedTitle": "Alat Asesmen ADIGOV",
+        "transparencyNote": "Pelatihan Enterprise Architecture Foundation diselesaikan melalui Udemy; kerangka kerja diterapkan pada proyek akademik."
+      },
+      "iso-iec-38500": {
+        "name": "ISO/IEC 38500",
+        "applicationContext": "Standar Tata Kelola TI Korporat",
+        "shortContext": "Evaluate, Direct & Monitor",
+        "description": "Memetakan prinsip tata kelola korporat (Evaluate, Direct, Monitor) ke dalam indikator asesmen untuk Strategic Alignment dan pengawasan Risk & Compliance.",
+        "usageContext": "Proyek Tugas Akhir ADIGOV (Domain GOVERN)",
+        "relatedTitle": "Alat Asesmen ADIGOV",
+        "transparencyNote": "Standar internasional dipelajari dan diterapkan pada alat evaluasi akademik; tidak menunjukkan sertifikasi resmi."
+      }
+    }
+  },
+  "capabilities": {
+    "ariaLabel": "Kompetensi profesional, riset, dan bahasa",
+    "skillsAria": "Etalase keahlian dan teknologi",
+    "skillsFilterAria": "Filter keahlian berdasarkan kategori bidang",
+    "skillsGridAria": "Kartu etalase keahlian dan teknologi",
+    "researchAria": "Riset akademik dan publikasi",
+    "languagesAria": "Bahasa dan komunikasi global",
+    "languagesCardAria": "Kefasihan multibahasa dan komunikasi",
+    "ruleNo": "07 / PROFIL PROFESIONAL",
+    "ruleCategory": "KOMPETENSI PROFESIONAL",
+    "heading": "KOMPETENSI <em>PROFESIONAL</em>",
+    "lead": "Rangkaian kompetensi multidisiplin yang mencakup analisis bisnis, analitik data, teknologi, riset, dan komunikasi.",
+    "subsections": {
+      "skills": "01 / KEAHLIAN & PERANGKAT",
+      "research": "02 / RISET & PUBLIKASI",
+      "languages": "03 / BAHASA & KOMUNIKASI"
+    },
+    "carousel": {
+      "prevAria": "Keahlian sebelumnya",
+      "nextAria": "Keahlian berikutnya",
+      "navAria": "Navigasi karusel keahlian"
+    }
+  },
+  "research": {
+    "ruleNo": "08 / KARYA ILMIAH AKADEMIK",
+    "ruleCategory": "RISET & PUBLIKASI",
+    "heading": "RISET & <em>PUBLIKASI</em>",
+    "lead": "Karya Ilmiah Akademik Peer-Reviewed",
+    "badgePub": "Publikasi Riset Konferensi",
+    "badgeStatus": "Diterima — Dalam Proses Publikasi",
+    "paperTitle": "Design and Development of a Strategic Governance Assessment Tool for an Integrated IT Governance",
+    "shortContext": "Makalah konferensi peer-reviewed independen mengenai kerangka asesmen tata kelola TI digital, keselarasan strategis, dan evaluasi kepatuhan (terpisah dari skripsi kelompok ADIGOV).",
+    "context": "Karya ilmiah akademik peer-reviewed independen yang meneliti kerangka asesmen tata kelola TI digital, keselarasan strategis, dan evaluasi kepatuhan. Penelitian mandiri ini terpisah secara tegas dari tugas akhir skripsi kelompok.",
+    "toggleBtn": "Lihat Ruang Lingkup Riset & Pilar Utama",
+    "pillars": [
+      {
+        "num": "01",
+        "title": "Keselarasan Strategis",
+        "desc": "Menyelaraskan sasaran digital organisasi dengan model kapabilitas TI untuk memastikan penyampaian nilai bisnis yang terukur."
+      },
+      {
+        "num": "02",
+        "title": "Realisasi Nilai Digital",
+        "desc": "Mengukur laba atas investasi teknologi dan mengevaluasi kematangan penyampaian layanan di seluruh unit operasional."
+      },
+      {
+        "num": "03",
+        "title": "Pengawasan Risiko & Kepatuhan",
+        "desc": "Menilai kendali tata kelola, protokol kepatuhan keamanan, dan keselarasan regulasi terhadap standar internasional."
+      },
+      {
+        "num": "04",
+        "title": "Sintesis Kerangka Kerja",
+        "desc": "Mengintegrasikan metrik evaluasi dari COBIT 2019 dan ISO/IEC 38500 ke dalam instrumen asesmen digital yang aplikatif."
+      }
+    ],
+    "tags": [
+      "Keselarasan Strategis",
+      "Realisasi Nilai Digital",
+      "Pengawasan Risiko & Kepatuhan",
+      "Kerangka Kerja Tata Kelola TI"
+    ],
+    "sidebarHeading": "METADATA PUBLIKASI",
+    "metaConference": "KONFERENSI",
+    "metaManuscript": "ID MANUSKRIP",
+    "metaAuthor": "PENULIS",
+    "metaStatus": "STATUS",
+    "statusVal": "Diterima — Dalam Proses",
+    "metaPeerReview": "PEER REVIEW",
+    "peerReviewVal": "Tinjauan Akademik Independen",
+    "citationLabel": "SITASI RESMI (PRA-PUBLIKASI):",
+    "copyBtn": "Salin Sitasi",
+    "copyAria": "Salin sitasi ke papan klip",
+    "copyFallback": "Tekan Ctrl+C untuk menyalin",
+    "copiedBtn": "✓ Sitasi Disalin!",
+    "clarificationNote": "Publikasi penelitian independen. Tidak berkaitan dengan proyek tugas akhir skripsi kelompok ADIGOV.",
+    "viewDetailsBtn": "LIHAT DETAIL RISET",
+    "scopeHeading": "RUANG LINGKUP RISET & PILAR UTAMA",
+    "closeBtn": "Tutup Detail",
+    "closeModalAria": "Tutup detail riset",
+    "verifiedRecord": "Makalah Konferensi Diterima",
+    "conferenceName": "INSIGHT 2026",
+    "conferenceLinkAria": "Situs resmi konferensi INSIGHT 2026 (buka di tab baru)",
+    "metaPublisher": "PENERBIT",
+    "publisherName": "Springer",
+    "publisherSeries": "Lecture Notes in Networks and Systems (LNNS)",
+    "publisherStatus": "Rencana Publikasi",
+    "metaIndexing": "PENGINDEKSAN",
+    "indexingName": "Scopus",
+    "indexingDetail": "Estimasi Terindeks",
+    "indexingStatus": "Menunggu Proses Indeks",
+    "manuscriptId": "INSIGHT 2026-182",
+    "authorName": "Azhara Rahma Effendi",
+    "sourceNote": "Publikasi riset konferensi independen. Terpisah secara tegas dari proyek tugas akhir skripsi kelompok ADIGOV."
+  },
+  "languages": {
+    "ruleNo": "09 / KEMAMPUAN GLOBAL",
+    "ruleCategory": "BAHASA & KOMUNIKASI",
+    "heading": "BAHASA & <em>KOMUNIKASI</em>",
+    "lead": "Kefasihan Multibahasa & Kemahiran Kerja Profesional",
+    "appliedContext": "KONTEKS TERAPAN:",
+    "indonesian": {
+      "name": "Bahasa Indonesia",
+      "nativeName": "Bahasa Indonesia",
+      "levelBadge": "Penutur Asli / Fasih",
+      "flagAlt": "Bendera Indonesia",
+      "desc": "Kefasihan penutur asli; bahasa utama dalam perkuliahan akademik, korespondensi profesional, dokumentasi resmi, dan pelaporan teknis.",
+      "chips": [
+        "Riset Akademik & Skripsi",
+        "Pelaporan Eksekutif",
+        "Presentasi Pemangku Kepentingan"
+      ]
+    },
+    "english": {
+      "name": "Bahasa Inggris",
+      "nativeName": "Kemahiran Kerja Profesional",
+      "levelBadge": "Kemahiran Kerja",
+      "flagAlt": "Bendera Britania Raya",
+      "desc": "Kemahiran kerja profesional; membaca dan menganalisis kerangka tata kelola TI internasional (COBIT, ITIL, TOGAF), menyusun dokumentasi teknis, dan komunikasi lintas fungsi.",
+      "chips": [
+        "Kerangka Tata Kelola TI",
+        "Dokumentasi Teknis",
+        "Kolaborasi Lintas Fungsi"
+      ]
+    }
+  },
+  "contact": {
+    "by": "OLEH AZHARA RAHMA EFFENDI",
+    "tagline": "MARI BEKERJA SAMA",
+    "scriptTitle": "Terima Kasih",
+    "subtext": "MARI UBAH IDE MENJADI SESUATU YANG BERMAKNA.",
+    "generalCvBtn": "CV UMUM ↓",
+    "baCvBtn": "CV BUSINESS ANALYST ↓",
+    "ruleNo": "08 / HUBUNGI SAYA",
+    "ruleCategory": "KONTAK & TERHUBUNG",
+    "heading": "MARI <em>TERHUBUNG</em>",
+    "intro": "Saya terbuka untuk peluang sebagai IT Business Analyst, IT GRC, Technology Consulting, dan peran terkait lainnya, serta kolaborasi profesional yang bermakna.",
+    "channelsAria": "Kontak langsung dan profil profesional",
+    "channels": {
+      "emailLabel": "EMAIL",
+      "emailValue": "azhararhm.e13@gmail.com",
+      "emailAria": "Kirim email ke azhararhm.e13@gmail.com",
+      "linkedinLabel": "LINKEDIN",
+      "linkedinValue": "linkedin.com/in/azhararhma",
+      "linkedinAria": "Kunjungi profil LinkedIn Azhara Rahma Effendi (buka di tab baru)",
+      "instagramLabel": "INSTAGRAM",
+      "instagramValue": "@azhararhma",
+      "instagramAria": "Kunjungi profil Instagram Azhara Rahma Effendi @azhararhma (buka di tab baru)",
+      "phoneLabel": "TELEPON / WHATSAPP",
+      "phoneValue": "+62 823-7295-0627",
+      "whatsappAria": "Buka obrolan WhatsApp dengan Azhara Rahma Effendi di +62 823-7295-0627 (buka di tab baru)",
+      "whatsappBtn": "WhatsApp ↗",
+      "callBtn": "Telepon",
+      "callBtnAria": "Hubungi +62 823-7295-0627 secara langsung",
+      "addressLabel": "ALAMAT DOMISILI",
+      "addressValue": "Jl. Dr. Ciptomangunkusumo No.75,<br>Sumur Batu, Kec. Tlk. Betung Utara,<br>Kota Bandar Lampung, Lampung 35228",
+      "mapsBtn": "Lihat di Peta ↗",
+      "mapsAria": "Lihat alamat domisili di Google Maps (buka di tab baru)"
+    },
+    "docs": {
+      "heading": "DOKUMEN PROFESIONAL",
+      "subtitle": "Telusuri daftar riwayat hidup saya langsung di browser Anda.",
+      "badgePdf": "PRATINJAU PDF",
+      "cvTitle": "CV — AZHARA RAHMA EFFENDI",
+      "cvDesc": "Telusuri latar belakang profesional, pengalaman business analysis, keahlian teknis, proyek akademik, dan keterlibatan organisasi saya.",
+      "cvAria": "Pratinjau CV — Azhara Rahma Effendi PDF di tab browser baru",
+      "previewBtn": "PRATINJAU CV"
+    },
+    "backToTopAria": "Kembali ke bagian atas portofolio",
+    "backToTop": "KEMBALI KE ATAS ↑",
+    "copyright": "© <span id=\"year\">2026</span>. Dirancang &amp; Dikembangkan oleh <strong class=\"contact-copyright-author\">Azhara Rahma Effendi</strong>"
+  },
+  "lightbox": {
+    "closeAria": "Tutup pratinjau gambar",
+    "prevAria": "Foto magang sebelumnya",
+    "nextAria": "Foto magang berikutnya",
+    "defaultAlt": "Pratinjau gambar"
+  }
+}

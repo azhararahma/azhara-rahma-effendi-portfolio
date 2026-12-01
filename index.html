@@ -1,0 +1,1702 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b60000">
+  <meta name="description" content="The portfolio of Azhara Rahma Effendi — Information Systems graduate focused on IT governance, business analysis, BI, software engineering and digital experiences.">
+  <title>Azhara Rahma Effendi — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Italianno&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9.123">
+  <script defer src="script.js?v=9.111"></script>
+</head>
+<body>
+  <a class="skip-link" href="#about" data-i18n="nav.skipToContent">Skip to content</a>
+  <header class="site-header" id="topbar">
+    <a class="brand" href="#home" aria-label="Go to home" data-i18n-aria="nav.brandAria">AR</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation" data-i18n-aria="nav.menuToggleAria"><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation" data-i18n-aria="nav.mainNavAria">
+      <a href="#home" class="nav-link" data-i18n="nav.home">Home</a><a href="#about" class="nav-link" data-i18n="nav.about">About</a><a href="#education" class="nav-link" data-i18n="nav.education">Education</a><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a><a href="#organizations" class="nav-link" data-i18n="nav.organizations">Organizations</a>
+      <div class="nav-dropdown-wrap" id="nav-more-wrap">
+        <button type="button" class="nav-more-btn" id="nav-more-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-dropdown">
+          <span data-i18n="nav.more">More</span>
+          <svg class="nav-more-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="nav-more-dropdown" id="nav-more-dropdown" role="menu" aria-label="More navigation links" data-i18n-aria="nav.moreMenuAria" hidden>
+          <a href="#professional-capabilities" class="nav-dropdown-item" role="menuitem" data-i18n="nav.capabilities">Professional Capabilities</a>
+          <a href="#contact" class="nav-dropdown-item" role="menuitem" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <!-- Premium Bilingual Language Switcher (Phase 8H) -->
+      <div class="lang-switcher" id="lang-switcher">
+        <button type="button" class="lang-switcher-btn" id="lang-switcher-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language (Current: English)">
+          <img src="assets/images/flags/eng-flag.png" alt="" class="lang-flag-current" id="lang-flag-current" width="18" height="12">
+          <span class="lang-code-current" id="lang-code-current">EN</span>
+          <svg class="lang-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul class="lang-dropdown" id="lang-dropdown" role="listbox" aria-label="Available languages" data-i18n-aria="nav.langMenuAria" hidden>
+          <li role="option" class="lang-option is-selected" data-lang="en" id="lang-opt-en" aria-selected="true" tabindex="0">
+            <img src="assets/images/flags/eng-flag.png" alt="English flag" class="lang-flag" width="18" height="12">
+            <span class="lang-label">English</span>
+            <span class="lang-check" aria-hidden="true">✓</span>
+          </li>
+          <li role="option" class="lang-option" data-lang="id" id="lang-opt-id" aria-selected="false" tabindex="0">
+            <img src="assets/images/flags/ind-flag.png" alt="Indonesian flag" class="lang-flag" width="18" height="12">
+            <span class="lang-label">Bahasa Indonesia</span>
+            <span class="lang-check" aria-hidden="true">✓</span>
+          </li>
+        </ul>
+      </div>
+      <a class="header-resume" href="cv/CV_Azhara_Rahma_Effendi.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV — Azhara Rahma Effendi PDF in a new tab" data-i18n-aria="nav.viewCvAria"><span data-i18n="nav.viewCv">View CV</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero section-red" id="home" aria-label="Portfolio home" data-i18n-aria="hero.ariaLabel">
+      <!-- Subtle Connected Particle Background (Phase 9A) -->
+      <canvas id="home-particles" class="home-particles-canvas" aria-hidden="true"></canvas>
+      <!-- Top Framing (Page 1 reference: top-left year/edition, top-right specialization) -->
+      <div class="hero-top-bar">
+        <span class="hero-meta-item hero-year" data-i18n="hero.yearLabel">Portfolio 2026</span>
+        <span class="hero-meta-item hero-role" data-i18n="hero.roleLabel">Information Systems Graduate</span>
+      </div>
+
+      <!-- Center Stage: Oversized cursive script behind central portrait image -->
+      <div class="hero-stage">
+        <div class="hero-script-wrap" aria-hidden="true">
+          <span class="hero-script" data-i18n="hero.scriptTitle">Portfolio</span>
+        </div>
+
+        <div class="hero-portrait-container" id="hero-portrait-container">
+          <!-- Actual portrait: Transparent PNG overlapping cursive typography -->
+          <img 
+            id="hero-portrait-img" 
+            class="hero-portrait-img" 
+            src="assets/images/profile/azhara-hero.png" 
+            alt="Azhara Rahma Effendi — Information Systems Graduate, Telkom University"
+            data-i18n-alt="hero.portraitAlt"
+            loading="eager"
+            decoding="async"
+            width="3375"
+            height="4219"
+          >
+        </div>
+      </div>
+
+      <!-- Bottom Framing (Page 1 reference: bottom-left full name in editorial typography, bottom-right contact & explore) -->
+      <div class="hero-bottom-bar">
+        <div class="hero-name-block">
+          <p class="hero-name">Azhara Rahma Effendi</p>
+        </div>
+        <div class="hero-action-block">
+          <a class="hero-contact-badge" href="#contact" aria-label="Scroll to Contact section" data-i18n-aria="hero.contactAria">
+            <span data-i18n="hero.contactButton">Contact Me</span>
+            <span class="hero-contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="hero-scroll-btn" href="#about" aria-label="Scroll to About section" data-i18n-aria="hero.exploreAria">
+            <span data-i18n="hero.exploreButton">Explore</span>
+            <span class="hero-scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="about split-section" id="about" aria-label="About Azhara Rahma Effendi" data-i18n-aria="about.ariaLabel">
+      <div class="split-visual about-visual">
+        <div class="grid-texture" aria-hidden="true"></div>
+
+        <!-- Stage Container for Portrait and Floating Badges (Phase 9B.1) -->
+        <div class="about-portrait-stage">
+          <!-- Inner Clipped Photo Frame -->
+          <div class="about-photo-frame">
+            <img 
+              src="assets/images/profile/azhara-about.png" 
+              alt="Azhara Rahma Effendi holding academic achievement award at Telkom University" 
+              data-i18n-alt="about.portraitAlt"
+              class="about-photo-img"
+              loading="lazy"
+              decoding="async"
+              width="3375"
+              height="4219"
+            >
+          </div>
+
+          <!-- Floating Information Badges (Phase 9L.1 Four-Corner Layout) -->
+          <div class="about-badges-wrap">
+            <!-- Badge 1: Career Interest — IT Business Analyst (Top-Left) -->
+            <div class="about-badge badge-career" aria-label="Career Interest: IT Business Analyst" data-i18n-aria="about.quickFacts.careerAria">
+              <div class="badge-icon-wrap" aria-hidden="true">
+                <svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="8" height="8" rx="2"/>
+                  <path d="M7 11v4a2 2 0 0 0 2 2h4"/>
+                  <rect x="13" y="13" width="8" height="8" rx="2"/>
+                </svg>
+              </div>
+              <div class="badge-content">
+                <span class="badge-value" data-i18n="about.quickFacts.careerValue">IT Business Analyst</span>
+                <span class="badge-label" data-i18n="about.quickFacts.careerLabel">CAREER INTEREST</span>
+              </div>
+            </div>
+
+            <!-- Badge 2: GPA (Top-Right) -->
+            <div class="about-badge badge-gpa" aria-label="GPA: 3.51 out of 4.00" data-i18n-aria="about.quickFacts.gpaAria">
+              <div class="badge-icon-wrap" aria-hidden="true">
+                <svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+              </div>
+              <div class="badge-content">
+                <span class="badge-value" data-i18n="about.quickFacts.gpaValue">3.51 / 4.00</span>
+                <span class="badge-label" data-i18n="about.quickFacts.gpaLabel">GPA</span>
+              </div>
+            </div>
+
+            <!-- Badge 3: Academic Projects (Bottom-Left) -->
+            <div class="about-badge badge-projects" aria-label="Academic Projects: 05 Completed" data-i18n-aria="about.quickFacts.projectsAria">
+              <div class="badge-icon-wrap" aria-hidden="true">
+                <svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </div>
+              <div class="badge-content">
+                <span class="badge-value" data-i18n="about.quickFacts.projectsValue">05</span>
+                <span class="badge-label" data-i18n="about.quickFacts.projectsLabel">ACADEMIC PROJECTS</span>
+              </div>
+            </div>
+
+            <!-- Badge 4: Graduation (Bottom-Right) -->
+            <div class="about-badge badge-grad" aria-label="Graduation: Class of 2026" data-i18n-aria="about.quickFacts.gradAria">
+              <div class="badge-icon-wrap" aria-hidden="true">
+                <svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div class="badge-content">
+                <span class="badge-value" data-i18n="about.quickFacts.gradValue">Class of 2026</span>
+                <span class="badge-label" data-i18n="about.quickFacts.gradLabel">GRADUATION</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="decor-dots" aria-hidden="true">● ● ●</div>
+        <span class="visual-caption" data-i18n="about.visualCaption">A MULTIDISCIPLINARY PERSPECTIVE</span>
+      </div>
+      <div class="split-copy">
+        <p class="eyebrow" data-i18n="about.eyebrow">01 / INTRODUCTION</p>
+        <h2 class="display-heading" data-i18n="about.title">ABOUT <em>ME</em></h2>
+
+        <!-- Introduction Greeting (Phase 9B & 9L) -->
+        <div class="about-greeting" id="about-greeting" data-i18n="about.greeting">Hi! I'm Azhara 👋🏻</div>
+
+        <!-- Rotating Typing Animation (Phase 9B, 9B.1 & 9L) -->
+        <div class="about-typing-wrapper" aria-label="Professional focus areas" data-i18n-aria="about.typingAria">
+          <span class="sr-only" id="about-typing-sr">I'm an Aspiring IT Business Analyst · I'm an Information Systems Graduate · I'm an IT Governance Enthusiast · I'm Interested in IT Risk &amp; Compliance · I'm Passionate About Digital Transformation</span>
+          <div class="about-typing-line" aria-hidden="true">
+            <span class="about-typing-text" id="about-typing-text">I'm an Aspiring IT Business Analyst</span><span class="about-typing-cursor" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <p class="lead" data-i18n="about.lead">Connecting <span>business thinking</span>, technology, and thoughtful design.</p>
+        <p data-i18n="about.bioParagraph1">I'm Azhara Rahma Effendi, an Information Systems graduate from Telkom University with a strong interest in IT Business Analysis, business process improvement, and IT Governance, Risk &amp; Compliance (IT GRC). I enjoy connecting business needs with technology through requirements analysis, process modeling, and structured problem-solving.</p>
+        <p data-i18n="about.bioParagraph2">During my internship at PT Pertamina Hulu Rokan, I contributed to Power BI dashboard development and E-Tax user documentation. Through academic and organizational projects, I have also explored IT governance assessments, risk and compliance concepts, business intelligence, software development, and user-centered design.</p>
+        <a class="text-link" href="#projects">
+          <span data-i18n="about.exploreLink">Explore selected work</span>
+          <span class="cta-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+    <section class="education section-red" id="education" aria-label="Education and credentials" data-i18n-aria="education.ariaLabel">
+      <div class="edu-container">
+        <!-- Section Rule Header (Editorial Segmented Rule) -->
+        <div class="section-rule edu-rule">
+          <span data-i18n="education.ruleNo">02 / LEARNING JOURNEY</span>
+          <span data-i18n="education.ruleCategory">EDUCATION &amp; CREDENTIALS</span>
+        </div>
+
+        <!-- Upper Row: Education Heading with Graduation Cap to the Left (Desktop/Tablet) -->
+        <div class="edu-header-row">
+          <div class="edu-title-lockup">
+            <div class="edu-cap-header-stage" aria-hidden="true">
+              <!-- Atmospheric Glow and Orbits -->
+              <div class="academic-orbit orbit-a"></div>
+              <div class="academic-orbit orbit-b"></div>
+              <div class="academic-glow"></div>
+
+              <!-- High-Fidelity 3D Graduation Mortarboard SVG -->
+              <svg class="graduation-cap-svg" viewBox="0 0 540 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="capFloorShadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#3d0003" stop-opacity="0.8" />
+                    <stop offset="60%" stop-color="#700006" stop-opacity="0.35" />
+                    <stop offset="100%" stop-color="#be0005" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="capSkullGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#2a2728" />
+                    <stop offset="40%" stop-color="#181516" />
+                    <stop offset="85%" stop-color="#0a0809" />
+                    <stop offset="100%" stop-color="#040303" />
+                  </linearGradient>
+                  <linearGradient id="capTopGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+                    <stop offset="0%" stop-color="#3d3738" />
+                    <stop offset="35%" stop-color="#221e1f" />
+                    <stop offset="70%" stop-color="#151213" />
+                    <stop offset="100%" stop-color="#0b090a" />
+                  </linearGradient>
+                  <linearGradient id="capRimHighlight" x1="0%" y1="50%" x2="100%" y2="50%">
+                    <stop offset="0%" stop-color="rgba(255,255,255,0.4)" />
+                    <stop offset="50%" stop-color="rgba(255,255,255,0.12)" />
+                    <stop offset="100%" stop-color="rgba(255,255,255,0.3)" />
+                  </linearGradient>
+                  <linearGradient id="tasselGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#ff473a" />
+                    <stop offset="40%" stop-color="#e61c16" />
+                    <stop offset="100%" stop-color="#990400" />
+                  </linearGradient>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffd56b" />
+                    <stop offset="50%" stop-color="#f5a623" />
+                    <stop offset="b06c00" stop-color="#b06c00" />
+                  </linearGradient>
+                </defs>
+
+                <ellipse cx="270" cy="395" rx="210" ry="45" fill="url(#capFloorShadow)" />
+                <path d="M 175,230 Q 270,275 365,230 L 365,305 Q 270,365 175,305 Z" fill="url(#capSkullGrad)" />
+                <path d="M 175,305 Q 270,365 365,305 L 365,315 Q 270,375 175,315 Z" fill="#040303" opacity="0.6" />
+                <polygon points="270,105 505,195 270,265 35,195" fill="url(#capTopGrad)" stroke="url(#capRimHighlight)" stroke-width="1.8" />
+                <polygon points="35,195 270,265 270,276 35,206" fill="#141112" />
+                <polygon points="270,265 505,195 505,206 270,276" fill="#0c0a0b" />
+                <ellipse cx="270" cy="188" rx="10" ry="6" fill="url(#goldGrad)" />
+                <path d="M 270,188 Q 230,205 180,225" stroke="url(#tasselGrad)" stroke-width="4.5" stroke-linecap="round" fill="none" />
+                <ellipse cx="180" cy="225" rx="5" ry="7" fill="url(#goldGrad)" transform="rotate(-15 180 225)" />
+                <path d="M 178,230 C 172,275 168,335 166,395 C 174,398 184,398 192,395 C 190,335 186,275 182,230 Z" fill="url(#tasselGrad)" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.4))" />
+                <path d="M 179,235 C 175,280 172,335 171,390" stroke="#ff7a6e" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.75" />
+              </svg>
+
+              <!-- Refined Typographic Academic Badge -->
+              <div class="academic-tag">
+                <span data-i18n="education.academicTag">LEARN · BUILD · IMPROVE</span>
+              </div>
+            </div>
+
+            <div class="edu-header-titles">
+              <h2 class="display-heading edu-heading" data-i18n="education.title">EDUCATION</h2>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Two-Column Academic Composition (University Card + Campus Photo Card) -->
+        <div class="edu-academic-row">
+          <!-- Left Column: Telkom University Information Card -->
+          <div class="edu-degree-card">
+            <!-- 1. Academic Period Badge (Upper-Left, above logos) -->
+            <div class="edu-period-badge">
+              <span class="edu-dot-indicator" aria-hidden="true"></span>
+              <time datetime="2022-08/2026-08" data-i18n="education.degree.period">AUG 2022 — AUG 2026</time>
+            </div>
+
+            <!-- 2. Equal-Sized Logo Containers (Side by Side) -->
+            <div class="edu-logos-row" aria-label="Official University and Faculty Logos" data-i18n-aria="education.logosAria">
+              <div class="edu-logo-badge">
+                <img 
+                  src="assets/images/education/telkom-university-logo.png" 
+                  alt="Telkom University Official Logo" 
+                  class="edu-logo-img edu-logo-img--uni" 
+                  loading="lazy" 
+                  decoding="async"
+                >
+              </div>
+              <div class="edu-logo-badge">
+                <img 
+                  src="assets/images/education/telkom-faculty-logo.png" 
+                  alt="Faculty of Industrial Engineering — Telkom University" 
+                  class="edu-logo-img edu-logo-img--faculty" 
+                  loading="lazy" 
+                  decoding="async"
+                >
+              </div>
+            </div>
+
+            <!-- University & Program Details + Short Academic Description -->
+            <div class="edu-degree-body">
+              <h3 class="edu-institution" data-i18n="education.degree.institution">Telkom University</h3>
+              <p class="edu-degree" data-i18n="education.degree.major">Bachelor of Information Systems</p>
+              <p class="edu-academic-desc" data-i18n="education.academicDesc">My studies in Information Systems provided a foundation in bridging technology and business, where I learned to develop enterprise software, analyze big data for strategic decision-making, and design efficient business processes to optimize organizational performance, with a specialization in System Architecture and Governance (SAG).</p>
+            </div>
+
+            <!-- Academic Metadata: Location and GPA in compact two-column layout -->
+            <div class="edu-meta-grid">
+              <div class="edu-meta-cell">
+                <span class="edu-meta-label" data-i18n="education.locationLabel">LOCATION</span>
+                <strong class="edu-meta-val" data-i18n="education.degree.location">Bandung, Indonesia</strong>
+              </div>
+              <div class="edu-meta-cell">
+                <span class="edu-meta-label" data-i18n="education.gpaLabel">GPA</span>
+                <strong class="edu-meta-val edu-meta-val--gpa"><span>3.51 <span class="edu-gpa-scale">/ 4.00</span></span> <span class="edu-gpa-honor">(Cumlaude)</span></strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Campus Photograph Card -->
+          <figure 
+            class="edu-campus-card lightbox-trigger" 
+            tabindex="0" 
+            role="button" 
+            data-lightbox="assets/images/education/telkom-university-campus.png" 
+            data-caption="Telkom University Landmark Tower (TULT) — Bandung, West Java, Indonesia" 
+            data-i18n-caption="education.campusCaption"
+            aria-label="View Telkom University Campus photograph in full size"
+            data-i18n-aria="education.campusAria"
+          >
+            <div class="edu-campus-frame">
+              <img 
+                src="assets/images/education/telkom-university-campus.png" 
+                alt="Telkom University Landmark Tower (TULT), Bandung" 
+                class="edu-campus-img" 
+                loading="lazy" 
+                decoding="async"
+              >
+              <div class="edu-campus-overlay" aria-hidden="true">
+                <span class="edu-zoom-pill" data-i18n="education.viewCampusPill">View Campus ↗</span>
+              </div>
+            </div>
+            <figcaption class="edu-campus-caption">
+              <strong class="edu-campus-title" data-i18n="education.campusTitle">Telkom University Landmark Tower (TULT)</strong>
+              <span class="edu-campus-sub" data-i18n="education.campusSub">Bandung, West Java, Indonesia</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Lower Education Two-Column Dual Square Card Slider Layout: Left = Academic Milestones (50%), Right = Certifications & Credentials (50%) -->
+        <div class="edu-lower-grid">
+          <!-- Left Column: Academic Milestones Square 1:1 Photo Slider (3 Slides) -->
+          <div class="edu-milestones-section">
+            <div class="edu-section-subhead">
+              <div class="edu-subhead-text">
+                <span class="edu-subhead-kicker" data-i18n="education.milestonesKicker">ACADEMIC MILESTONES</span>
+                <h3 class="edu-subhead-title" data-i18n="education.milestonesTitle">Campus Journey &amp; Milestones</h3>
+              </div>
+              <span class="edu-subhead-hint" data-i18n="education.milestonesHint">CLICK TO ENLARGE ↗</span>
+            </div>
+
+            <div
+              class="edu-milestone-gallery edu-square-card"
+              id="edu-milestone-gallery"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Academic milestones photo gallery"
+              data-i18n-aria="education.gallery.ariaLabel"
+            >
+              <div class="edu-milestone-viewport" id="edu-milestone-viewport">
+                <div class="edu-milestone-track" id="edu-milestone-track">
+                  <div class="edu-milestone-slide is-active" data-milestone-slide="0">
+                    <div
+                      class="edu-milestone-stage lightbox-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-lightbox="assets/images/education/seminar-proposal.png"
+                      data-caption="Thesis Proposal Seminar — Presenting my undergraduate thesis proposal, Telkom University"
+                      data-alt="Azhara Rahma Effendi — Thesis Proposal Seminar"
+                      aria-label="View Thesis Proposal Seminar photograph in full size"
+                    >
+                      <div class="edu-milestone-frame">
+                        <img
+                          src="assets/images/education/seminar-proposal.png"
+                          alt="Azhara Rahma Effendi — Thesis Proposal Seminar"
+                          class="edu-milestone-img"
+                          decoding="async"
+                        >
+                        <div class="edu-milestone-overlay" aria-hidden="true">
+                          <span class="edu-zoom-pill" data-i18n="education.viewPhotoPill">View Photo ↗</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="edu-milestone-caption">
+                      <span class="edu-milestone-tag">MILESTONE 01</span>
+                      <time class="edu-milestone-date" datetime="2026-01-14">January 14, 2026</time>
+                      <h4 class="edu-milestone-name">Thesis Proposal Seminar</h4>
+                      <p class="edu-milestone-sub">Presenting my undergraduate thesis proposal.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="edu-milestone-controls"
+                role="group"
+                aria-label="Academic milestones gallery navigation"
+                data-i18n-aria="education.gallery.controlsAria"
+              >
+                <button
+                  type="button"
+                  class="edu-milestone-nav-btn"
+                  id="edu-milestone-prev"
+                  aria-label="Previous milestone photograph"
+                  data-i18n-aria="education.gallery.prevAria"
+                >
+                  <span aria-hidden="true">&#8249;</span>
+                </button>
+
+                <div class="edu-milestone-indicators">
+                  <div
+                    class="edu-milestone-dots"
+                    role="group"
+                    aria-label="Select academic milestone"
+                    data-i18n-aria="education.gallery.dotsAria"
+                  >
+                    <button
+                      type="button"
+                      class="edu-milestone-dot is-active"
+                      data-milestone-index="0"
+                      aria-current="true"
+                      aria-label="Go to milestone 1: Thesis Proposal Seminar"
+                    ></button>
+                    <button
+                      type="button"
+                      class="edu-milestone-dot"
+                      data-milestone-index="1"
+                      aria-current="false"
+                      aria-label="Go to milestone 2: Final Thesis Defense"
+                    ></button>
+                    <button
+                      type="button"
+                      class="edu-milestone-dot"
+                      data-milestone-index="2"
+                      aria-current="false"
+                      aria-label="Go to milestone 3: Graduation Day"
+                    ></button>
+                  </div>
+                  <span class="edu-milestone-counter" id="edu-milestone-counter" aria-hidden="true">01 / 03</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="edu-milestone-nav-btn"
+                  id="edu-milestone-next"
+                  aria-label="Next milestone photograph"
+                  data-i18n-aria="education.gallery.nextAria"
+                >
+                  <span aria-hidden="true">&#8250;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications & Credentials Square 1:1 Certificate Slider (2 Slides) -->
+          <div class="edu-cert-section">
+            <div class="edu-section-subhead">
+              <div class="edu-subhead-text">
+                <span class="edu-subhead-kicker" data-i18n="education.certificationsHeading">CERTIFICATIONS &amp; CREDENTIALS</span>
+                <h3 class="edu-subhead-title" data-i18n="education.certificationsSub">Verified Professional Credentials</h3>
+              </div>
+              <span class="edu-subhead-hint" data-i18n="education.certificationsHint">CLICK TO PREVIEW ↗</span>
+            </div>
+
+            <div
+              class="edu-cert-gallery edu-square-card"
+              id="edu-cert-gallery"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Certifications and credentials gallery"
+              data-i18n-aria="education.certGallery.ariaLabel"
+            >
+              <div
+                class="edu-cert-stage lightbox-trigger"
+                id="edu-cert-stage"
+                tabindex="0"
+                role="button"
+                data-lightbox="assets/images/certifications/togaf-certificate.png"
+                data-caption="Enterprise Architecture Foundation with TOGAF 10 Standard — Verified Certificate issued by Udemy (Completed May 2025)"
+                data-alt="Enterprise Architecture Foundation with TOGAF 10 Standard Preview"
+                aria-label="View TOGAF 10 Certificate in full size"
+              >
+                <div class="edu-cert-frame">
+                  <img
+                    id="edu-cert-img"
+                    src="assets/images/certifications/togaf-certificate.png"
+                    alt="Enterprise Architecture Foundation with TOGAF 10 Standard Preview"
+                    class="edu-cert-img"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="edu-milestone-overlay" aria-hidden="true">
+                    <span class="edu-zoom-pill" data-i18n="education.viewCertPill">View Cert ↗</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="edu-cert-caption" id="edu-cert-caption" aria-live="polite">
+                <div class="cert-header">
+                  <span class="cert-badge" id="edu-cert-badge">ARCHITECTURE &amp; GOVERNANCE</span>
+                  <span class="cert-date" id="edu-cert-date">MAY 2025</span>
+                </div>
+                <h4 class="edu-cert-title" id="edu-cert-title">Enterprise Architecture Foundation with TOGAF 10 Standard</h4>
+                <p class="edu-cert-issuer" id="edu-cert-issuer">Udemy · Instructors: Dr. Christopher Schulz, Tobias Smuda</p>
+                <div
+                  class="cert-focus-list"
+                  id="edu-cert-focus-list"
+                  aria-label="Core focus areas"
+                  data-i18n-aria="education.certFocusAria"
+                >
+                  <span class="cert-focus-pill">Enterprise Architecture</span>
+                  <span class="cert-focus-pill">TOGAF 10</span>
+                  <span class="cert-focus-pill">Architecture Governance</span>
+                  <span class="cert-focus-pill">IT Strategy</span>
+                </div>
+              </div>
+
+              <div
+                class="edu-milestone-controls"
+                role="group"
+                aria-label="Certifications gallery navigation"
+                data-i18n-aria="education.certGallery.controlsAria"
+              >
+                <button
+                  type="button"
+                  class="edu-milestone-nav-btn"
+                  id="edu-cert-prev"
+                  aria-label="Previous certification"
+                  data-i18n-aria="education.certGallery.prevAria"
+                >
+                  <span aria-hidden="true">&#8249;</span>
+                </button>
+
+                <div class="edu-milestone-indicators">
+                  <div
+                    class="edu-milestone-dots"
+                    role="group"
+                    aria-label="Select certification"
+                    data-i18n-aria="education.certGallery.dotsAria"
+                  >
+                    <button
+                      type="button"
+                      class="edu-milestone-dot edu-cert-dot is-active"
+                      data-cert-index="0"
+                      aria-current="true"
+                      aria-label="Go to certification 1: Enterprise Architecture Foundation with TOGAF 10 Standard"
+                    ></button>
+                    <button
+                      type="button"
+                      class="edu-milestone-dot edu-cert-dot"
+                      data-cert-index="1"
+                      aria-current="false"
+                      aria-label="Go to certification 2: Google IT Support Professional Certificate"
+                    ></button>
+                  </div>
+                  <span class="edu-milestone-counter" id="edu-cert-counter" aria-hidden="true">01 / 02</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="edu-milestone-nav-btn"
+                  id="edu-cert-next"
+                  aria-label="Next certification"
+                  data-i18n-aria="education.certGallery.nextAria"
+                >
+                  <span aria-hidden="true">&#8250;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Reference Motif: Three White Dots -->
+        <div class="edu-decor-dots" aria-hidden="true">● ● ●</div>
+      </div>
+    </section>
+    <section class="experience experience-redesign" id="experience" aria-label="Work experience" data-i18n-aria="experience.ariaLabel">
+      <div class="exp-editorial-container">
+        <!-- Left Column: Experience Information & Interactive Tabs (55%) -->
+        <div class="exp-left-col">
+          <div class="exp-head-block">
+            <div class="section-rule ink exp-rule">
+              <span data-i18n="experience.ruleNo">03 / PROFESSIONAL JOURNEY</span>
+              <span data-i18n="experience.ruleCategory">ENTERPRISE SOLUTIONS &amp; BI</span>
+            </div>
+
+            <h2 class="display-heading exp-heading" data-i18n="experience.heading">
+              WORK <em>EXPERIENCE</em>
+            </h2>
+          </div>
+
+          <!-- Position, Company & Overview Card -->
+          <div class="exp-role-card">
+            <div class="exp-meta-badge">
+              <span class="exp-pulse" aria-hidden="true"></span>
+              <time datetime="2025-06/2025-08" data-i18n="experience.period">JUNE 2025 — AUGUST 2025</time>
+            </div>
+            <h3 class="experience-role" data-i18n="experience.role">IT Business Solutions Intern</h3>
+            <p class="experience-company-title" data-i18n="experience.company">PT Pertamina Hulu Rokan</p>
+            <p class="exp-lead-overview" data-i18n="experience.lead">
+              Contributed to enterprise business solutions through operational Power BI dashboard development, enterprise reporting support, and technical documentation for internal applications.
+            </p>
+          </div>
+
+          <!-- Interactive Experience Tabs -->
+          <div class="exp-tabs-widget">
+            <div class="exp-tab-nav" role="tablist" aria-label="Work experience details" data-i18n-aria="experience.tabsAria">
+              <button 
+                type="button" 
+                role="tab" 
+                id="tab-btn-responsibilities" 
+                class="exp-tab-btn is-active" 
+                aria-selected="true" 
+                aria-controls="tab-panel-responsibilities"
+              >
+                <span class="tab-num">01</span>
+                <span class="tab-label" data-i18n="experience.tabs.responsibilities">RESPONSIBILITIES</span>
+              </button>
+
+              <button 
+                type="button" 
+                role="tab" 
+                id="tab-btn-tools" 
+                class="exp-tab-btn" 
+                aria-selected="false" 
+                aria-controls="tab-panel-tools" 
+                tabindex="-1"
+              >
+                <span class="tab-num">02</span>
+                <span class="tab-label" data-i18n="experience.tabs.tools">TOOLS &amp; TECH</span>
+              </button>
+
+              <button 
+                type="button" 
+                role="tab" 
+                id="tab-btn-learnings" 
+                class="exp-tab-btn" 
+                aria-selected="false" 
+                aria-controls="tab-panel-learnings" 
+                tabindex="-1"
+              >
+                <span class="tab-num">03</span>
+                <span class="tab-label" data-i18n="experience.tabs.learnings">KEY LEARNINGS</span>
+              </button>
+            </div>
+
+            <div class="exp-tab-panels">
+              <!-- Tab 1: Responsibilities -->
+              <div 
+                id="tab-panel-responsibilities" 
+                role="tabpanel" 
+                aria-labelledby="tab-btn-responsibilities" 
+                class="exp-tab-panel is-active"
+              >
+                <ul class="statement-list exp-panel-list">
+                  <li data-i18n="experience.bullets.0">
+                    <strong>Power BI Dashboard Development:</strong> Developed operational Power BI dashboards to visualize material availability and monitor employee attendance data, supporting leadership decision-making.
+                  </li>
+                  <li data-i18n="experience.bullets.1">
+                    <strong>Interactive Attendance Views:</strong> Designed interactive attendance dashboards with daily, weekly, and monthly reporting views.
+                  </li>
+                  <li data-i18n="experience.bullets.2">
+                    <strong>Targeted Data Filtering:</strong> Implemented multi-dimensional filters by function, team, and date to streamline operational reporting and trend evaluation.
+                  </li>
+                  <li data-i18n="experience.bullets.3">
+                    <strong>Technical Documentation (TKPA):</strong> Prepared standardized technical documentation including <em>Tata Kerja Penggunaan Alat (TKPA)</em> for operational procedures.
+                  </li>
+                  <li data-i18n="experience.bullets.4">
+                    <strong>E-Tax Application User Manual:</strong> Developed an end-user manual for the E-Tax web application to guide users in accessing and monitoring processed invoice data.
+                  </li>
+                  <li data-i18n="experience.bullets.5">
+                    <strong>Operational Reporting Workflows:</strong> Supported recurring operational reporting using relational database extractions and enterprise system data.
+                  </li>
+                </ul>
+
+
+              </div>
+
+              <!-- Tab 2: Tools & Technologies -->
+              <div 
+                id="tab-panel-tools" 
+                role="tabpanel" 
+                aria-labelledby="tab-btn-tools" 
+                class="exp-tab-panel" 
+                hidden
+              >
+                <div class="exp-tools-container">
+                  <div class="tools-subgroup">
+                    <span class="tools-subgroup-label" data-i18n="experience.tools.activelyApplied">ACTIVELY APPLIED</span>
+                    <div class="exp-skill-tags" aria-label="Tools and technologies actively applied" data-i18n-aria="experience.tools.activelyAppliedAria">
+                      <span class="tool-tag active-tool" data-i18n="experience.tools.activeTags.0">Microsoft Power BI</span>
+                      <span class="tool-tag active-tool" data-i18n="experience.tools.activeTags.1">Databases &amp; SQL</span>
+                      <span class="tool-tag active-tool" data-i18n="experience.tools.activeTags.2">Technical Documentation (TKPA &amp; Manuals)</span>
+                      <span class="tool-tag active-tool" data-i18n="experience.tools.activeTags.3">Enterprise Information Systems</span>
+                    </div>
+                  </div>
+                  <div class="tools-subgroup">
+                    <span class="tools-subgroup-label" data-i18n="experience.tools.exposure">PROFESSIONAL EXPOSURE</span>
+                    <div class="exp-skill-tags" aria-label="Systems encountered through professional exposure" data-i18n-aria="experience.tools.exposureAria">
+                      <span class="tool-tag exposure-tool" data-i18n="experience.tools.exposureTags.0">MySAP ERP <em>(Exposure)</em></span>
+                      <span class="tool-tag exposure-tool" data-i18n="experience.tools.exposureTags.1">IT Governance &amp; ISO Standards <em>(Exposure)</em></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab 3: Key Learnings -->
+              <div 
+                id="tab-panel-learnings" 
+                role="tabpanel" 
+                aria-labelledby="tab-btn-learnings" 
+                class="exp-tab-panel" 
+                hidden
+              >
+                <div class="exp-learnings-grid">
+                  <div class="learning-item">
+                    <span class="learning-bullet">◈</span>
+                    <div class="learning-text" data-i18n="experience.learnings.0">
+                      <strong>Operational Data Visualization:</strong> Translating operational records into intuitive, decision-ready Power BI reporting interfaces.
+                    </div>
+                  </div>
+                  <div class="learning-item">
+                    <span class="learning-bullet">◈</span>
+                    <div class="learning-text" data-i18n="experience.learnings.1">
+                      <strong>Enterprise Reporting Workflows:</strong> Structuring data collection and recurring review routines across corporate functions.
+                    </div>
+                  </div>
+                  <div class="learning-item">
+                    <span class="learning-bullet">◈</span>
+                    <div class="learning-text" data-i18n="experience.learnings.2">
+                      <strong>Technical Documentation:</strong> Authoring comprehensive TKPA procedures and user manuals bridging system logic with end users.
+                    </div>
+                  </div>
+                  <div class="learning-item">
+                    <span class="learning-bullet">◈</span>
+                    <div class="learning-text" data-i18n="experience.learnings.3">
+                      <strong>Business &amp; Technology Alignment:</strong> Aligning IT business solutions with enterprise operating requirements and team workflows.
+                    </div>
+                  </div>
+                  <div class="learning-item">
+                    <span class="learning-bullet">◈</span>
+                    <div class="learning-text" data-i18n="experience.learnings.4">
+                      <strong>IT Governance &amp; Compliance Awareness:</strong> Understanding regulatory baselines, corporate operating standards, and data governance.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Company Identity & Interactive Photo Gallery (45%) -->
+        <div class="exp-right-col">
+          <!-- Company Brand Header Bar -->
+          <div class="exp-brand-header">
+            <div class="exp-brand-meta">
+              <span class="brand-tag" data-i18n="experience.hostCompany">HOST COMPANY</span>
+              <span class="brand-name" data-i18n="experience.company">PT Pertamina Hulu Rokan</span>
+            </div>
+            
+            <!-- Refined Corporate Logo Badge -->
+            <button 
+              type="button" 
+              class="exp-logo-badge lightbox-trigger" 
+              data-lightbox="assets/images/experience/pertamina-hulu-rokan-logo.png" 
+              data-caption="PT Pertamina Hulu Rokan — Official Corporate Logo" 
+              data-i18n-caption="experience.logoCaption"
+              aria-label="View PT Pertamina Hulu Rokan logo in full size"
+              data-i18n-aria="experience.logoAria"
+            >
+              <span class="exp-logo-crop">
+                <img 
+                  src="assets/images/experience/pertamina-hulu-rokan-logo.png" 
+                  alt="PT Pertamina Hulu Rokan Official Logo" 
+                  class="exp-logo-img" 
+                  loading="lazy" 
+                  decoding="async"
+                >
+              </span>
+              <span class="exp-logo-zoom" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <!-- Interactive Internship Photo Gallery Widget -->
+          <div class="exp-gallery-widget" aria-label="Interactive internship documentation gallery" data-i18n-aria="experience.gallery.ariaLabel">
+            <!-- Featured Image Showcase -->
+            <div 
+              class="exp-featured-wrap lightbox-trigger" 
+              tabindex="0" 
+              role="button" 
+              id="exp-featured-stage" 
+              data-lightbox="assets/images/experience/pertamina-internship-01-cropped.png" 
+              data-caption="Azhara Rahma Effendi — IT Business Solutions Internship Documentation at PT Pertamina Hulu Rokan (June – August 2025)" 
+              aria-label="View featured internship photo in full size"
+            >
+              <div class="exp-featured-frame">
+                <img 
+                  id="exp-featured-img" 
+                  src="assets/images/experience/pertamina-internship-01.png" 
+                  alt="Azhara Rahma Effendi during IT Business Solutions Internship at PT Pertamina Hulu Rokan" 
+                  class="exp-featured-photo" 
+                  loading="lazy" 
+                  decoding="async" 
+                  style="object-position: center 40%;"
+                >
+                <div class="exp-featured-overlay" aria-hidden="true">
+                  <span class="exp-featured-zoom-pill" data-i18n="experience.gallery.enlargePreview">Enlarge Preview ↗</span>
+                </div>
+              </div>
+
+              <!-- Previous / Next Gallery Controls -->
+              <div class="exp-gallery-nav" aria-label="Gallery controls" data-i18n-aria="experience.gallery.controlsAria">
+                <button type="button" class="exp-nav-btn exp-nav-prev" id="exp-prev-btn" aria-label="Previous photograph" data-i18n-aria="experience.gallery.prevAria">
+                  ‹
+                </button>
+                <span class="exp-gallery-counter" id="exp-gallery-counter">01 / 03</span>
+                <button type="button" class="exp-nav-btn exp-nav-next" id="exp-next-btn" aria-label="Next photograph" data-i18n-aria="experience.gallery.nextAria">
+                  ›
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Dynamic Caption -->
+            <figcaption class="exp-featured-caption" id="exp-featured-caption">
+              <strong class="exp-caption-title" id="exp-caption-title">On-Site Internship Documentation</strong>
+              <span class="exp-caption-sub" id="exp-caption-sub">IT Business Solutions · PT Pertamina Hulu Rokan (June – August 2025)</span>
+            </figcaption>
+
+            <!-- Three Interactive Thumbnails -->
+            <div class="exp-thumb-grid" role="group" aria-label="Select photograph to view" data-i18n-aria="experience.gallery.thumbGroupAria">
+              <button 
+                type="button" 
+                class="exp-thumb-card is-active" 
+                data-index="0" 
+                aria-label="Select photo 1: On-Site Internship Documentation"
+                data-i18n-aria="experience.gallery.thumbArias.0"
+                aria-pressed="true"
+              >
+                <div class="exp-thumb-crop">
+                  <img 
+                    src="assets/images/experience/pertamina-internship-01.png" 
+                    alt="Thumbnail 1: Azhara Rahma Effendi on-site internship documentation" 
+                    class="exp-thumb-img" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <span class="exp-thumb-pill" data-i18n="experience.gallery.thumbPills.0">01 · Featured</span>
+              </button>
+
+              <button 
+                type="button" 
+                class="exp-thumb-card" 
+                data-index="1" 
+                aria-label="Select photo 2: Professional Collaboration"
+                data-i18n-aria="experience.gallery.thumbArias.1"
+                aria-pressed="false"
+              >
+                <div class="exp-thumb-crop">
+                  <img 
+                    src="assets/images/experience/pertamina-internship-02.png" 
+                    alt="Thumbnail 2: Professional collaboration documentation" 
+                    class="exp-thumb-img" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <span class="exp-thumb-pill" data-i18n="experience.gallery.thumbPills.1">02 · Workplace</span>
+              </button>
+
+              <button 
+                type="button" 
+                class="exp-thumb-card" 
+                data-index="2" 
+                aria-label="Select photo 3: Milestone Documentation"
+                data-i18n-aria="experience.gallery.thumbArias.2"
+                aria-pressed="false"
+              >
+                <div class="exp-thumb-crop">
+                  <img 
+                    src="assets/images/experience/pertamina-internship-03.png" 
+                    alt="Thumbnail 3: On-site experience milestone documentation" 
+                    class="exp-thumb-img" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <span class="exp-thumb-pill" data-i18n="experience.gallery.thumbPills.2">03 · Milestone</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Conceptual Power BI Dashboard Schematic Card -->
+          <div class="exp-dashboard-card" id="exp-dashboard-card">
+            <!-- Card Header -->
+            <div class="exp-dash-header">
+              <div class="exp-dash-title-group">
+                <span class="exp-dash-kicker" data-i18n="experience.dashboard.kicker">POWER BI</span>
+                <h4 class="exp-dash-title" data-i18n="experience.dashboard.title">CONCEPTUAL DASHBOARD SCHEMATIC</h4>
+              </div>
+              <span class="exp-dash-badge" aria-label="Status: Concept only" data-i18n="experience.dashboard.badge" data-i18n-aria="experience.dashboard.badgeAria">CONCEPT ONLY</span>
+            </div>
+
+            <!-- Description -->
+            <p class="exp-dash-desc" data-i18n="experience.dashboard.desc">
+              An illustrative employee attendance dashboard concept demonstrating the proposed reporting layout, filtering structure, and visualization approach.
+            </p>
+
+            <!-- Toggle Button -->
+            <button 
+              type="button" 
+              class="exp-dash-toggle-btn" 
+              id="exp-dash-toggle-btn" 
+              aria-expanded="false" 
+              aria-controls="exp-dash-collapse-body"
+            >
+              <span class="exp-dash-toggle-icon" aria-hidden="true">◈</span>
+              <span class="exp-dash-toggle-text" id="exp-dash-toggle-text">View Dashboard Schematic</span>
+              <span class="exp-dash-chevron" id="exp-dash-chevron" aria-hidden="true">↓</span>
+            </button>
+
+            <!-- Collapsible Body (Default: Collapsed) -->
+            <div 
+              class="exp-dash-collapse-body" 
+              id="exp-dash-collapse-body" 
+              hidden 
+              aria-hidden="true"
+            >
+              <div class="exp-dash-body-inner">
+                <!-- Preview Stage with Lightbox Trigger -->
+                <div class="exp-dash-preview-wrap">
+                  <button 
+                    type="button" 
+                    class="exp-dash-preview-trigger lightbox-trigger" 
+                    data-lightbox="assets/images/experience/powerbi-attendance-conceptual.png" 
+                    data-caption="Power BI Conceptual Attendance Dashboard Schematic — Illustrative employee attendance reporting concept demonstrating layout, multi-dimensional filtering, and visualization approach (Conceptual only — Not actual corporate data)" 
+                    data-i18n-caption="experience.dashboard.previewCaption"
+                    data-alt="Power BI Conceptual Attendance Dashboard Schematic" 
+                    aria-label="Enlarge Power BI Conceptual Dashboard Schematic in full screen"
+                    data-i18n-aria="experience.dashboard.previewAria"
+                  >
+                    <div class="exp-dash-img-frame">
+                      <img 
+                        src="assets/images/experience/powerbi-attendance-conceptual.png" 
+                        alt="Power BI Conceptual Attendance Dashboard Schematic showing employee attendance metrics, department filters, and reporting layouts" 
+                        data-i18n-alt="experience.dashboard.previewAlt"
+                        class="exp-dash-img" 
+                        loading="lazy" 
+                        decoding="async" 
+                      >
+                      <div class="exp-dash-img-overlay" aria-hidden="true">
+                        <span class="exp-dash-zoom-pill" data-i18n="experience.dashboard.zoomPill">Click to Enlarge Fullscreen ↗</span>
+                      </div>
+                    </div>
+                  </button>
+                </div>
+
+                <!-- Disclosure Footer -->
+                <div class="exp-dash-footer">
+                  <p class="exp-dash-disclosure">
+                    <span class="disclosure-dot" aria-hidden="true"></span>
+                    <span data-i18n="experience.dashboard.disclosure"><strong>Conceptual illustration only.</strong> Not actual PT Pertamina Hulu Rokan data. All figures and charts are illustrative.</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom-Left Section CTA: Applied Academic Projects -->
+        <div class="exp-bottom-cta">
+          <a class="exp-projects-cta" href="#projects">
+            <span class="exp-cta-text" data-i18n="experience.projectsCta">See applied academic projects</span>
+            <span class="exp-cta-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="projects dark-section" id="projects" aria-label="Selected work projects" data-i18n-aria="projects.ariaLabel">
+      <div class="projects-container">
+        <!-- Section Rule Header (Editorial Segmented Rule) -->
+        <div class="section-rule proj-rule">
+          <span data-i18n="projects.ruleNo">04 / SELECTED PROJECTS</span>
+          <span data-i18n="projects.ruleCategory">DISCIPLINES · CASE SUMMARIES</span>
+        </div>
+
+        <div class="projects-head">
+          <h2 class="display-heading proj-heading proj-script" data-i18n="projects.title">WORK <em>PROJECTS</em></h2>
+          <p class="proj-lead" data-i18n="projects.lead">Five academic and applied projects spanning IT governance, data analytics &amp; BI, software engineering, and business process engineering with UI/UX design.</p>
+        </div>
+
+        <!-- Filter Controls & Carousel Navigation Toolbar -->
+        <div class="filter-wrapper">
+          <div class="filter-row" role="group" aria-label="Filter projects by discipline" data-i18n-aria="projects.filterRowAria">
+            <button type="button" class="filter active" data-filter="all" aria-pressed="true">
+              <span data-i18n="projects.filters.all">All Work</span> <span class="filter-pill-num">5</span>
+            </button>
+            <button type="button" class="filter" data-filter="governance" aria-pressed="false">
+              <span data-i18n="projects.filters.governance">IT Governance</span> <span class="filter-pill-num">2</span>
+            </button>
+            <button type="button" class="filter" data-filter="analytics" aria-pressed="false">
+              <span data-i18n="projects.filters.analytics">Data &amp; BI</span> <span class="filter-pill-num">1</span>
+            </button>
+            <button type="button" class="filter" data-filter="engineering" aria-pressed="false">
+              <span data-i18n="projects.filters.engineering">Software Engineering</span> <span class="filter-pill-num">1</span>
+            </button>
+            <button type="button" class="filter" data-filter="systems-ux" aria-pressed="false">
+              <span data-i18n="projects.filters.systemsUx">Business Analysis &amp; UX</span> <span class="filter-pill-num">1</span>
+            </button>
+          </div>
+
+          <div class="proj-carousel-nav" id="proj-carousel-nav" role="group" aria-label="Projects carousel navigation" data-i18n-aria="projects.carouselNavAria">
+            <button type="button" class="proj-nav-btn proj-nav-prev" id="proj-prev-btn" aria-label="Previous project" data-i18n-aria="projects.prevAria">‹</button>
+            <span class="proj-carousel-counter" id="proj-carousel-counter" aria-live="off">01 / 05</span>
+            <button type="button" class="proj-nav-btn proj-nav-next" id="proj-next-btn" aria-label="Next project" data-i18n-aria="projects.nextAria">›</button>
+          </div>
+
+          <!-- Screen-Reader live region for accessible filter announcements -->
+          <div id="filter-live-region" class="sr-only" aria-live="polite" aria-atomic="true" data-i18n="projects.liveAll">Showing all 5 projects.</div>
+        </div>
+      </div>
+
+      <!-- Full-Bleed Projects Carousel Viewport & Track / Grid (Rendered Dynamically via script.js) -->
+      <div class="projects-carousel-viewport" id="projects-carousel-viewport" role="region" aria-label="Selected projects showcase" data-i18n-aria="projects.viewportAria">
+        <div class="project-grid is-carousel" id="project-grid"></div>
+      </div>
+
+      <div class="projects-container">
+        <!-- Transparency Note -->
+        <div class="project-footer-note">
+          <p class="project-note" data-i18n="projects.transparencyNoteHtml">
+            <strong>Transparency Note:</strong> Project cards summarize academic work and collaborative course achievements described in my CV. Artwork visuals are conceptual representations; internal enterprise data is not published.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — ORGANIZATIONAL EXPERIENCE (PHASE 9Q SINGLE-LINE HEADING & INFINITE CAROUSEL) -->
+    <section class="organizations section-cream" id="organizations" aria-label="Organizational experience and leadership" data-i18n-aria="organizations.ariaLabel">
+      <div class="org-container">
+        <div class="section-rule ink">
+          <span data-i18n="organizations.ruleNo">06 / LEADERSHIP &amp; ENGAGEMENT</span>
+          <span data-i18n="organizations.ruleCategory">ORGANIZATIONAL EXPERIENCE</span>
+        </div>
+        <div class="section-title-wrap">
+          <h2 class="display-heading org-heading" data-i18n="organizations.heading">ORGANIZATIONAL <em>EXPERIENCE</em></h2>
+          <p class="section-lead" data-i18n="organizations.lead">Leadership, Collaboration &amp; Academic Engagement</p>
+        </div>
+
+        <!-- Organizational Category Filters & Subtle Carousel Controls -->
+        <div class="org-filter-bar" role="toolbar" aria-label="Filter organizational experience by category" data-i18n-aria="organizations.filterBarAria">
+          <div class="org-filter-row" role="group" aria-label="Organizational experience categories" data-i18n-aria="organizations.filterRowAria">
+            <button type="button" class="org-filter-btn is-active" data-org-filter="all" aria-pressed="true">
+              <span data-i18n="organizations.filters.all">All Experiences</span>
+              <span class="org-filter-count">6</span>
+            </button>
+            <button type="button" class="org-filter-btn" data-org-filter="leadership" aria-pressed="false">
+              <span data-i18n="organizations.filters.leadership">Leadership</span>
+              <span class="org-filter-count">1</span>
+            </button>
+            <button type="button" class="org-filter-btn" data-org-filter="academic-research" aria-pressed="false">
+              <span data-i18n="organizations.filters.academicResearch">Academic &amp; Research</span>
+              <span class="org-filter-count">3</span>
+            </button>
+            <button type="button" class="org-filter-btn" data-org-filter="events-committees" aria-pressed="false">
+              <span data-i18n="organizations.filters.eventsCommittees">Events &amp; Committees</span>
+              <span class="org-filter-count">2</span>
+            </button>
+          </div>
+
+          <div class="org-carousel-nav" id="org-carousel-nav" role="group" aria-label="Organizational experience carousel navigation" data-i18n-aria="organizations.carouselNavAria">
+            <button type="button" class="org-nav-btn org-nav-prev" id="org-prev-btn" aria-label="Previous experience" data-i18n-aria="organizations.prevAria">‹</button>
+            <button type="button" class="org-nav-btn org-nav-next" id="org-next-btn" aria-label="Next experience" data-i18n-aria="organizations.nextAria">›</button>
+          </div>
+
+          <div id="org-filter-live-region" class="sr-only" aria-live="polite" aria-atomic="true" data-i18n="organizations.liveAll">Showing all 6 organizational experiences.</div>
+        </div>
+      </div>
+
+      <!-- Full-Bleed Organizational Carousel Viewport & Track / Grid (Phase 9Q) -->
+      <div class="org-carousel-viewport" id="org-carousel-viewport" role="region" aria-label="Organizational experience showcase" data-i18n-aria="organizations.viewportAria">
+        <div class="org-gallery-grid is-carousel" id="org-gallery-grid">
+
+        <!-- 1. HMSI Telkom University -->
+        <article class="org-gallery-card" data-org="hmsi" data-org-cat="leadership" tabindex="0" aria-labelledby="org-gal-title-hmsi">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/hmsi-logo.png" alt="HMSI Telkom University Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.hmsi.roleType">Leadership Role</span>
+                <time datetime="2025-02/2025-12" class="org-gal-date" data-i18n="organizations.cards.hmsi.period">FEB — DEC 2025</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-hmsi" class="org-gal-title" data-i18n="organizations.cards.hmsi.role">Coordinator, Academic, Research &amp; Technology</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.hmsi.entity">HMSI Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.hmsi.desc">Directed departmental academic support initiatives, technical skill seminars, and student research development cohorts in structured collaboration with Information Systems faculty leadership.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.hmsi.tags.0">Academic Leadership</span>
+              <span class="org-tag" data-i18n="organizations.cards.hmsi.tags.1">Technical Workshops</span>
+              <span class="org-tag" data-i18n="organizations.cards.hmsi.tags.2">Faculty Liaison</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="hmsi" aria-label="Explore HMSI experience details" data-i18n-aria="organizations.cards.hmsi.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+            <span class="org-media-count" title="4 activity photos available" data-i18n-title="organizations.cards.hmsi.mediaTitle">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M20.4 14.5L16 10 4 20"/></svg>
+              <span data-i18n="organizations.cards.hmsi.mediaCount">4 Photos Available</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- 2. SAG Laboratory -->
+        <article class="org-gallery-card" data-org="sag" data-org-cat="academic-research" tabindex="0" aria-labelledby="org-gal-title-sag">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/sag-laboratory-logo.png" alt="SAG Laboratory Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.sag.roleType">Research Study Group</span>
+                <time datetime="2024-05" class="org-gal-date" data-i18n="organizations.cards.sag.period">MAY 2024</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-sag" class="org-gal-title" data-i18n="organizations.cards.sag.role">Business Process Study Group</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.sag.entity">SAG Laboratory — Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.sag.desc">Applied BPM principles and Bizagi Modeler to model, simulate, and optimize institutional workflows and enterprise processes.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.sag.tags.0">BPMN Modeling</span>
+              <span class="org-tag" data-i18n="organizations.cards.sag.tags.1">Bizagi</span>
+              <span class="org-tag" data-i18n="organizations.cards.sag.tags.2">Process Simulation</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="sag" aria-label="Explore SAG Laboratory experience details" data-i18n-aria="organizations.cards.sag.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. ESD Laboratory -->
+        <article class="org-gallery-card" data-org="esd" data-org-cat="academic-research" tabindex="0" aria-labelledby="org-gal-title-esd">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/esd-laboratory-logo.png" alt="ESD Laboratory Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.esd.roleType">Design Study Group</span>
+                <time datetime="2024-01/2024-09" class="org-gal-date" data-i18n="organizations.cards.esd.period">JAN — SEP 2024</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-esd" class="org-gal-title" data-i18n="organizations.cards.esd.role">UI/UX Design Study Group</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.esd.entity">ESD Laboratory — Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.esd.desc">Conducted human-centered design research, user journey mapping, wireframing, and interactive prototyping using Figma and Miro.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.esd.tags.0">Figma Prototyping</span>
+              <span class="org-tag" data-i18n="organizations.cards.esd.tags.1">Miro</span>
+              <span class="org-tag" data-i18n="organizations.cards.esd.tags.2">User Journeys</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="esd" aria-label="Explore ESD Laboratory experience details" data-i18n-aria="organizations.cards.esd.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+            <span class="org-media-count" title="2 activity photos and official certificate available" data-i18n-title="organizations.cards.esd.mediaTitle">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M20.4 14.5L16 10 4 20"/></svg>
+              <span data-i18n="organizations.cards.esd.mediaCount">2 Photos + Certificate</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- 4. SEARCH Telkom University -->
+        <article class="org-gallery-card" data-org="search" data-org-cat="academic-research" tabindex="0" aria-labelledby="org-gal-title-search">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/search-logo.png" alt="SEARCH Telkom University Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.search.roleType">Academic Society</span>
+                <time datetime="2023-11/2024-09" class="org-gal-date" data-i18n="organizations.cards.search.period">NOV 2023 — SEP 2024</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-search" class="org-gal-title" data-i18n="organizations.cards.search.role">Essay Club Study Member</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.search.entity">SEARCH Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.search.desc">Participated in collaborative peer-review sessions and structured essay development to refine academic argumentation and writing.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.search.tags.0">Peer Review</span>
+              <span class="org-tag" data-i18n="organizations.cards.search.tags.1">Academic Writing</span>
+              <span class="org-tag" data-i18n="organizations.cards.search.tags.2">Critical Analysis</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="search" aria-label="Explore SEARCH experience details" data-i18n-aria="organizations.cards.search.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 5. Enterprise Architecture Public Lecture -->
+        <article class="org-gallery-card" data-org="ea-lecture" data-org-cat="events-committees" tabindex="0" aria-labelledby="org-gal-title-ealecture">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/sag-laboratory-logo.png" alt="SAG Laboratory / Enterprise Architecture Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.eaLecture.roleType">Event Committee</span>
+                <time datetime="2024-09" class="org-gal-date" data-i18n="organizations.cards.eaLecture.period">SEP 2024</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-ealecture" class="org-gal-title" data-i18n="organizations.cards.eaLecture.role">Publication, Decoration &amp; Documentation</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.eaLecture.entity">Enterprise Architecture Public Lecture — Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.eaLecture.desc">Designed official promotional visual media and attendee certificates, managing event photography and digital publishing.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.eaLecture.tags.0">Visual Media</span>
+              <span class="org-tag" data-i18n="organizations.cards.eaLecture.tags.1">Event Documentation</span>
+              <span class="org-tag" data-i18n="organizations.cards.eaLecture.tags.2">Publishing</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="ea-lecture" aria-label="Explore Enterprise Architecture Lecture experience details" data-i18n-aria="organizations.cards.eaLecture.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+            <span class="org-media-count" title="1 activity photo and 1 certificate available" data-i18n-title="organizations.cards.eaLecture.mediaTitle">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M20.4 14.5L16 10 4 20"/></svg>
+              <span data-i18n="organizations.cards.eaLecture.mediaCount">1 Photo + 1 Certificate</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- 6. Java Business Competition -->
+        <article class="org-gallery-card" data-org="jbc" data-org-cat="events-committees" tabindex="0" aria-labelledby="org-gal-title-jbc">
+          <div class="org-gal-head">
+            <div class="org-gal-brand">
+              <div class="org-gal-logo-wrap">
+                <img src="assets/images/organizations/logos/search-logo.png" alt="Java Business Competition / SEARCH Logo" class="org-gal-logo" width="44" height="44" loading="lazy">
+              </div>
+              <div class="org-gal-meta">
+                <span class="org-gal-pill" data-i18n="organizations.cards.jbc.roleType">National Competition</span>
+                <time datetime="2023-07/2023-10" class="org-gal-date" data-i18n="organizations.cards.jbc.period">JUL — OCT 2023</time>
+              </div>
+            </div>
+          </div>
+          <div class="org-gal-body">
+            <h3 id="org-gal-title-jbc" class="org-gal-title" data-i18n="organizations.cards.jbc.role">Fundraising Division</h3>
+            <p class="org-gal-entity" data-i18n="organizations.cards.jbc.entity">Java Business Competition — Telkom University</p>
+            <p class="org-gal-desc" data-i18n="organizations.cards.jbc.desc">Prepared corporate sponsorship proposals, conducted partner outreach, and assisted in fundraising strategies and sponsor coordination.</p>
+            <div class="org-gal-tags">
+              <span class="org-tag" data-i18n="organizations.cards.jbc.tags.0">Corporate Sponsorship</span>
+              <span class="org-tag" data-i18n="organizations.cards.jbc.tags.1">Partner Outreach</span>
+              <span class="org-tag" data-i18n="organizations.cards.jbc.tags.2">Fundraising</span>
+            </div>
+          </div>
+          <div class="org-gal-actions">
+            <button type="button" class="org-explore-btn" data-org="jbc" aria-label="Explore Java Business Competition experience details" data-i18n-aria="organizations.cards.jbc.exploreAria">
+              <span data-i18n="organizations.exploreBtn">Explore Experience</span>
+              <span class="org-explore-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        </div>
+      </div>
+
+      <!-- Compact Editorial Competencies Footer -->
+      <div class="org-container">
+        <div class="org-competencies-footer" aria-label="Professional competencies developed" data-i18n-aria="organizations.competencies.ariaLabel">
+          <span class="org-competencies-label" data-i18n="organizations.competencies.label">COMPETENCIES DEVELOPED</span>
+          <ul class="org-competencies-list">
+            <li class="org-competency-item" data-i18n="organizations.competencies.items.0">Leadership &amp; Ownership</li>
+            <li class="org-competency-item" data-i18n="organizations.competencies.items.1">Cross-functional Collaboration</li>
+            <li class="org-competency-item" data-i18n="organizations.competencies.items.2">Communication</li>
+            <li class="org-competency-item" data-i18n="organizations.competencies.items.3">Analytical Thinking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHASE 9H / 9H.1: COMPACT PROFESSIONAL CAPABILITIES SECTION
+         Horizontal Skills Carousel + Two-Column Research & Languages Row
+         ====================================================================== -->
+    <section class="professional-capabilities dark-section" id="professional-capabilities" aria-label="Professional capabilities, research and languages" data-i18n-aria="capabilities.ariaLabel">
+      <div class="section-rule proj-rule cap-rule">
+        <span data-i18n="capabilities.ruleNo">07 / PROFESSIONAL PROFILE</span>
+        <span data-i18n="capabilities.ruleCategory">PROFESSIONAL CAPABILITIES</span>
+      </div>
+      <div class="cap-head">
+        <h2 class="display-heading cap-heading" data-i18n="capabilities.heading">PROFESSIONAL <em>CAPABILITIES</em></h2>
+        <p class="cap-lead" data-i18n="capabilities.lead">A multidisciplinary toolkit spanning business analysis, data analytics, technology, research, and communication.</p>
+      </div>
+
+      <!-- Subsection 01: Skills & Toolkit (Horizontal Scrollable Row) -->
+      <div class="cap-subsection cap-subsection-skills" id="skills" aria-label="Skills and technology showcase" data-i18n-aria="capabilities.skillsAria">
+        <div class="cap-sub-header-row">
+          <div class="cap-sub-header-left">
+            <div class="cap-sub-rule">
+              <span class="cap-sub-num" data-i18n="capabilities.subsections.skills">01 / SKILLS &amp; TOOLKIT</span>
+            </div>
+            <div class="cap-sub-title-inline">
+              <h3 class="cap-subsection-title" data-i18n="skills.heading">SKILLS &amp; <span class="skills-toolkit-accent">TOOLKIT</span></h3>
+              <span class="skills-count-badge" id="skills-count-badge">28 Competencies</span>
+            </div>
+            <p class="cap-subsection-lead" data-i18n="skills.lead">Technology Stack, Methodologies &amp; Domain Competencies</p>
+          </div>
+
+          <!-- Minimal Carousel Navigation Controls -->
+          <div class="skills-carousel-nav" id="skills-carousel-nav" role="group" aria-label="Skills carousel navigation" data-i18n-aria="capabilities.carousel.navAria">
+            <button type="button" class="skills-nav-btn" id="skills-prev-btn" aria-label="Previous skills" data-i18n-aria="capabilities.carousel.prevAria">‹</button>
+            <span class="skills-carousel-counter" id="skills-carousel-counter" aria-live="off">01 / 28</span>
+            <button type="button" class="skills-nav-btn" id="skills-next-btn" aria-label="Next skills" data-i18n-aria="capabilities.carousel.nextAria">›</button>
+          </div>
+        </div>
+
+      <div class="skills-showcase" id="skills-showcase">
+        <!-- Category Filter Toolbar -->
+        <div class="skills-filter-bar" role="toolbar" aria-label="Filter skills by domain category" data-i18n-aria="capabilities.skillsFilterAria">
+          <button type="button" class="skills-filter-btn is-active" data-filter="all" aria-pressed="true">
+            <span data-i18n="skills.filters.all">All Skills</span>
+            <span class="filter-count">28</span>
+          </button>
+          <button type="button" class="skills-filter-btn" data-filter="business-analysis" aria-pressed="false">
+            <span data-i18n="skills.filters.businessAnalysis">Business Analysis</span>
+            <span class="filter-count">8</span>
+          </button>
+          <button type="button" class="skills-filter-btn" data-filter="data-bi" aria-pressed="false">
+            <span data-i18n="skills.filters.dataBi">Data &amp; BI</span>
+            <span class="filter-count">6</span>
+          </button>
+          <button type="button" class="skills-filter-btn" data-filter="software-engineering" aria-pressed="false">
+            <span data-i18n="skills.filters.softwareEngineering">Software Engineering</span>
+            <span class="filter-count">5</span>
+          </button>
+          <button type="button" class="skills-filter-btn" data-filter="ui-ux" aria-pressed="false">
+            <span data-i18n="skills.filters.uiUx">UI/UX Design</span>
+            <span class="filter-count">5</span>
+          </button>
+          <button type="button" class="skills-filter-btn" data-filter="it-governance" aria-pressed="false">
+            <span data-i18n="skills.filters.itGovernance">IT Governance</span>
+            <span class="filter-count">4</span>
+          </button>
+        </div>
+
+        <!-- Interactive Skill Detail Panel (Expands when a card is selected) -->
+        <div class="skill-detail-drawer" id="skill-detail-drawer" aria-live="polite" hidden></div>
+
+        <!-- Dynamic Skills Cards Horizontal Carousel Track -->
+        <div class="skills-carousel-viewport">
+          <div class="skills-grid skills-carousel-track" id="skills-grid" role="region" aria-label="Skills and technology showcase cards" data-i18n-aria="capabilities.skillsGridAria" tabindex="0"></div>
+        </div>
+      </div>
+    </div><!-- /#skills -->
+
+    <!-- Subsections 02 & 03: Shared Two-Column Compact Row (Research 60% Left | Languages 40% Right) -->
+    <div class="cap-two-col-row">
+      <!-- Left Column (60%): Subsection 02 — Research & Publication (One Primary Card) -->
+      <div class="cap-subsection cap-col-research" id="research" aria-label="Academic research and publications" data-i18n-aria="capabilities.researchAria">
+        <div class="cap-subsection-header cap-compact-header">
+          <div class="cap-sub-rule">
+            <span class="cap-sub-num" data-i18n="capabilities.subsections.research">02 / RESEARCH &amp; PUBLICATION</span>
+          </div>
+          <h3 class="cap-subsection-title" data-i18n="research.heading">RESEARCH &amp; <em>PUBLICATION</em></h3>
+          <p class="cap-subsection-lead" data-i18n="research.lead">Peer-Reviewed Academic Scholarship</p>
+        </div>
+
+        <article class="research-main-col research-summary-card">
+          <div class="research-card-top">
+            <div class="research-card-badge-row">
+              <span class="research-badge-pub" data-i18n="research.badgePub">Conference Research Publication</span>
+              <span class="status-badge" data-i18n="research.badgeStatus">Accepted — Publication in Process</span>
+            </div>
+
+            <h4 class="research-paper-title" data-i18n="research.paperTitle">Design and Development of a Strategic Governance Assessment Tool for an Integrated IT Governance</h4>
+
+            <div class="research-context-box">
+              <p data-i18n="research.shortContext">Independent peer-reviewed conference paper investigating digital IT governance assessment frameworks, strategic alignment, and compliance evaluation (separate from the ADIGOV group thesis).</p>
+            </div>
+          </div>
+
+          <div class="research-credentials-row">
+            <div class="research-credential-panel">
+              <div class="rc-top-row">
+                <span class="rc-label" data-i18n="research.metaPublisher">PUBLISHER</span>
+                <span class="rc-status" data-i18n="research.publisherStatus">Planned Publication</span>
+              </div>
+              <p class="rc-primary" data-i18n="research.publisherName">Springer</p>
+              <p class="rc-secondary" data-i18n="research.publisherSeries">Lecture Notes in Networks and Systems (LNNS)</p>
+            </div>
+
+            <div class="research-credential-panel">
+              <div class="rc-top-row">
+                <span class="rc-label" data-i18n="research.metaIndexing">INDEXING</span>
+                <span class="rc-status" data-i18n="research.indexingStatus">Subject to Indexing</span>
+              </div>
+              <p class="rc-primary" data-i18n="research.indexingName">Scopus</p>
+              <p class="rc-secondary" data-i18n="research.indexingDetail">Expected Indexing</p>
+            </div>
+          </div>
+
+          <div class="research-card-footer">
+            <div class="research-conference-line">
+              <span class="rim-label" data-i18n="research.metaConference">CONFERENCE</span>
+              <a href="https://insight-conf.org/" class="rim-val research-conf-link" target="_blank" rel="noopener noreferrer" aria-label="INSIGHT 2026 official conference website (opens in new tab)" data-i18n-aria="research.conferenceLinkAria"><span data-i18n="research.conferenceName">INSIGHT 2026</span><span class="research-conf-ext" aria-hidden="true">↗</span></a>
+            </div>
+
+            <button type="button" class="research-details-btn" id="research-details-btn" aria-haspopup="dialog" aria-controls="research-modal">
+              <span data-i18n="research.viewDetailsBtn">VIEW RESEARCH DETAILS</span>
+              <span class="research-btn-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+      </div><!-- /#research -->
+
+      <!-- Right Column (40%): Subsection 03 — Languages & Communication (Consolidated Single Card) -->
+      <div class="cap-subsection cap-col-languages" id="languages" aria-label="Languages and global communication" data-i18n-aria="capabilities.languagesAria">
+        <div class="cap-subsection-header cap-compact-header">
+          <div class="cap-sub-rule">
+            <span class="cap-sub-num" data-i18n="capabilities.subsections.languages">03 / LANGUAGES &amp; COMMUNICATION</span>
+          </div>
+          <h3 class="cap-subsection-title" data-i18n="languages.heading">LANGUAGES &amp; <em>COMMUNICATION</em></h3>
+          <p class="cap-subsection-lead" data-i18n="languages.lead">Multilingual Fluency &amp; Professional Working Proficiency</p>
+        </div>
+
+        <article class="language-bento-card languages-unified-card" aria-label="Multilingual fluency and communication" data-i18n-aria="capabilities.languagesCardAria">
+          <!-- Language Entry 1: Indonesian -->
+          <div class="lang-entry">
+            <div class="language-bento-header">
+              <div class="lang-identity-group">
+                <div class="language-code-badge">
+                  <img src="assets/images/flags/ind-flag.png" alt="Flag of Indonesia" data-i18n-alt="languages.indonesian.flagAlt" class="language-flag-img" width="26" height="18" loading="eager" decoding="async">
+                </div>
+                <div>
+                  <h4 class="language-bento-name" data-i18n="languages.indonesian.name">Indonesian</h4>
+                  <p class="language-bento-native-name" data-i18n="languages.indonesian.nativeName">Bahasa Indonesia</p>
+                </div>
+              </div>
+              <span class="language-status-badge native" data-i18n="languages.indonesian.levelBadge">Native Fluency</span>
+            </div>
+            <p class="language-bento-desc" data-i18n="languages.indonesian.desc">Native fluency; primary language of academic instruction, professional correspondence, official documentation, and technical reporting.</p>
+            <div class="lang-entry-context">
+              <span class="language-footer-label" data-i18n="languages.appliedContext">APPLIED CONTEXT:</span>
+              <div class="language-context-chips" id="lang-id-chips">
+                <span class="lang-chip">Academic Research &amp; Thesis</span>
+                <span class="lang-chip">Executive Reporting</span>
+                <span class="lang-chip">Stakeholder Presentations</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="lang-unified-divider" aria-hidden="true">
+
+          <!-- Language Entry 2: English -->
+          <div class="lang-entry">
+            <div class="language-bento-header">
+              <div class="lang-identity-group">
+                <div class="language-code-badge">
+                  <img src="assets/images/flags/eng-flag.png" alt="Flag of the United Kingdom" data-i18n-alt="languages.english.flagAlt" class="language-flag-img" width="26" height="18" loading="eager" decoding="async">
+                </div>
+                <div>
+                  <h4 class="language-bento-name" data-i18n="languages.english.name">English</h4>
+                  <p class="language-bento-native-name" data-i18n="languages.english.nativeName">Professional Working Proficiency</p>
+                </div>
+              </div>
+              <span class="language-status-badge working" data-i18n="languages.english.levelBadge">Working Proficiency</span>
+            </div>
+            <p class="language-bento-desc" data-i18n="languages.english.desc">Professional working proficiency; reading and analyzing international IT governance frameworks (COBIT, ITIL, TOGAF), writing technical documentation, and cross-functional technical communication.</p>
+            <div class="lang-entry-context">
+              <span class="language-footer-label" data-i18n="languages.appliedContext">APPLIED CONTEXT:</span>
+              <div class="language-context-chips" id="lang-en-chips">
+                <span class="lang-chip">IT Governance Frameworks</span>
+                <span class="lang-chip">Technical Documentation</span>
+                <span class="lang-chip">Cross-Functional Collaboration</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div><!-- /#languages -->
+    </div><!-- /.cap-two-col-row -->
+  </section><!-- /#professional-capabilities -->
+
+    <section class="contact section-cream" id="contact" aria-labelledby="contact-heading">
+      <!-- Burgundy Digital Atelier Layer (Left 52% Desktop / Top Mobile) -->
+      <div class="contact-burgundy-layer" aria-hidden="true">
+        <span class="contact-orbital contact-orbital-a"></span>
+        <span class="contact-orbital contact-orbital-b"></span>
+      </div>
+      <!-- Interactive Digital Network Particle Layer (Phase 9I.3) -->
+      <canvas id="contact-particles" class="contact-particles-canvas" aria-hidden="true"></canvas>
+      <div class="contact-shell">
+        <div class="section-rule ink contact-rule">
+          <span data-i18n="contact.ruleNo">08 / GET IN TOUCH</span>
+          <span data-i18n="contact.ruleCategory">CONTACT &amp; CONNECT</span>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Editorial Heading, Introduction & Complete Contact Information -->
+          <div class="contact-intro-col">
+            <h2 class="display-heading contact-heading" id="contact-heading" data-i18n="contact.heading">LET'S <em>CONNECT</em></h2>
+            <p class="contact-lead" data-i18n="contact.intro">I'm open to opportunities as an IT Business Analyst, IT GRC, Technology Consulting, and related roles, as well as meaningful professional collaborations.</p>
+
+            <div class="contact-links-list" aria-label="Direct contact and social profiles" data-i18n-aria="contact.channelsAria">
+              <!-- 1. Verified Email -->
+              <a href="mailto:azhararhm.e13@gmail.com" class="contact-item" aria-label="Send email to azhararhm.e13@gmail.com" data-i18n-aria="contact.channels.emailAria">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span class="contact-item-meta">
+                  <span class="contact-item-label" data-i18n="contact.channels.emailLabel">EMAIL</span>
+                  <span class="contact-item-value" data-i18n="contact.channels.emailValue">azhararhm.e13@gmail.com</span>
+                </span>
+                <span class="contact-item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- 2. Verified LinkedIn -->
+              <a href="https://www.linkedin.com/in/azhararhma" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Visit Azhara Rahma Effendi LinkedIn profile (opens in new tab)" data-i18n-aria="contact.channels.linkedinAria">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </span>
+                <span class="contact-item-meta">
+                  <span class="contact-item-label" data-i18n="contact.channels.linkedinLabel">LINKEDIN</span>
+                  <span class="contact-item-value" data-i18n="contact.channels.linkedinValue">linkedin.com/in/azhararhma</span>
+                </span>
+                <span class="contact-item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- 3. Verified Instagram -->
+              <a href="https://www.instagram.com/azhararhma" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Visit Azhara Rahma Effendi Instagram profile @azhararhma (opens in new tab)" data-i18n-aria="contact.channels.instagramAria">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </span>
+                <span class="contact-item-meta">
+                  <span class="contact-item-label" data-i18n="contact.channels.instagramLabel">INSTAGRAM</span>
+                  <span class="contact-item-value" data-i18n="contact.channels.instagramValue">@azhararhma</span>
+                </span>
+                <span class="contact-item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- 4. Verified Phone / WhatsApp (Single compact card supporting WhatsApp primary & tel: call) -->
+              <div class="contact-item contact-item-split">
+                <a href="https://wa.me/6282372950627" class="contact-item-main" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat with Azhara Rahma Effendi at +62 823-7295-0627 (opens in new tab)" data-i18n-aria="contact.channels.whatsappAria">
+                  <span class="contact-item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 8.7c0-.4.3-.7.7-.7h.8c.3 0 .58.2.66.5l.34 1.25c.07.25 0 .52-.2.7l-.62.58a6.2 6.2 0 0 0 2.7 2.7l.58-.62c.18-.2.45-.27.7-.2l1.25.34c.3.08.5.36.5.66v.8c0 .4-.3.7-.7.7A6.9 6.9 0 0 1 9 8.7z"/></svg>
+                  </span>
+                  <span class="contact-item-meta">
+                    <span class="contact-item-label" data-i18n="contact.channels.phoneLabel">PHONE / WHATSAPP</span>
+                    <span class="contact-item-value" data-i18n="contact.channels.phoneValue">+62 823-7295-0627</span>
+                  </span>
+                  <span class="contact-action-pill is-primary" aria-hidden="true" data-i18n="contact.channels.whatsappBtn">WhatsApp ↗</span>
+                </a>
+                <a href="tel:+6282372950627" class="contact-action-pill contact-tel-pill" aria-label="Call +62 823-7295-0627 directly" data-i18n="contact.channels.callBtn" data-i18n-aria="contact.channels.callBtnAria">Call</a>
+              </div>
+
+              <!-- 5. Verified Domicile Address -->
+              <div class="contact-item contact-item-address">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div class="contact-item-meta">
+                  <span class="contact-item-label" data-i18n="contact.channels.addressLabel">DOMICILE ADDRESS</span>
+                  <address class="contact-address-text" data-i18n="contact.channels.addressValue">Jl. Dr. Ciptomangunkusumo No.75,<br>Sumur Batu, Kec. Tlk. Betung Utara,<br>Kota Bandar Lampung, Lampung 35228</address>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Dr.%20Ciptomangunkusumo%20No.75%2C%20Sumur%20Batu%2C%20Kec.%20Tlk.%20Betung%20Utara%2C%20Kota%20Bandar%20Lampung%2C%20Lampung%2035228" class="contact-action-pill contact-map-link" target="_blank" rel="noopener noreferrer" aria-label="View domicile address on Google Maps (opens in new tab)" data-i18n="contact.channels.mapsBtn" data-i18n-aria="contact.channels.mapsAria">View on Maps ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Documents Panel (Single CV Preview Card) -->
+          <div class="contact-docs-col">
+            <aside class="contact-docs-panel" aria-labelledby="contact-docs-heading">
+              <div class="contact-docs-header">
+                <h3 class="contact-docs-heading" id="contact-docs-heading" data-i18n="contact.docs.heading">PROFESSIONAL DOCUMENTS</h3>
+                <p class="contact-docs-subtitle" data-i18n="contact.docs.subtitle">Explore my curriculum vitae directly in your browser.</p>
+              </div>
+
+              <div class="contact-docs-list">
+                <article class="cv-doc-card">
+                  <div class="cv-doc-top">
+                    <div class="cv-doc-title-wrap">
+                      <span class="cv-doc-icon" aria-hidden="true">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                      </span>
+                      <h4 class="cv-doc-title" data-i18n="contact.docs.cvTitle">CV — AZHARA RAHMA EFFENDI</h4>
+                    </div>
+                    <span class="cv-doc-badge" data-i18n="contact.docs.badgePdf">PDF PREVIEW</span>
+                  </div>
+                  <p class="cv-doc-desc" data-i18n="contact.docs.cvDesc">Explore my professional background, business analysis experience, technical skills, academic projects, and organizational involvement.</p>
+                  <div class="cv-doc-actions">
+                    <a class="cv-preview-btn" href="cv/CV_Azhara_Rahma_Effendi.pdf" target="_blank" rel="noopener noreferrer" aria-label="Preview CV — Azhara Rahma Effendi PDF in a new browser tab" data-i18n-aria="contact.docs.cvAria">
+                      <span data-i18n="contact.docs.previewBtn">PREVIEW CV</span>
+                      <span class="cv-btn-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="contact-footer-bar">
+          <span class="contact-copyright" data-i18n="contact.copyright">© <span id="year">2026</span>. Designed &amp; Developed by <strong class="contact-copyright-author">Azhara Rahma Effendi</strong></span>
+          <a href="#home" class="contact-back-top" aria-label="Scroll back to top of portfolio" data-i18n="contact.backToTop" data-i18n-aria="contact.backToTopAria">BACK TO TOP ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <button class="modal-close" aria-label="Close project details" data-i18n-aria="projects.closeModalAria">×</button>
+    <div id="modal-body-container">
+      <p class="eyebrow" id="modal-category"></p>
+      <h2 id="modal-title"></h2>
+      <p class="modal-period" id="modal-period"></p>
+      <p id="modal-intro"></p>
+      <h3 data-i18n="projects.standardModal.scopeHeading">Scope &amp; contributions</h3>
+      <ul id="modal-bullets"></ul>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </dialog>
+
+  <!-- Dedicated Organization Experience Modal (Phase 8F) -->
+  <dialog id="org-modal" class="project-modal org-modal" aria-labelledby="org-modal-title" aria-modal="true">
+    <button type="button" class="modal-close org-modal-close" id="org-modal-close" aria-label="Close organization details" data-i18n-aria="organizations.closeModalAria">×</button>
+    <div id="org-modal-body" class="org-modal-body"></div>
+  </dialog>
+
+  <!-- Dedicated Research Publication Details Modal (Phase 9H.1) -->
+  <dialog id="research-modal" class="project-modal org-modal research-modal" aria-labelledby="research-modal-title" aria-modal="true">
+    <button type="button" class="modal-close org-modal-close research-modal-close" id="research-modal-close" aria-label="Close research details" data-i18n-aria="research.closeModalAria">×</button>
+    <div id="research-modal-body" class="org-modal-body research-modal-body"></div>
+  </dialog>
+
+  <!-- Interactive Image Lightbox (Phase 8C / 9N.2 / 9N.3) -->
+  <dialog id="image-lightbox" class="image-lightbox" aria-labelledby="lightbox-caption" aria-modal="true">
+    <div class="lightbox-container">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview" data-i18n-aria="lightbox.closeAria">×</button>
+      <div class="lightbox-body">
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" class="lightbox-img">
+          <button type="button" class="lightbox-nav-btn lightbox-nav-prev" id="lightbox-prev" aria-label="Previous internship photograph" data-i18n-aria="lightbox.prevAria" hidden>‹</button>
+          <button type="button" class="lightbox-nav-btn lightbox-nav-next" id="lightbox-next" aria-label="Next internship photograph" data-i18n-aria="lightbox.nextAria" hidden>›</button>
+        </div>
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
