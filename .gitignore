@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Temporary development files
+/scratch/
+
+# Design references
+/references/
+
+# Nested repository
+/azhara-rahma-effendi-portfolio/
+
+# Dependencies and secrets
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
