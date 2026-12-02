@@ -6739,9 +6739,9 @@ if (heroImg) {
       ariaFallback: 'View Final Thesis Defense photograph in full size'
     },
     {
-      src: null,
-      isPlaceholder: true,
-      objectPosition: 'center 24%',
+      src: 'assets/images/education/graduation-day.png',
+      isPlaceholder: false,
+      objectPosition: 'center 31%',
       labelKey: 'education.milestoneLabel3',
       labelFallback: 'MILESTONE 03',
       dateKey: 'education.milestoneDate3',
