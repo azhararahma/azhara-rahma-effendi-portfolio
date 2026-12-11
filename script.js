@@ -6678,11 +6678,11 @@ if (heroImg) {
 
 // ==========================================================================
 // Academic Milestones Continuous Smooth Horizontal Carousel (Education Section)
-// Pure requestAnimationFrame time-based linear scrolling (~30px/sec, GPU translate3d)
+// Pure requestAnimationFrame time-based linear scrolling (60px/sec, GPU translate3d)
 // Seamless 2x duplicated track loop, zero competing timers, smooth manual glide
 // ==========================================================================
 (function initEducationMilestonesGallery() {
-  const SCROLL_SPEED_PX_PER_SEC = 30;
+  const SCROLL_SPEED_PX_PER_SEC = 60;
   const SLIDE_GAP_PX = 16;
   const MANUAL_GLIDE_MS = 420;
   const POST_INTERACTION_PAUSE_MS = 1400;
